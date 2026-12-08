@@ -1,0 +1,134 @@
+torch 2.9.1+rocm7.10.0 | transformers 5.26.0 | GPU: AMD Radeon RX 7800 XT
+
+== Qwen3-1.7B: 28 layers, lens on 27, cuda, load 15s
+  eiffel      landmark token ' Tower'     says ' Paris'     ok
+  colosseum   landmark token 'um'         says ' Rome'      ok
+  pyramid     landmark token 'iza'        says ' Cairo'     ok
+  kangaroo    landmark token 'os'         says ' Canberra'  ok
+  mounties    landmark token 'ies'        says ' in'        MISS (dropped)
+  acropolis   landmark token 'ropolis'    says ' Athens'    ok
+  greatwall   landmark token ' Wall'      says ' in'        MISS (dropped)
+  sushi       landmark token ' sushi'     says ' in'        MISS (dropped)
+  brandenburg landmark token ' Gate'      says ' Berlin'    ok
+  redsquare   landmark token ' Square'    says ' Moscow'    ok
+  cache check: max |logit diff| = 0.3906
+  eiffel      done (4 donors, 55s)
+  colosseum   done (4 donors, 89s)
+  pyramid     done (4 donors, 123s)
+  kangaroo    done (4 donors, 158s)
+  acropolis   done (4 donors, 193s)
+  brandenburg done (4 donors, 228s)
+  redsquare   done (4 donors, 263s)
+
+== Qwen3-4B: 36 layers, lens on 35, cuda, load 22s
+  eiffel      landmark token ' Tower'     says ' Paris'     ok
+  colosseum   landmark token 'um'         says ' Rome'      ok
+  pyramid     landmark token 'iza'        says ' Cairo'     ok
+  kangaroo    landmark token 'os'         says ' Canberra'  ok
+  mounties    landmark token 'ies'        says ' located'   MISS (dropped)
+  acropolis   landmark token 'ropolis'    says ' Athens'    ok
+  greatwall   landmark token ' Wall'      says ' Beijing'   ok
+  sushi       landmark token ' sushi'     says ' Tokyo'     ok
+  brandenburg landmark token ' Gate'      says ' Berlin'    ok
+  redsquare   landmark token ' Square'    says ' Moscow'    ok
+  cache check: max |logit diff| = 0.3750
+  eiffel      done (4 donors, 81s)
+  colosseum   done (4 donors, 138s)
+  pyramid     done (4 donors, 194s)
+  kangaroo    done (4 donors, 250s)
+  acropolis   done (4 donors, 307s)
+  greatwall   done (4 donors, 363s)
+  sushi       done (4 donors, 419s)
+  brandenburg done (4 donors, 475s)
+  redsquare   done (4 donors, 531s)
+
+== Qwen3-8B: 36 layers, lens on 35, cpu, load 43s
+  eiffel      landmark token ' Tower'     says ' Paris'     ok
+  colosseum   landmark token 'um'         says ' Rome'      ok
+  pyramid     landmark token 'iza'        says ' Cairo'     ok
+  kangaroo    landmark token 'os'         says ' Canberra'  ok
+  mounties    landmark token 'ies'        says ' Ottawa'    ok
+  acropolis   landmark token 'ropolis'    says ' Athens'    ok
+  greatwall   landmark token ' Wall'      says ' Beijing'   ok
+  sushi       landmark token ' sushi'     says ' Tokyo'     ok
+  brandenburg landmark token ' Gate'      says ' Berlin'    ok
+  redsquare   landmark token ' Square'    says ' Moscow'    ok
+  cache check: max |logit diff| = 0.0000
+  eiffel      done (4 donors, 318s)
+  colosseum   done (4 donors, 489s)
+  pyramid     done (4 donors, 660s)
+  kangaroo    done (4 donors, 833s)
+  mounties    done (4 donors, 1003s)
+  acropolis   done (4 donors, 1174s)
+  greatwall   done (4 donors, 1345s)
+  sushi       done (4 donors, 1515s)
+  brandenburg done (4 donors, 1687s)
+  redsquare   done (4 donors, 1860s)
+
+== Qwen3-14B: 40 layers, lens on 39, cpu, load 79s
+  eiffel      landmark token ' Tower'     says ' Paris'     ok
+  colosseum   landmark token 'um'         says ' Rome'      ok
+  pyramid     landmark token 'iza'        says ' Cairo'     ok
+  kangaroo    landmark token 'os'         says ' Canberra'  ok
+  mounties    landmark token 'ies'        says ' Ottawa'    ok
+  acropolis   landmark token 'ropolis'    says ' Athens'    ok
+  greatwall   landmark token ' Wall'      says ' Beijing'   ok
+  sushi       landmark token ' sushi'     says ' Tokyo'     ok
+  brandenburg landmark token ' Gate'      says ' Berlin'    ok
+  redsquare   landmark token ' Square'    says ' Moscow'    ok
+  cache check: max |logit diff| = 0.0000
+  eiffel      done (4 donors, 546s)
+  colosseum   done (4 donors, 882s)
+  pyramid     done (4 donors, 1217s)
+  kangaroo    done (4 donors, 1556s)
+  mounties    done (4 donors, 1891s)
+  acropolis   done (4 donors, 2226s)
+  greatwall   done (4 donors, 2561s)
+  sushi       done (4 donors, 2893s)
+  brandenburg done (4 donors, 3225s)
+  redsquare   done (4 donors, 3560s)
+
+J-lens v4: edits at the LANDMARK's last token, capital template
+frac = share of the way to the donor answer; flip = donor answer became top-1.
+window = depth range where flip rate >= 50%.
+
+Qwen3-1.7B  (7 prompts correct, 4536 runs)
+  readout at landmark, country first in top 10:  J-lens 6/7 prompts, median depth 0.296   |   logit lens 3/7, median depth 0.37
+  method     best  depth  flip%   frac       window   flip% by depth (~10% steps)
+  full@1       13   0.48     50   0.53    0.48-0.63     0  18  43  39  46  46  46  46  46  43   0   0   0   0
+  jlens@1      10   0.37     29   0.30            -     0   0   0   0   4  29  18  18  11   4   0   0   0   0
+  jlens@2      10   0.37     46   0.57            -     0   0   4  25  39  46  39  46  36  43   0   0   0   0
+  jlens@4      11   0.41     61   0.70    0.37-0.59     0   0  18  39  43  50  50  46  50  46   0   0   0   0
+  rand@4        6   0.22      0   0.06            -     0   0   0   0   0   0   0   0   0   0   0   0   0   0
+  raw@4        11   0.41     32   0.37            -     0   0   0   7  11  21  29  25  32  25   0   0   0   0
+
+Qwen3-4B  (9 prompts correct, 7560 runs)
+  readout at landmark, country first in top 10:  J-lens 8/9 prompts, median depth 0.3   |   logit lens 5/9, median depth 0.286
+  method     best  depth  flip%   frac       window   flip% by depth (~10% steps)
+  full@1       11   0.31     94   0.81    0.14-0.66    11  33  81  86  92  89  89  86   0   0   0   0
+  jlens@1      13   0.37     22   0.32            -     0   0   0   0  17  11  14   8   0   0   0   0
+  jlens@2      19   0.54     75   0.70    0.29-0.66     0   0   0  17  72  72  75  72   0   0   0   0
+  jlens@4      23   0.66     83   0.79    0.23-0.66     0   0   6  81  81  81  81  81   0   0   0   0
+  rand@4       13   0.37      0   0.06            -     0   0   0   0   0   0   0   0   0   0   0   0
+  raw@4        22   0.63     72   0.66    0.29-0.66     0   0   3  19  69  61  69  69   0   0   0   0
+
+Qwen3-8B  (10 prompts correct, 4320 runs)
+  readout at landmark, country first in top 10:  J-lens 9/10 prompts, median depth 0.286   |   logit lens 9/10, median depth 0.343
+  method     best  depth  flip%   frac       window   flip% by depth (~10% steps)
+  full@1        8   0.23     80   0.77    0.17-0.63    12  28  45  78  80  80  78  75  78  75  72  68   2   0   0   0   0   0
+  jlens@1      14   0.40     40   0.39            -     0   0   0   0   0  12  38  40  35  32  32  20   0   0   0   0   0   0
+  jlens@2      12   0.34     70   0.72    0.29-0.63     0   0   0   2  15  55  70  65  68  60  57  62   2   0   0   0   0   0
+  jlens@4      12   0.34     82   0.87    0.23-0.63     0   0   0  10  55  68  82  75  68  68  68  60  10   8   0   0   0   0
+  rand@4       12   0.34      0   0.04            -     0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+  raw@4        22   0.63     62   0.64    0.34-0.63     0   0   0   2  22  48  60  57  60  60  60  62  10   0   0   0   0   0
+
+Qwen3-14B  (10 prompts correct, 4800 runs)
+  readout at landmark, country first in top 10:  J-lens 10/10 prompts, median depth 0.282   |   logit lens 6/10, median depth 0.295
+  method     best  depth  flip%   frac       window   flip% by depth (~10% steps)
+  full@1       10   0.26     95   0.81    0.05-0.61    15  78  92  95  78  70  65   2   0   0
+  jlens@1      14   0.36     32   0.33            -     0   0   0   8  22  18   2   0   0   0
+  jlens@2      14   0.36     75   0.71    0.31-0.61     0   0  18  68  72  65  60   2   0   0
+  jlens@4      12   0.31     88   0.87    0.20-0.61     0   0  57  88  80  70  72   8   0   0
+  rand@4       18   0.46      0   0.02            -     0   0   0   0   0   0   0   0   0   0
+  raw@4        20   0.51     68   0.60    0.36-0.56     0   0  18  45  55  68  48   2   0   0
+

@@ -1,0 +1,19 @@
+J-lens size ladder v2 (stats over correctly answered two-hop prompts)
+
+                            Qwen3-1.7B      Qwen3-4B      Qwen3-8B     Qwen3-14B
+n_layers                            28            36            36            40
+two_hop_correct                  17/31         21/31         23/31         24/31
+one_hop_correct                  12/12         12/12         12/12         11/12
+inter_readable_pct                  82            81            83            83
+inter_best_rank_med                  3             2             2           2.0
+baseline_best_rank_med          1043.0         300.5           310        425.25
+inter_layers_med                     5            11             8           8.5
+baseline_layers_med                0.0             0             0           0.0
+inter_first_depth_med            0.778         0.686         0.686         0.641
+inter_best_depth_med             0.815         0.686         0.743         0.756
+ans_depth_two_hop_med            0.741         0.686         0.686         0.667
+ans_depth_one_hop_med            0.704         0.657         0.686         0.641
+n_pairs                             10            11            11            11
+
+readable = rank <= 10. baseline = same intermediate read on unrelated prompts.
+ans_depth_* = depth where the answer first becomes readable, two-hop vs its one-hop control.

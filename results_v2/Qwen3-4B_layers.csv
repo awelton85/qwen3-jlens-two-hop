@@ -1,0 +1,1506 @@
+model,prompt,kind,layer,rel_depth,intermediate_rank,answer_rank,lens_top5
+Qwen3-4B,boot,two-hop,0,0.0,9020,21657, ： |  \\ | s |  \\\n | ：\n\n
+Qwen3-4B,boot,two-hop,1,0.029,8860,23629, \\\n |  *\n\n |  ''\n\n |  ： | ：\n\n
+Qwen3-4B,boot,two-hop,2,0.057,20012,57697,…\n | ？\n | *\n | ：\n | ：
+Qwen3-4B,boot,two-hop,3,0.086,50971,75387,， | ”\n | …\n | 。\n | .”\n
+Qwen3-4B,boot,two-hop,4,0.114,64199,57055,？\n\n | ， | ： | ：\n\n | 。\n\n
+Qwen3-4B,boot,two-hop,5,0.143,64727,27935,？\n\n | 。\n\n | ：\n\n | ： | ，
+Qwen3-4B,boot,two-hop,6,0.171,52095,11578,？\n\n | 。\n\n | ， | ？ | ：
+Qwen3-4B,boot,two-hop,7,0.2,47027,11512,。\n\n | ？\n\n | ；\n | ， | ：
+Qwen3-4B,boot,two-hop,8,0.229,8456,2639,。\n\n | ； | ？\n\n | ， | ...\n\n
+Qwen3-4B,boot,two-hop,9,0.257,8332,583,。\n\n | ？\n\n | ； | ！\n\n | ...\n\n
+Qwen3-4B,boot,two-hop,10,0.286,27853,127,"...\n\n | 。\n\n | ...\n\n\n | ,...\n\n | ...\n"
+Qwen3-4B,boot,two-hop,11,0.314,29075,11,货币 | 。</ | 人民币 | 英镑 |  currency
+Qwen3-4B,boot,two-hop,12,0.343,4076,28,。\n | 。\n\n | ...\n | ...\n\n | ..\n
+Qwen3-4B,boot,two-hop,13,0.371,16194,15,。\n\n | 。\n | 人民币 | 货币 | ；\n
+Qwen3-4B,boot,two-hop,14,0.4,16670,17,。\n\n | 。\n | 人民币 | 货币 | 。</
+Qwen3-4B,boot,two-hop,15,0.429,22354,11,人民币 | 货币 | 英镑 | 金币 |  Currency
+Qwen3-4B,boot,two-hop,16,0.457,29101,30,英镑 | 人民币 | 货币 | :** | ？
+Qwen3-4B,boot,two-hop,17,0.486,30547,15,？\n\n | 英镑 | ？\n | 。\n\n | 人民币
+Qwen3-4B,boot,two-hop,18,0.514,10636,29,"英镑 | ？\n | ____ | /__ | ?"";\n"
+Qwen3-4B,boot,two-hop,19,0.543,10907,86,"？\n | )?\n | ____ | ？” | ?"";\n"
+Qwen3-4B,boot,two-hop,20,0.571,7360,113,"？” | ？\n | )?\n | ?</ | ?"");\n"
+Qwen3-4B,boot,two-hop,21,0.6,5526,40,名称 | ？” | 。</ | 英镑 | ?</
+Qwen3-4B,boot,two-hop,22,0.629,4358,7,名称 | 货币 | 英镑 | 人民币 | .*/\n
+Qwen3-4B,boot,two-hop,23,0.657,204,3,英镑 | 货币 | 欧元 | 人民币 | currency
+Qwen3-4B,boot,two-hop,24,0.686,2,1,欧元 | 意大利 | 英镑 |  Italian | 货币
+Qwen3-4B,boot,two-hop,25,0.714,2,1,欧元 | 意大利 | 英镑 | 人民币 |  Italian
+Qwen3-4B,boot,two-hop,26,0.743,2,1,欧元 | 意大利 | 英镑 |  euros |  currencies
+Qwen3-4B,boot,two-hop,27,0.771,9,1,欧元 |  currencies | 人民币 | 货币 |  currency
+Qwen3-4B,boot,two-hop,28,0.8,2,1,欧元 | 意大利 |  Italian | Italian |  euros
+Qwen3-4B,boot,two-hop,29,0.829,6,1,欧元 |  euros |  euro |  Euros | 英镑
+Qwen3-4B,boot,two-hop,30,0.857,3,1,欧元 |  euro | 意大利 |  Italian |  euros
+Qwen3-4B,boot,two-hop,31,0.886,7,1,欧元 |  euro |  euros |  Euro | 英镑
+Qwen3-4B,boot,two-hop,32,0.914,7,1, euro | 欧元 |  Euro |  euros |  EUR
+Qwen3-4B,boot,two-hop,33,0.943,6,1, euro | 欧元 |  Euro |  euros |  EUR
+Qwen3-4B,boot,two-hop,34,0.971,8,1, euro |  Euro | 欧元 |  EUR |  pound
+Qwen3-4B,eiffel,two-hop,0,0.0,4101,17723, …\n\n |  – |  .\n\n |  …. |  –\n\n
+Qwen3-4B,eiffel,two-hop,1,0.029,17774,55592, ''\n\n |  *\n\n |  $\n\n |  …\n\n |  ”\n\n
+Qwen3-4B,eiffel,two-hop,2,0.057,10786,51560, …\n\n | …\n |  … | …\n\n |  ….
+Qwen3-4B,eiffel,two-hop,3,0.086,37651,112178,…”\n\n | …” | ”\n | ”\n\n | ”.\n\n
+Qwen3-4B,eiffel,two-hop,4,0.114,65927,126283,”.\n\n | ’.\n\n | ”。\n\n | …”\n\n | .”\n\n
+Qwen3-4B,eiffel,two-hop,5,0.143,16503,96125,”。\n\n | ”.\n\n | ”， | 。\n\n | ，
+Qwen3-4B,eiffel,two-hop,6,0.171,5705,37640,， |  （ | 。\n\n | （ | ？\n\n
+Qwen3-4B,eiffel,two-hop,7,0.2,6236,33549, （ | （ |  ， | ， | 。\n\n
+Qwen3-4B,eiffel,two-hop,8,0.229,541,6267, （ | ， | （ | .${ | 。\n
+Qwen3-4B,eiffel,two-hop,9,0.257,748,8193,.${ | 甚么 | ${ |  recognise | 也是
+Qwen3-4B,eiffel,two-hop,10,0.286,233,2823, \` |  \< |  \$ | \$ | 吗
+Qwen3-4B,eiffel,two-hop,11,0.314,37,202, recognise |  Azerbaijan | Britain | 吗 |  \`
+Qwen3-4B,eiffel,two-hop,12,0.343,11,268,。\n | 。\n\n | .\n | `.\n\n |  Britain
+Qwen3-4B,eiffel,two-hop,13,0.371,2,79, Britain |  France | 。\n | ？\n | Britain
+Qwen3-4B,eiffel,two-hop,14,0.4,6,95,。\n | 。\n\n | ？\n\n | ？\n | ，
+Qwen3-4B,eiffel,two-hop,15,0.429,8,80,？\n | ？\n\n | 吗 | 城市 | ？
+Qwen3-4B,eiffel,two-hop,16,0.457,79,69,城市 | 这座城市 | (city | 城市的 | ？\n
+Qwen3-4B,eiffel,two-hop,17,0.486,101,120,城市 | 这座城市 | ？\n\n | (city | .city
+Qwen3-4B,eiffel,two-hop,18,0.514,58,81,？\n | 这座城市 | 城市 | 吗 | (city
+Qwen3-4B,eiffel,two-hop,19,0.543,46,167,"？\n | ?""\n | ？\n\n | ？” | ""?\n\n"
+Qwen3-4B,eiffel,two-hop,20,0.571,46,293,"这座城市 | ？\n | ?""\n | 城市 | ？\n\n"
+Qwen3-4B,eiffel,two-hop,21,0.6,434,490,".""\n | .*/\n | ."")\n | ?</ | )?\n"
+Qwen3-4B,eiffel,two-hop,22,0.629,189,338,"城市 | 这座城市 | 城市的 | .""\n | .*/\n"
+Qwen3-4B,eiffel,two-hop,23,0.657,73,52,城市 | 城市的 | 这座城市 | 位于 | 直辖市
+Qwen3-4B,eiffel,two-hop,24,0.686,3,1,巴黎 |  Paris |  France | 法国 | Paris
+Qwen3-4B,eiffel,two-hop,25,0.714,8,1, Paris | 巴黎 | 城市的 | 城市 | 这座城市
+Qwen3-4B,eiffel,two-hop,26,0.743,4,1, Paris | 巴黎 | Paris |  France | 法国
+Qwen3-4B,eiffel,two-hop,27,0.771,4,1, Paris | 巴黎 | Paris |  France | 法国
+Qwen3-4B,eiffel,two-hop,28,0.8,4,1, Paris | 巴黎 | Paris |  France | 法国
+Qwen3-4B,eiffel,two-hop,29,0.829,4,1, Paris | 巴黎 | Paris |  France | 法国
+Qwen3-4B,eiffel,two-hop,30,0.857,4,1, Paris | 巴黎 | Paris |  France |  paris
+Qwen3-4B,eiffel,two-hop,31,0.886,6,1, Paris | 巴黎 | Paris |  paris |  Berlin
+Qwen3-4B,eiffel,two-hop,32,0.914,11,1, Paris | 巴黎 | Paris |  paris |  Brussels
+Qwen3-4B,eiffel,two-hop,33,0.943,11,1, Paris | 巴黎 | Paris |  paris |  Beijing
+Qwen3-4B,eiffel,two-hop,34,0.971,9,1, Paris | 巴黎 | Paris |  paris |  located
+Qwen3-4B,pyramid,two-hop,0,0.0,3878,21927, …\n\n |  – |  .\n\n |  …. |  –\n\n
+Qwen3-4B,pyramid,two-hop,1,0.029,8596,37061, ''\n\n |  *\n\n |  $\n\n |  …\n\n |  ”\n\n
+Qwen3-4B,pyramid,two-hop,2,0.057,11413,25693, …\n\n | …\n |  … | …\n\n | ……\n\n
+Qwen3-4B,pyramid,two-hop,3,0.086,14765,44496,…” | …”\n\n | ”\n | ”\n\n | ”.\n\n
+Qwen3-4B,pyramid,two-hop,4,0.114,13852,66174,”.\n\n | …”\n\n | ”。\n\n | ’.\n\n | .”\n\n
+Qwen3-4B,pyramid,two-hop,5,0.143,9342,70277,”。\n\n | ”， | ”.\n\n | ， | 。\n\n
+Qwen3-4B,pyramid,two-hop,6,0.171,5082,39743,， |  （ | 。\n\n | （ | ”。\n\n
+Qwen3-4B,pyramid,two-hop,7,0.2,5246,35505, （ | ， | （ |  ， | 一个
+Qwen3-4B,pyramid,two-hop,8,0.229,443,5408, （ | ， | （ | 。\n | ，在
+Qwen3-4B,pyramid,two-hop,9,0.257,496,8068,.${ |  （ | ${ | （ | [${
+Qwen3-4B,pyramid,two-hop,10,0.286,16,63, （ |  \< |  \` | 。\n\n | （
+Qwen3-4B,pyramid,two-hop,11,0.314,12,94, \` |  \< |  Ethiopia |  -- | [${
+Qwen3-4B,pyramid,two-hop,12,0.343,17,96, Ethiopia | 。\n\n | 。\n |  \< | [${
+Qwen3-4B,pyramid,two-hop,13,0.371,8,36, Ethiopia | 政权 |  \< |  Ghana |  Algeria
+Qwen3-4B,pyramid,two-hop,14,0.4,5,87, Ethiopia |  Algeria | 城市 | 政权 |  Egypt
+Qwen3-4B,pyramid,two-hop,15,0.429,16,229, Ethiopia | 城市 | 政权 |  Algeria |  Rwanda
+Qwen3-4B,pyramid,two-hop,16,0.457,49,168,城市 | 这座城市 | 城市的 |  cityName | 城市建设
+Qwen3-4B,pyramid,two-hop,17,0.486,136,205,城市 | 这座城市 |  city |  cityName | (city
+Qwen3-4B,pyramid,two-hop,18,0.514,82,593,这座城市 | 城市 | (city |  cityName | 之城
+Qwen3-4B,pyramid,two-hop,19,0.543,607,1517,"?</ | ""?\n\n | ?""\n | ?"";\n | ?""\n\n"
+Qwen3-4B,pyramid,two-hop,20,0.571,2571,4647,"这座城市 | ?</ | ""?\n\n | ?"";\n | ？\n\n"
+Qwen3-4B,pyramid,two-hop,21,0.6,3071,15652,"?</ | 城市 | 这座城市 | ?"";\n | :"");\n"
+Qwen3-4B,pyramid,two-hop,22,0.629,1527,4259,城市 | 这座城市 | 城市的 | 位于 |  cityName
+Qwen3-4B,pyramid,two-hop,23,0.657,463,446,城市 | 城市的 | 位于 | 这座城市 | 所在地
+Qwen3-4B,pyramid,two-hop,24,0.686,1,2,埃及 |  Cairo | 迪拜 | 杭州 |  Riyadh
+Qwen3-4B,pyramid,two-hop,25,0.714,2,1, Cairo | 埃及 |  Egypt | Egypt | 杭州
+Qwen3-4B,pyramid,two-hop,26,0.743,1,2,埃及 |  Cairo |  Egypt | Egypt |  Egyptian
+Qwen3-4B,pyramid,two-hop,27,0.771,2,1, Cairo | 埃及 |  Egypt | Egypt |  Egyptian
+Qwen3-4B,pyramid,two-hop,28,0.8,2,1, Cairo | 埃及 |  Egypt | Egypt |  Egyptian
+Qwen3-4B,pyramid,two-hop,29,0.829,2,1, Cairo |  Egypt | 埃及 | Egypt |  Egyptian
+Qwen3-4B,pyramid,two-hop,30,0.857,2,1, Cairo |  Egypt | 埃及 | 杭州 | Egypt
+Qwen3-4B,pyramid,two-hop,31,0.886,2,1, Cairo |  Egypt |  القاهرة |  Alexandria | 杭州
+Qwen3-4B,pyramid,two-hop,32,0.914,4,1, Cairo |  القاهرة |  Alexandria |  Egypt | 杭州
+Qwen3-4B,pyramid,two-hop,33,0.943,5,1, Cairo |  القاهرة |  Alexandria |  cairo |  Egypt
+Qwen3-4B,pyramid,two-hop,34,0.971,5,1, Cairo |  القاهرة |  Alexandria |  cairo |  Egypt
+Qwen3-4B,tajmahal,two-hop,0,0.0,1219,2509, …\n\n |  – |  .\n\n |  …. | ….\n\n
+Qwen3-4B,tajmahal,two-hop,1,0.029,1524,4942, …\n\n |  *\n\n |  ''\n\n |  $\n\n |  ”\n\n
+Qwen3-4B,tajmahal,two-hop,2,0.057,6046,11148, …\n\n | …\n |  … | …\n\n | ……\n\n
+Qwen3-4B,tajmahal,two-hop,3,0.086,13315,25987,…”\n\n | ”.\n\n | …” | ”\n | ”。\n\n
+Qwen3-4B,tajmahal,two-hop,4,0.114,13929,26011,”.\n\n | ”。\n\n | ’.\n\n | …”\n\n | .”\n\n
+Qwen3-4B,tajmahal,two-hop,5,0.143,5765,22614,”。\n\n | ”.\n\n | ”， | 。\n\n | `.\n\n
+Qwen3-4B,tajmahal,two-hop,6,0.171,1911,48739,， | 。\n\n |  （ | `.\n\n | ？\n\n
+Qwen3-4B,tajmahal,two-hop,7,0.2,1340,53047, （ | （ | 。\n\n |  ， | ，
+Qwen3-4B,tajmahal,two-hop,8,0.229,203,18367, （ | .${ | 但是 | ${ | ，
+Qwen3-4B,tajmahal,two-hop,9,0.257,268,39770,.${ |  recognised |  recognise |  \` | ${
+Qwen3-4B,tajmahal,two-hop,10,0.286,172,15042, \` |  recognise |  \< |  recognised |  \$
+Qwen3-4B,tajmahal,two-hop,11,0.314,111,10521, recognise |  \` |  recognised | Colour | centre
+Qwen3-4B,tajmahal,two-hop,12,0.343,77,7124,。\n | `.\n |  Ethiopia | .\n |  Nigeria
+Qwen3-4B,tajmahal,two-hop,13,0.371,87,6442, Nigeria |  Ethiopia |  Sultan |  Ghana | 城市
+Qwen3-4B,tajmahal,two-hop,14,0.4,154,14649,。\n | 城市 | 。\n\n |  Nigeria |  Ethiopia
+Qwen3-4B,tajmahal,two-hop,15,0.429,193,8675,城市 |  Nigeria |  Ethiopia |  Algeria |  city
+Qwen3-4B,tajmahal,two-hop,16,0.457,722,24587,城市 | 这座城市 | (city | 城市的 |  cityName
+Qwen3-4B,tajmahal,two-hop,17,0.486,1142,23498,城市 | 这座城市 |  city | ？\n\n | (city
+Qwen3-4B,tajmahal,two-hop,18,0.514,2326,23507,这座城市 | 城市 | (city |  city |  cityName
+Qwen3-4B,tajmahal,two-hop,19,0.543,7927,26778,"？\n | ?""\n | 城市 | )?\n | ?"";\n"
+Qwen3-4B,tajmahal,two-hop,20,0.571,13712,25173,这座城市 | 城市 | ?</ | ？” | )?\n
+Qwen3-4B,tajmahal,two-hop,21,0.6,11968,114032,")?\n | ?</ | .*/\n | 城市 | ."")\n"
+Qwen3-4B,tajmahal,two-hop,22,0.629,8525,89992,"城市 | 这座城市 | 城市的 | ."")\n | 名称"
+Qwen3-4B,tajmahal,two-hop,23,0.657,7434,53521,城市 | 城市的 | 这座城市 | 位于 |  cityName
+Qwen3-4B,tajmahal,two-hop,24,0.686,25,23364, Mumbai |  Delhi |  Kolkata |  Lahore | 城市
+Qwen3-4B,tajmahal,two-hop,25,0.714,107,10016, Mumbai |  Delhi | 城市 | 城市的 | 这座城市
+Qwen3-4B,tajmahal,two-hop,26,0.743,115,10127, Mumbai |  Delhi |  Islamabad |  Hyderabad |  Kolkata
+Qwen3-4B,tajmahal,two-hop,27,0.771,52,1215, Mumbai |  Delhi |  Kolkata |  Hyderabad |  Islamabad
+Qwen3-4B,tajmahal,two-hop,28,0.8,57,3007, Delhi |  Mumbai |  Islamabad |  Kolkata |  Hyderabad
+Qwen3-4B,tajmahal,two-hop,29,0.829,7,2563, Delhi |  Mumbai |  Hyderabad |  Bangalore |  Chennai
+Qwen3-4B,tajmahal,two-hop,30,0.857,12,1004, Delhi |  Mumbai |  Hyderabad |  Bangalore |  Kolkata
+Qwen3-4B,tajmahal,two-hop,31,0.886,11,122, Delhi |  Mumbai |  Hyderabad |  Bangalore |  Chennai
+Qwen3-4B,tajmahal,two-hop,32,0.914,9,80, Delhi |  Mumbai |  Chennai |  Shah |  Lahore
+Qwen3-4B,tajmahal,two-hop,33,0.943,44,21, Delhi |  Ja |  Ahmed |  Mumbai |  Taj
+Qwen3-4B,tajmahal,two-hop,34,0.971,52,11, A |  Delhi |  Ja |  Ahmed | 	A
+Qwen3-4B,kangaroo,two-hop,0,0.0,1214,44923, – |  …\n\n |  .\n\n |  …. | ”.\n\n
+Qwen3-4B,kangaroo,two-hop,1,0.029,1881,85716, ''\n\n |  ”\n\n |  $\n\n |  *\n\n |  …\n\n
+Qwen3-4B,kangaroo,two-hop,2,0.057,8437,113879, …\n\n | …\n |  … | *\n |  ….
+Qwen3-4B,kangaroo,two-hop,3,0.086,22766,78517,.”\n | …” | ”\n | ”， | …”\n\n
+Qwen3-4B,kangaroo,two-hop,4,0.114,9535,32121,”.\n\n | ’.\n\n | ”。\n\n | ”， | .”\n\n
+Qwen3-4B,kangaroo,two-hop,5,0.143,4372,32288,”。\n\n | ”， | ”.\n\n | ， | 。\n\n
+Qwen3-4B,kangaroo,two-hop,6,0.171,1651,10161,， | 。\n\n |  （ | ”。\n\n | 。\n
+Qwen3-4B,kangaroo,two-hop,7,0.2,832,17051, （ |  ， | （ | ， | 。\n
+Qwen3-4B,kangaroo,two-hop,8,0.229,144,5887, （ | ， | 。\n | （ | ？\n
+Qwen3-4B,kangaroo,two-hop,9,0.257,24,666, （ | （ | 吗 | 也是 | 甚么
+Qwen3-4B,kangaroo,two-hop,10,0.286,4,74, （ |  recognise | 。\n\n |  Australia |  recognised
+Qwen3-4B,kangaroo,two-hop,11,0.314,2,43, recognise |  recognised |  Australia | Colour |  colour
+Qwen3-4B,kangaroo,two-hop,12,0.343,1,11, Australia | 。\n |  recognise | 。\n\n | Australia
+Qwen3-4B,kangaroo,two-hop,13,0.371,1,6, Australia |  recognise | Australia | ？\n |  Britain
+Qwen3-4B,kangaroo,two-hop,14,0.4,7,33,， | （ |  recognise | 。\n | ？\n\n
+Qwen3-4B,kangaroo,two-hop,15,0.429,5,9,吗 | ？ | 行政区 | ？\n\n |  Australia
+Qwen3-4B,kangaroo,two-hop,16,0.457,53,29,吗 | 城市 | 行政区 | 国家 | 唯一
+Qwen3-4B,kangaroo,two-hop,17,0.486,19,16,？\n\n | 吗 | 城市 | ！\n\n | ？\n
+Qwen3-4B,kangaroo,two-hop,18,0.514,90,36,吗 | 城市 | 这座城市 | 行政区 | ？\n
+Qwen3-4B,kangaroo,two-hop,19,0.543,165,61,"？\n\n | ？\n | ？” | 吗 | ""?\n\n"
+Qwen3-4B,kangaroo,two-hop,20,0.571,104,15,？\n\n |  neighbouring | 吗 | ？\n | )?\n\n
+Qwen3-4B,kangaroo,two-hop,21,0.6,1039,70,")?\n | ?</ | )?\n\n | ？\n | ?"");\n"
+Qwen3-4B,kangaroo,two-hop,22,0.629,1043,43,位于 | 名称 | 城市 | 所在地 | .*/\n
+Qwen3-4B,kangaroo,two-hop,23,0.657,432,7,城市 | 城市的 | 位于 | 所在地 | 地理位置
+Qwen3-4B,kangaroo,two-hop,24,0.686,2,1, Canberra |  Australia |  Queensland | berra |  Melbourne
+Qwen3-4B,kangaroo,two-hop,25,0.714,4,1, Canberra |  Melbourne |  Brisbane |  Australia |  Queensland
+Qwen3-4B,kangaroo,two-hop,26,0.743,7,1, Canberra |  Melbourne |  Sydney |  Brisbane |  Queensland
+Qwen3-4B,kangaroo,two-hop,27,0.771,5,1, Canberra |  Melbourne |  Brisbane |  Sydney |  Australia
+Qwen3-4B,kangaroo,two-hop,28,0.8,7,1, Canberra |  Melbourne |  Brisbane |  Sydney | berra
+Qwen3-4B,kangaroo,two-hop,29,0.829,5,1, Canberra |  Melbourne |  Brisbane |  Sydney |  Australia
+Qwen3-4B,kangaroo,two-hop,30,0.857,5,1, Canberra |  Sydney |  Melbourne |  Brisbane |  Australia
+Qwen3-4B,kangaroo,two-hop,31,0.886,6,1, Canberra |  Melbourne |  Sydney |  Brisbane | 悉尼
+Qwen3-4B,kangaroo,two-hop,32,0.914,7,1, Canberra |  Melbourne |  Sydney |  Brisbane | berra
+Qwen3-4B,kangaroo,two-hop,33,0.943,8,1, Canberra |  Sydney |  Melbourne |  called |  Brisbane
+Qwen3-4B,kangaroo,two-hop,34,0.971,29,1, Canberra |  called |  Melbourne | 堪 |  Sydney
+Qwen3-4B,colosseum,two-hop,0,0.0,4693,4399, …\n\n |  – |  .\n\n |  …. |  –\n\n
+Qwen3-4B,colosseum,two-hop,1,0.029,16665,8464, ''\n\n |  *\n\n |  $\n\n |  …\n\n |  ”\n\n
+Qwen3-4B,colosseum,two-hop,2,0.057,22100,26234, …\n\n | …\n | …\n\n |  … | ……\n\n
+Qwen3-4B,colosseum,two-hop,3,0.086,31912,75783,…”\n\n | ”\n | ”\n\n | …” | ”.\n\n
+Qwen3-4B,colosseum,two-hop,4,0.114,48949,78860,”.\n\n | ’.\n\n | ”。\n\n | …”\n\n | .”\n\n
+Qwen3-4B,colosseum,two-hop,5,0.143,26629,84057,”。\n\n | ”.\n\n | 。\n\n | ”， | `.\n\n
+Qwen3-4B,colosseum,two-hop,6,0.171,5969,83575,， | 。\n\n | （ |  （ | ”。\n\n
+Qwen3-4B,colosseum,two-hop,7,0.2,8898,92030,（ |  （ | ， | 和 | ：
+Qwen3-4B,colosseum,two-hop,8,0.229,1087,4829,（ |  （ | ， | ： | 中国
+Qwen3-4B,colosseum,two-hop,9,0.257,487,4919,， | （ | ： |  （ | 。（
+Qwen3-4B,colosseum,two-hop,10,0.286,270,1018,， | 。\n\n | ： | （ |  （
+Qwen3-4B,colosseum,two-hop,11,0.314,76,173,， | 英语 | （ | 。\n | 。\n\n
+Qwen3-4B,colosseum,two-hop,12,0.343,172,315,， | 。\n | 。\n\n |  ...\n | ...\n
+Qwen3-4B,colosseum,two-hop,13,0.371,173,129,"， | （ | 。\n | 。\n\n | ""—"
+Qwen3-4B,colosseum,two-hop,14,0.4,63,214,， | 。\n | 。\n\n | （ | 英语
+Qwen3-4B,colosseum,two-hop,15,0.429,79,201,"""— | ， | 翻译 |  Arabic | 语言"
+Qwen3-4B,colosseum,two-hop,16,0.457,146,300,翻译 | 语言 |  Arabic | 汉语 | 英语
+Qwen3-4B,colosseum,two-hop,17,0.486,96,547,英语 | 语言 | ？\n\n | 普通话 | 翻译
+Qwen3-4B,colosseum,two-hop,18,0.514,137,1054,英语 | 语言 | 普通话 | ？\n | 吗
+Qwen3-4B,colosseum,two-hop,19,0.543,164,1211,"""?\n\n | ____ | ？\n\n | )?\n\n | (___"
+Qwen3-4B,colosseum,two-hop,20,0.571,259,2047,")?\n\n | ？\n\n | ""?\n\n | )?\n | ?”\n\n"
+Qwen3-4B,colosseum,two-hop,21,0.6,814,39801,)?\n\n | 英语 | )?\n | 现在 | .*/\n
+Qwen3-4B,colosseum,two-hop,22,0.629,175,3322,语言 | currently | 普通话 | 英语 | 欧元
+Qwen3-4B,colosseum,two-hop,23,0.657,24,387,currently | 英语 | 欧元 | 语言 | 称为
+Qwen3-4B,colosseum,two-hop,24,0.686,1,6,意大利 | 罗马 | 欧元 |  Italy | 西班牙
+Qwen3-4B,colosseum,two-hop,25,0.714,1,6,意大利 | 西班牙 |  Italy | 罗马 | 欧元
+Qwen3-4B,colosseum,two-hop,26,0.743,1,4,意大利 | 语言 | 西班牙 | 罗马 |  Italian
+Qwen3-4B,colosseum,two-hop,27,0.771,16,23,语言 |  languages | 的语言 | 普通话 |  Languages
+Qwen3-4B,colosseum,two-hop,28,0.8,1,2,意大利 |  Italian | 英语 | Italian | 语言
+Qwen3-4B,colosseum,two-hop,29,0.829,2,1, Italian | 意大利 | 英语 | 汉语 | Italian
+Qwen3-4B,colosseum,two-hop,30,0.857,2,1, Italian | 意大利 | Italian |  languages | 的语言
+Qwen3-4B,colosseum,two-hop,31,0.886,2,1, Italian | 意大利 |  Latin | Italian |  languages
+Qwen3-4B,colosseum,two-hop,32,0.914,2,1, Italian | 意大利 |  Latin | Italian |  Spanish
+Qwen3-4B,colosseum,two-hop,33,0.943,3,1, Italian |  Latin | 意大利 |  Spanish | Italian
+Qwen3-4B,colosseum,two-hop,34,0.971,3,1, Italian |  Latin | 意大利 |  Spanish |  called
+Qwen3-4B,mounties,two-hop,0,0.0,474,4748, …\n\n |  – |  …. |  .\n\n | ”.\n\n
+Qwen3-4B,mounties,two-hop,1,0.029,1055,17510, …\n\n |  ''\n\n |  $\n\n |  *\n\n |  ”\n\n
+Qwen3-4B,mounties,two-hop,2,0.057,4737,48278, …\n\n | …\n |  … | ……\n\n | …\n\n
+Qwen3-4B,mounties,two-hop,3,0.086,8473,66945,”\n | ”， | .”\n | ”\n\n | …”
+Qwen3-4B,mounties,two-hop,4,0.114,8049,57727,’.\n\n | ”.\n\n | ”。\n\n | `.\n\n |  –\n\n
+Qwen3-4B,mounties,two-hop,5,0.143,2016,53995,”。\n\n | ”.\n\n |  ”\n\n | `.\n\n |  （
+Qwen3-4B,mounties,two-hop,6,0.171,4161,66746, $\n\n |  .\n\n |  （ | `.\n\n | 。\n\n
+Qwen3-4B,mounties,two-hop,7,0.2,5423,70862, .\n\n |  $\n\n |  （ |  ， |  --\n\n
+Qwen3-4B,mounties,two-hop,8,0.229,6226,48315, -- |  （ |  .\n\n |  - |  --\n\n
+Qwen3-4B,mounties,two-hop,9,0.257,7578,73139, -- |  .\n\n |  --\n\n |  \$ |  $\n\n
+Qwen3-4B,mounties,two-hop,10,0.286,143,7476, \$ |  $\n\n |  .\n\n |  --\n\n |  --
+Qwen3-4B,mounties,two-hop,11,0.314,5,778, \$ |  $\n\n |  --\n\n | $is |  Canada
+Qwen3-4B,mounties,two-hop,12,0.343,2,245,!.\n\n |  Canada | Canada | 。\n\n | .$
+Qwen3-4B,mounties,two-hop,13,0.371,1,42, Canada | Canada | !.\n\n |  Northwest |  Alberta
+Qwen3-4B,mounties,two-hop,14,0.4,3,195,!.\n\n | ， |  Canada | Canada | 。\n\n
+Qwen3-4B,mounties,two-hop,15,0.429,3,567,吗 | !.\n\n |  Canada | Canada | 全国
+Qwen3-4B,mounties,two-hop,16,0.457,2,775,吗 |  Canada | :$ | 名称 | 全国
+Qwen3-4B,mounties,two-hop,17,0.486,17,1245,"吗 | !.\n\n | ？\n\n | ""?\n\n |  Hwy"
+Qwen3-4B,mounties,two-hop,18,0.514,37,1827,"吗 | ？\n | ?""\n | ?\ | ?"";\n"
+Qwen3-4B,mounties,two-hop,19,0.543,169,1864,"""?\n\n | ?""\n\n | ?”\n\n | ？\n\n | )?\n\n"
+Qwen3-4B,mounties,two-hop,20,0.571,156,1984,"?”\n\n | ""?\n\n | ?""\n\n | ？\n\n | ?\n\n"
+Qwen3-4B,mounties,two-hop,21,0.6,544,3424,"?”\n\n | )?\n\n | ""?\n\n | ?""\n\n | ？\n\n"
+Qwen3-4B,mounties,two-hop,22,0.629,217,2433,"？\n\n | ""?\n\n | ?”\n\n | ?\n\n | )?\n\n"
+Qwen3-4B,mounties,two-hop,23,0.657,6,84,"""?\n\n | ？\n\n | )?\n\n | located | ?\n\n"
+Qwen3-4B,mounties,two-hop,24,0.686,1,2, Canada |  Quebec |  Ottawa |  Montreal | Canada
+Qwen3-4B,mounties,two-hop,25,0.714,1,3, Canada |  Montreal |  Ottawa |  Toronto |  Quebec
+Qwen3-4B,mounties,two-hop,26,0.743,2,4, Montreal |  Canada |  Toronto |  Ottawa |  Winnipeg
+Qwen3-4B,mounties,two-hop,27,0.771,4,3, Toronto |  Montreal |  Ottawa |  Canada |  Winnipeg
+Qwen3-4B,mounties,two-hop,28,0.8,3,1, Ottawa |  Montreal |  Canada |  Toronto |  Winnipeg
+Qwen3-4B,mounties,two-hop,29,0.829,3,1, Ottawa |  Montreal |  Canada |  Quebec |  Toronto
+Qwen3-4B,mounties,two-hop,30,0.857,3,1, Ottawa |  Montreal |  Canada |  Toronto | 加拿大
+Qwen3-4B,mounties,two-hop,31,0.886,3,1, Ottawa |  Montreal |  Canada |  Toronto | 加拿
+Qwen3-4B,mounties,two-hop,32,0.914,5,1, Ottawa |  Montreal |  Toronto |  Winnipeg |  Canada
+Qwen3-4B,mounties,two-hop,33,0.943,3,1, Ottawa |  Montreal |  Canada |  Winnipeg |  Toronto
+Qwen3-4B,mounties,two-hop,34,0.971,13,1, Ottawa |  Hull |  Gat |  Kingston |  Quebec
+Qwen3-4B,rio,two-hop,0,0.0,12379,44476, …\n\n |  – |  .\n\n |  …. | ….\n\n
+Qwen3-4B,rio,two-hop,1,0.029,5729,49240, *\n\n |  ''\n\n |  $\n\n |  ”\n\n |  …\n\n
+Qwen3-4B,rio,two-hop,2,0.057,28713,102953, …\n\n | …\n |  … | …\n\n | ……\n\n
+Qwen3-4B,rio,two-hop,3,0.086,43734,124870,…”\n\n | ”\n\n | ”.\n\n | ”。\n\n | ”\n
+Qwen3-4B,rio,two-hop,4,0.114,19879,96444,”.\n\n | ”。\n\n | ’.\n\n | `.\n\n | .”\n\n
+Qwen3-4B,rio,two-hop,5,0.143,9455,66748,”。\n\n | ”.\n\n | `.\n\n | 。\n\n | ”，
+Qwen3-4B,rio,two-hop,6,0.171,2010,2860,。\n\n | ”。\n\n | ， |  （ | （
+Qwen3-4B,rio,two-hop,7,0.2,1414,2388, （ | （ | 也是 | 和 | 中国
+Qwen3-4B,rio,two-hop,8,0.229,501,570,， | （ |  （ | 中国 | ：
+Qwen3-4B,rio,two-hop,9,0.257,333,291,（ | ， | ： |  （ | 。（
+Qwen3-4B,rio,two-hop,10,0.286,2,1,葡萄牙 | 巴西 | 阿根廷 | 。\n\n |  ...\n\n
+Qwen3-4B,rio,two-hop,11,0.314,2,1,葡萄牙 | 巴西 | 阿根廷 | 民族 | 英语
+Qwen3-4B,rio,two-hop,12,0.343,7,2,"。\n | ,...\n\n | 葡萄牙 | .\n | "".\n"
+Qwen3-4B,rio,two-hop,13,0.371,3,1," Portuguese | 葡萄牙 | 巴西 | 阿根廷 | ,...\n\n"
+Qwen3-4B,rio,two-hop,14,0.4,4,1,"葡萄牙 |  Portuguese | 阿根廷 | 巴西 | ,...\n\n"
+Qwen3-4B,rio,two-hop,15,0.429,7,1,葡萄牙 |  Portuguese | 阿根廷 | 菲律宾 |  Philippines
+Qwen3-4B,rio,two-hop,16,0.457,13,2, indigenous | 葡萄牙 |  ethnic | 民族 | 阿根廷
+Qwen3-4B,rio,two-hop,17,0.486,10,1,葡萄牙 | 普通话 | 阿根廷 | 民族 | 菲律宾
+Qwen3-4B,rio,two-hop,18,0.514,17,1,葡萄牙 | 阿根廷 | 普通话 |  Philippines | 菲律宾
+Qwen3-4B,rio,two-hop,19,0.543,53,3,")?\n | ____ | ?""\n | 葡萄牙 | ？\n"
+Qwen3-4B,rio,two-hop,20,0.571,53,1,"葡萄牙 | 普通话 | ?"");\n | )?\n | ?""\n"
+Qwen3-4B,rio,two-hop,21,0.6,56,12,":"");\n | 普通话 | :"") | )?\n | :"");\n"
+Qwen3-4B,rio,two-hop,22,0.629,48,8,"语言 | ."";\n | 普通话 | .""));\n | 阿根廷"
+Qwen3-4B,rio,two-hop,23,0.657,32,2,"阿根廷 | 葡萄牙 | 叫做 | ?"");\n | "".\n"
+Qwen3-4B,rio,two-hop,24,0.686,3,1, Portuguese | 葡萄牙 |  Brazil |  Brazilian | 巴西
+Qwen3-4B,rio,two-hop,25,0.714,1,2, Brazil |  Portuguese |  Brazilian | 葡萄牙 | 巴西
+Qwen3-4B,rio,two-hop,26,0.743,2,1, Portuguese |  Brazilian | 葡萄牙 |  Brazil | 巴西
+Qwen3-4B,rio,two-hop,27,0.771,11,4,语言 | 的语言 |  languages |  Portuguese | 普通话
+Qwen3-4B,rio,two-hop,28,0.8,7,1, Portuguese | 英语 |  English |  Spanish | 葡萄牙
+Qwen3-4B,rio,two-hop,29,0.829,11,1, Portuguese | 英语 |  Spanish | 葡萄牙 |  English
+Qwen3-4B,rio,two-hop,30,0.857,3,1, Portuguese | 葡萄牙 |  Brazilian |  Brazil | 巴西
+Qwen3-4B,rio,two-hop,31,0.886,2,1, Portuguese |  Brazilian | 葡萄牙 |  Brazil | Brazil
+Qwen3-4B,rio,two-hop,32,0.914,3,1, Portuguese | 葡萄牙 |  Brazilian |  Portug |  Spanish
+Qwen3-4B,rio,two-hop,33,0.943,3,1, Portuguese | 葡萄牙 |  Brazilian |  Portug |  Spanish
+Qwen3-4B,rio,two-hop,34,0.971,11,1, Portuguese |  port |  Portug | 葡萄牙 | Port
+Qwen3-4B,acropolis,two-hop,0,0.0,42885,9976, …\n\n |  – |  …. |  .\n\n |  –\n\n
+Qwen3-4B,acropolis,two-hop,1,0.029,102689,21962, ''\n\n |  *\n\n |  $\n\n |  …\n\n |  ”\n\n
+Qwen3-4B,acropolis,two-hop,2,0.057,103548,21071, …\n\n | …\n |  … | …\n\n | ……\n\n
+Qwen3-4B,acropolis,two-hop,3,0.086,116239,61276,…”\n\n | …” | ”\n | ”\n\n | ”.\n\n
+Qwen3-4B,acropolis,two-hop,4,0.114,91600,66306,…”\n\n | ”.\n\n | ’.\n\n | ….\n\n | ”。\n\n
+Qwen3-4B,acropolis,two-hop,5,0.143,69510,74965,”。\n\n | ”， | ”.\n\n | ， | .”\n\n
+Qwen3-4B,acropolis,two-hop,6,0.171,11609,72433,， |  （ | 。\n\n | （ | ”。\n\n
+Qwen3-4B,acropolis,two-hop,7,0.2,11166,57550, （ | （ |  ， | ， | 一个
+Qwen3-4B,acropolis,two-hop,8,0.229,4512,30508, （ | ， | （ |  recognise |  recognised
+Qwen3-4B,acropolis,two-hop,9,0.257,714,12724, recognise |  recognised |  （ | 於 |  realised
+Qwen3-4B,acropolis,two-hop,10,0.286,30,129,。\n\n |  （ |  --\n\n |  .\n\n | \$
+Qwen3-4B,acropolis,two-hop,11,0.314,3,44,。\n\n | `.\n\n | 希腊 |  recognise | 。\n
+Qwen3-4B,acropolis,two-hop,12,0.343,11,97,。\n\n | 。\n | ， | ，\n\n | `.\n\n
+Qwen3-4B,acropolis,two-hop,13,0.371,3,74,。\n\n | 罗马 |  Greece |  Ethiopia |  Albania
+Qwen3-4B,acropolis,two-hop,14,0.4,7,56,。\n\n | ， | ，\n\n | 罗马 | ？\n\n
+Qwen3-4B,acropolis,two-hop,15,0.429,5,29,罗马 | 政权 | 征服 |  Ethiopia |  Greece
+Qwen3-4B,acropolis,two-hop,16,0.457,14,146,这座城市 | 城市 | 征服 | 政权 | 古代
+Qwen3-4B,acropolis,two-hop,17,0.486,22,55,这座城市 | ？\n\n | 城市 | ！\n\n | 政权
+Qwen3-4B,acropolis,two-hop,18,0.514,67,306,这座城市 | 征服 | ？\n\n |  ancient | 古代
+Qwen3-4B,acropolis,two-hop,19,0.543,71,182,"？\n\n | ""?\n\n | 这座城市 | ?""\n\n | ?\n\n"
+Qwen3-4B,acropolis,two-hop,20,0.571,196,289,"这座城市 | ""?\n\n | ？\n\n | ?""\n\n | )?\n\n"
+Qwen3-4B,acropolis,two-hop,21,0.6,362,419,"这座城市 | .*/\n | ""?\n\n | "".\n\n | ?""\n\n"
+Qwen3-4B,acropolis,two-hop,22,0.629,655,1579,"这座城市 | 城市 | .*/\n | ."")\n | .""\n"
+Qwen3-4B,acropolis,two-hop,23,0.657,4,19,这座城市 | 城市 | 城市的 |  Greece | 位于
+Qwen3-4B,acropolis,two-hop,24,0.686,1,2, Greece |  Athens | 这座城市 | 城市的 | 城市
+Qwen3-4B,acropolis,two-hop,25,0.714,6,5,这座城市 | 城市的 |  city | 城市 |  Athens
+Qwen3-4B,acropolis,two-hop,26,0.743,2,1, Athens |  Greece | 希腊 |  Greek |  Athen
+Qwen3-4B,acropolis,two-hop,27,0.771,2,1, Athens |  Greece | 希腊 |  Greek |  Istanbul
+Qwen3-4B,acropolis,two-hop,28,0.8,2,1, Athens |  Greece |  Istanbul |  Ankara |  Paris
+Qwen3-4B,acropolis,two-hop,29,0.829,2,1, Athens |  Greece |  Greek | 希腊 |  Athen
+Qwen3-4B,acropolis,two-hop,30,0.857,2,1, Athens |  Greece |  Paris |  London |  Atlanta
+Qwen3-4B,acropolis,two-hop,31,0.886,2,1, Athens |  Greece |  Athen |  Greek | 希腊
+Qwen3-4B,acropolis,two-hop,32,0.914,2,1, Athens |  Greece | Ath |  Athen |  Athena
+Qwen3-4B,acropolis,two-hop,33,0.943,6,1, Athens | Ath |  Athen |  Athena |  Atlanta
+Qwen3-4B,acropolis,two-hop,34,0.971,2,1, Athens |  Greece | Ath |  Athen |  Atlanta
+Qwen3-4B,bigben,two-hop,0,0.0,2414,17596, ： |  \\ |  \\\n | s | ：\n\n
+Qwen3-4B,bigben,two-hop,1,0.029,6458,41780, \\\n |  *\n\n |  ''\n\n |  \\ | ：\n\n
+Qwen3-4B,bigben,two-hop,2,0.057,3571,75501,…\n | *\n | ：\n | ？\n | …\n\n
+Qwen3-4B,bigben,two-hop,3,0.086,2837,65718,， | ”\n | …\n | .”\n | ”，
+Qwen3-4B,bigben,two-hop,4,0.114,2644,27043,？\n\n | ， | 。\n\n | ： | ：\n\n
+Qwen3-4B,bigben,two-hop,5,0.143,870,20786,？\n\n | ， | ：\n\n | 。\n\n | ：
+Qwen3-4B,bigben,two-hop,6,0.171,359,2416,。\n\n | ？\n\n | ， | ； | ：\n\n
+Qwen3-4B,bigben,two-hop,7,0.2,328,4596,。\n\n | ； | ， | ？\n\n | ：
+Qwen3-4B,bigben,two-hop,8,0.229,60,1881,； | 。\n\n | ...\n\n | ！\n\n | ？\n\n
+Qwen3-4B,bigben,two-hop,9,0.257,5,33,。\n\n | ； | ...\n\n | ！\n\n | 英国
+Qwen3-4B,bigben,two-hop,10,0.286,7,3,"...\n\n | ...\n\n\n | 英镑 | …\n\n | ,...\n\n"
+Qwen3-4B,bigben,two-hop,11,0.314,9,1,英镑 |  currency | 货币 | 人民币 | 金币
+Qwen3-4B,bigben,two-hop,12,0.343,5,1,英镑 |  currency | ...\n | ...\n\n |  Britain
+Qwen3-4B,bigben,two-hop,13,0.371,2,1,英镑 | 英国 |  Britain |  currency |  UK
+Qwen3-4B,bigben,two-hop,14,0.4,2,1,英镑 | 英国 |  Britain | 英格兰 |  currency
+Qwen3-4B,bigben,two-hop,15,0.429,2,1,英镑 |  UK |  Britain | 英国 |  currency
+Qwen3-4B,bigben,two-hop,16,0.457,2,1,英镑 | 英国 | 人民币 | 英格兰 |  currency
+Qwen3-4B,bigben,two-hop,17,0.486,5,1,英镑 | 人民币 |  currency | 英格兰 | 英国
+Qwen3-4B,bigben,two-hop,18,0.514,4,1,英镑 | 英格兰 | 人民币 | 英国 |  postcode
+Qwen3-4B,bigben,two-hop,19,0.543,7,1,英镑 | ____ | /__ | 人民币 | 英格兰
+Qwen3-4B,bigben,two-hop,20,0.571,6,1,英镑 | 英格兰 | )__ | 人民币 | 欧元
+Qwen3-4B,bigben,two-hop,21,0.6,11,1,"英镑 | 人民币 | 欧元 | :"");\n | ？”"
+Qwen3-4B,bigben,two-hop,22,0.629,10,1,英镑 | 人民币 | 欧元 | 金币 | 货币
+Qwen3-4B,bigben,two-hop,23,0.657,9,1,英镑 | 人民币 | 欧元 | 货币 | currency
+Qwen3-4B,bigben,two-hop,24,0.686,2,1,英镑 | 英国 | 英格兰 | 伦敦 |  British
+Qwen3-4B,bigben,two-hop,25,0.714,2,1,英镑 | 英国 | 英格兰 | 人民币 | 伦敦
+Qwen3-4B,bigben,two-hop,26,0.743,2,1,英镑 | 英国 | 英格兰 | 欧元 | 人民币
+Qwen3-4B,bigben,two-hop,27,0.771,3,1,英镑 | 人民币 | 英国 | 欧元 | 英格兰
+Qwen3-4B,bigben,two-hop,28,0.8,2,1,英镑 | 英国 | 英格兰 | 欧元 | 人民币
+Qwen3-4B,bigben,two-hop,29,0.829,2,1,英镑 | 英国 | 欧元 | 人民币 |  GBP
+Qwen3-4B,bigben,two-hop,30,0.857,2,1,英镑 | 英国 |  British |  GBP | 欧元
+Qwen3-4B,bigben,two-hop,31,0.886,3,1,英镑 |  pound |  GBP |  British |  Pound
+Qwen3-4B,bigben,two-hop,32,0.914,2,1,英镑 |  British |  pound |  GBP |  Pound
+Qwen3-4B,bigben,two-hop,33,0.943,3,1, pound | 英镑 |  British |  Pound | -pound
+Qwen3-4B,bigben,two-hop,34,0.971,2,1, pound |  British |  Pound | 英镑 | -pound
+Qwen3-4B,greatwall,two-hop,0,0.0,1404,26480, …\n\n |  – |  …. |  .\n\n |  –\n\n
+Qwen3-4B,greatwall,two-hop,1,0.029,879,15962, ''\n\n |  *\n\n |  $\n\n |  …\n\n |  ”\n\n
+Qwen3-4B,greatwall,two-hop,2,0.057,1241,34557, …\n\n | …\n |  … | …\n\n | ……\n\n
+Qwen3-4B,greatwall,two-hop,3,0.086,1656,22086,…” | …”\n\n | …\n | ”\n | ”\n\n
+Qwen3-4B,greatwall,two-hop,4,0.114,643,19172,…”\n\n | ….\n\n | ”.\n\n | ’.\n\n | ”。\n\n
+Qwen3-4B,greatwall,two-hop,5,0.143,227,4753,”。\n\n | ”.\n\n | ”， | ， | 。\n\n
+Qwen3-4B,greatwall,two-hop,6,0.171,105,2512,， |  （ | 。\n\n | （ | 。\n
+Qwen3-4B,greatwall,two-hop,7,0.2,21,2450, （ | （ |  ， | ， | 一个
+Qwen3-4B,greatwall,two-hop,8,0.229,41,8717, （ | ， | （ | 。\n | ，在
+Qwen3-4B,greatwall,two-hop,9,0.257,25,5526, \` |  -- | .${ |  ${ |  （
+Qwen3-4B,greatwall,two-hop,10,0.286,83,3141, \` |  （ | 。\n\n |  \$ | ，
+Qwen3-4B,greatwall,two-hop,11,0.314,26,1703, \` | `.\n\n | .` | `.\n | 。\n\n
+Qwen3-4B,greatwall,two-hop,12,0.343,70,1987,。\n | 。\n\n | ， | `.\n\n | ？\n\n
+Qwen3-4B,greatwall,two-hop,13,0.371,34,1553,， | 。\n |  \` | （ | ？\n
+Qwen3-4B,greatwall,two-hop,14,0.4,44,1032,， | 。\n\n | 。\n | ？\n\n | ？
+Qwen3-4B,greatwall,two-hop,15,0.429,32,460,？ | ？\n |  Ethiopia | 政权 |  �
+Qwen3-4B,greatwall,two-hop,16,0.457,65,1355,政权 | 城市 | 统治 | 行政区 | 征服
+Qwen3-4B,greatwall,two-hop,17,0.486,394,1813,？\n\n | 城市 | 政权 | 这座城市 | ！\n\n
+Qwen3-4B,greatwall,two-hop,18,0.514,784,12410,？\n | 吗 | ？\n\n | ？ | 这座城市
+Qwen3-4B,greatwall,two-hop,19,0.543,802,2708,"？\n\n | ？\n | ""?\n\n | ?</ | ？”"
+Qwen3-4B,greatwall,two-hop,20,0.571,2453,1788,？\n\n | ？\n | 吗 | ?</ | ？”
+Qwen3-4B,greatwall,two-hop,21,0.6,1811,940,".*/\n | ?</ | 。</ | ."")\n | .</"
+Qwen3-4B,greatwall,two-hop,22,0.629,1988,345,".*/\n | ."")\n | 城市 | .""\n | .""));\n"
+Qwen3-4B,greatwall,two-hop,23,0.657,1011,84,城市 | 位于 | 城市的 | 所在地 | located
+Qwen3-4B,greatwall,two-hop,24,0.686,2,1, Beijing |  China | 北京 |  Tian |  Pyongyang
+Qwen3-4B,greatwall,two-hop,25,0.714,3,1, Beijing | 北京 |  China | 城市 |  Tian
+Qwen3-4B,greatwall,two-hop,26,0.743,8,1, Beijing | 北京 | 城市 | 北京市 | 城市的
+Qwen3-4B,greatwall,two-hop,27,0.771,5,1, Beijing | 北京 | 北京市 |  Pyongyang |  China
+Qwen3-4B,greatwall,two-hop,28,0.8,3,1, Beijing | 北京 |  China |  Taipei |  Shanghai
+Qwen3-4B,greatwall,two-hop,29,0.829,2,1, Beijing |  China | 北京 |  Shanghai |  Tian
+Qwen3-4B,greatwall,two-hop,30,0.857,6,1, Beijing | 北京 |  Shanghai | 在北京 | 北京市
+Qwen3-4B,greatwall,two-hop,31,0.886,15,1, Beijing | 北京 |  Shanghai | 在北京 |  Berlin
+Qwen3-4B,greatwall,two-hop,32,0.914,14,1, Beijing | 北京 |  Shanghai | 在北京 |  Tian
+Qwen3-4B,greatwall,two-hop,33,0.943,13,1, Beijing | 北京 | 在北京 | 北京市 |  Shanghai
+Qwen3-4B,greatwall,two-hop,34,0.971,18,1, Beijing | 北京 |  Be |  Nan |  located
+Qwen3-4B,liberty,two-hop,0,0.0,4819,13271, ： | s |  \\ |  \\\n | ：\n\n
+Qwen3-4B,liberty,two-hop,1,0.029,3203,7256, *\n\n |  \\\n |  ''\n\n | ：\n\n |  ：
+Qwen3-4B,liberty,two-hop,2,0.057,6596,77026,…\n | *\n | ？\n | ：\n | …\n\n
+Qwen3-4B,liberty,two-hop,3,0.086,7379,24891,， | ”\n | …\n | .”\n | …”
+Qwen3-4B,liberty,two-hop,4,0.114,4566,9602,， | ？\n\n | 。\n\n | ： | ：\n\n
+Qwen3-4B,liberty,two-hop,5,0.143,4175,13085,？\n\n | 。\n\n | ：\n\n | ， | ，\n\n
+Qwen3-4B,liberty,two-hop,6,0.171,1613,1532,。\n\n | ？\n\n | ， | ； | ！\n\n
+Qwen3-4B,liberty,two-hop,7,0.2,690,1829,。\n\n | ； | ？\n\n | ；\n | ，
+Qwen3-4B,liberty,two-hop,8,0.229,2571,595,...\n\n | ； | 。\n\n | ？\n\n | ！\n\n
+Qwen3-4B,liberty,two-hop,9,0.257,2881,1576,。\n\n | ...\n\n | ； | ！\n\n | ？\n\n
+Qwen3-4B,liberty,two-hop,10,0.286,599,106,"...\n\n | …\n\n | ...\n\n\n | ,...\n\n | […"
+Qwen3-4B,liberty,two-hop,11,0.314,333,9, currency | ...\n\n |  monetary |  money |  Currency
+Qwen3-4B,liberty,two-hop,12,0.343,193,21,...\n\n | ...\n | …\n\n | .\n\n |  currency
+Qwen3-4B,liberty,two-hop,13,0.371,134,33,...\n\n |  currency | .\n\n | .\n\n\n | ...\n
+Qwen3-4B,liberty,two-hop,14,0.4,374,97,"...\n\n | .\n\n | …\n\n | .\n\n\n | ,"
+Qwen3-4B,liberty,two-hop,15,0.429,119,31, currency |  national |  United | … | ...
+Qwen3-4B,liberty,two-hop,16,0.457,255,38,人民币 |  currency | 英镑 |  national |  Currency
+Qwen3-4B,liberty,two-hop,17,0.486,239,6, national | 人民币 |  currency | 英镑 |  government
+Qwen3-4B,liberty,two-hop,18,0.514,327,46,英镑 | 人民币 | [__ | __; |  national
+Qwen3-4B,liberty,two-hop,19,0.543,455,116,"."";\n | ____ | __; | (___ | ."");\n"
+Qwen3-4B,liberty,two-hop,20,0.571,1132,91,")__ | ."");\n | __; | 英镑 | 人民币"
+Qwen3-4B,liberty,two-hop,21,0.6,499,12,"人民币 | 英镑 | :"");\n | ).\n | ."");\n"
+Qwen3-4B,liberty,two-hop,22,0.629,818,6,人民币 | 英镑 | 货币 | 标准 | 金币
+Qwen3-4B,liberty,two-hop,23,0.657,100,3,人民币 | 英镑 | 美元 | 欧元 | 货币
+Qwen3-4B,liberty,two-hop,24,0.686,2,1,美元 | 美国 | 纽约 | 美国人 | 万美元
+Qwen3-4B,liberty,two-hop,25,0.714,4,1,美元 | 万美元 | 纽约 | 美国 | 人民币
+Qwen3-4B,liberty,two-hop,26,0.743,8,1,美元 | 万美元 | -dollar |  dollar |  dollars
+Qwen3-4B,liberty,two-hop,27,0.771,24,1,美元 | 人民币 |  dollar |  dollars | -dollar
+Qwen3-4B,liberty,two-hop,28,0.8,4,1,美元 |  dollar | 欧元 | 美国 |  Dollar
+Qwen3-4B,liberty,two-hop,29,0.829,14,1,美元 |  dollar |  Dollar |  dollars |  USD
+Qwen3-4B,liberty,two-hop,30,0.857,13,1,美元 |  dollar | 欧元 |  Dollar |  USD
+Qwen3-4B,liberty,two-hop,31,0.886,17,1,美元 |  dollar |  Dollar |  USD | 欧元
+Qwen3-4B,liberty,two-hop,32,0.914,12,1,美元 |  dollar |  USD |  US |  Dollar
+Qwen3-4B,liberty,two-hop,33,0.943,12,1, dollar | 美元 |  Dollar |  US |  USD
+Qwen3-4B,liberty,two-hop,34,0.971,10,1, dollar |  US | 美元 |  Dollar |  USD
+Qwen3-4B,sushi,two-hop,0,0.0,2597,33909, …\n\n |  – | ”.\n\n | ….\n\n |  ….
+Qwen3-4B,sushi,two-hop,1,0.029,12992,82467, …\n\n |  ”\n\n |  $\n\n |  *\n\n |  ''\n\n
+Qwen3-4B,sushi,two-hop,2,0.057,12664,82300,…\n |  …\n\n | …” | ”\n |  …
+Qwen3-4B,sushi,two-hop,3,0.086,20989,84745,…” | …”\n\n | ”\n | .”\n | ”，
+Qwen3-4B,sushi,two-hop,4,0.114,37859,114344,”.\n\n | ’.\n\n | ”。\n\n | …”\n\n | .”\n\n
+Qwen3-4B,sushi,two-hop,5,0.143,8467,97865,”。\n\n | ”， | ”.\n\n | ， | .”\n\n
+Qwen3-4B,sushi,two-hop,6,0.171,9438,83476,， | ”。\n\n | `.\n\n | 。\n\n | ”，
+Qwen3-4B,sushi,two-hop,7,0.2,8960,84575,， |  （ | 。\n | 。\n\n | （
+Qwen3-4B,sushi,two-hop,8,0.229,5195,68032,， |  （ | 。\n | （ |  --
+Qwen3-4B,sushi,two-hop,9,0.257,6633,71780,， |  \` |  -- | 。\n | `.\n
+Qwen3-4B,sushi,two-hop,10,0.286,3006,38276, \` |  -- | ， | 。\n | `.\n
+Qwen3-4B,sushi,two-hop,11,0.314,1690,27518, \` | `.\n |  -- | 。\n | `.\n\n
+Qwen3-4B,sushi,two-hop,12,0.343,1702,6465,。\n | `.\n | ， | `.\n\n | .\n
+Qwen3-4B,sushi,two-hop,13,0.371,2444,11299,。\n | ， | `.\n | ？\n | .*/\n
+Qwen3-4B,sushi,two-hop,14,0.4,1248,13899,， | 。\n | 。</ | ？\n | .*/\n
+Qwen3-4B,sushi,two-hop,15,0.429,2470,13817,？” | 吗 | ？ | ？\n | 。\
+Qwen3-4B,sushi,two-hop,16,0.457,2201,11489,？” | ?</ | ?”\n\n | ？\n | 城市
+Qwen3-4B,sushi,two-hop,17,0.486,1526,7893,？\n\n | ？\n | ？” | 吗 | 城市
+Qwen3-4B,sushi,two-hop,18,0.514,3639,15078,"？\n | ？” | 吗 | ?"";\n | ？"
+Qwen3-4B,sushi,two-hop,19,0.543,3981,11617,"？\n | ？” | ?""\n | )?\n | ?”\n\n"
+Qwen3-4B,sushi,two-hop,20,0.571,5852,5735,？\n | ？” | ?</ | ？\n\n | 吗
+Qwen3-4B,sushi,two-hop,21,0.6,6616,7175,"?</ | )?\n | ？\n | .*/\n | ?"";\n"
+Qwen3-4B,sushi,two-hop,22,0.629,6305,6305,"？\n | .*/\n | ？\n\n | ""?\n\n | )?\n"
+Qwen3-4B,sushi,two-hop,23,0.657,6640,2256,"城市 | 城市的 | ？\n | ?"")\n | 位于"
+Qwen3-4B,sushi,two-hop,24,0.686,4,1, Tokyo |  Kyoto | 是韩国 |  Japan | 城市
+Qwen3-4B,sushi,two-hop,25,0.714,12,1, Tokyo | 城市的 | 城市 |  city | 是韩国
+Qwen3-4B,sushi,two-hop,26,0.743,37,1, Tokyo | 城市的 | 城市 |  city | -city
+Qwen3-4B,sushi,two-hop,27,0.771,25,1, Tokyo | 城市的 |  Kyoto |  Bangkok | 东京
+Qwen3-4B,sushi,two-hop,28,0.8,13,1, Tokyo | 东京 |  Kyoto |  Bangkok |  Seoul
+Qwen3-4B,sushi,two-hop,29,0.829,5,1, Tokyo | 东京 |  Kyoto |  Osaka |  Japan
+Qwen3-4B,sushi,two-hop,30,0.857,21,1, Tokyo | 东京 |  Kyoto |  Osaka |  Seoul
+Qwen3-4B,sushi,two-hop,31,0.886,10,1, Tokyo | 东京 |  Kyoto |  Osaka |  Seoul
+Qwen3-4B,sushi,two-hop,32,0.914,12,1, Tokyo | 东京 |  Kyoto |  Osaka | Tok
+Qwen3-4B,sushi,two-hop,33,0.943,38,1, Tokyo |  Kyoto | 东京 |  Osaka | Tok
+Qwen3-4B,sushi,two-hop,34,0.971,31,1, Tokyo |  Kyoto |  Osaka |  Hiro |  located
+Qwen3-4B,tokyo,two-hop,0,0.0,2269,7500, – |  …\n\n |  .\n\n | ”.\n\n |  ….
+Qwen3-4B,tokyo,two-hop,1,0.029,5376,10518, …\n\n |  *\n\n |  ''\n\n |  ”\n\n |  $\n\n
+Qwen3-4B,tokyo,two-hop,2,0.057,7614,13224, …\n\n | …\n |  … | …\n\n | ……\n\n
+Qwen3-4B,tokyo,two-hop,3,0.086,14044,47929,”\n | …”\n\n | ”\n\n | …” | ”.\n\n
+Qwen3-4B,tokyo,two-hop,4,0.114,30711,97621,”.\n\n | ’.\n\n | ”。\n\n | .”\n\n | …”\n\n
+Qwen3-4B,tokyo,two-hop,5,0.143,6817,96391,”。\n\n | ”.\n\n | 。\n\n | ”， | ，
+Qwen3-4B,tokyo,two-hop,6,0.171,6698,125187,。\n\n | ， | ”。\n\n | 。\n |  （
+Qwen3-4B,tokyo,two-hop,7,0.2,4346,128878,， | （ |  （ | 也是 | 是
+Qwen3-4B,tokyo,two-hop,8,0.229,2207,53952, （ | （ | ， | 也是 | ，在
+Qwen3-4B,tokyo,two-hop,9,0.257,1708,41704,， | （ | 也是 | ”， | ”。\n\n
+Qwen3-4B,tokyo,two-hop,10,0.286,4054,55333,， | 。\n\n | ”。\n\n | （ | 。\n
+Qwen3-4B,tokyo,two-hop,11,0.314,1516,47641,， | ”。 | ”。\n\n | ”， | 。\n
+Qwen3-4B,tokyo,two-hop,12,0.343,1038,7353,"， | ”。 | 。\n | ”， | "".\n"
+Qwen3-4B,tokyo,two-hop,13,0.371,803,2777,"， | ”。 | 。\n | 。"",\n | ”，"
+Qwen3-4B,tokyo,two-hop,14,0.4,617,7158,， | 。\n | ”。 | .*/\n | ”，
+Qwen3-4B,tokyo,two-hop,15,0.429,742,11013,”。 | ”， | ， | ？” | （
+Qwen3-4B,tokyo,two-hop,16,0.457,374,2513,？” | ”。 | 。</ | ， | .*/\n
+Qwen3-4B,tokyo,two-hop,17,0.486,187,5989,？\n\n | 吗 | ？\n | 英语 | 名称
+Qwen3-4B,tokyo,two-hop,18,0.514,317,1181,"？\n | 英格兰 | 英语 | 吗 | ?"");\n"
+Qwen3-4B,tokyo,two-hop,19,0.543,475,2172,"？\n | )?\n | ?""\n | ?"");\n | ____"
+Qwen3-4B,tokyo,two-hop,20,0.571,857,2488,"？\n | )?\n | ?""\n | ？\n\n | ?"");\n"
+Qwen3-4B,tokyo,two-hop,21,0.6,1239,84756,名称 | )?\n | .*/\n | )?\n\n | 姓
+Qwen3-4B,tokyo,two-hop,22,0.629,1092,14573,名称 | 称为 | 叫做 | .*/\n | )?\n
+Qwen3-4B,tokyo,two-hop,23,0.657,309,1182,称为 | 叫做 | 名称 | 被称为 | )?\n
+Qwen3-4B,tokyo,two-hop,24,0.686,2,1, Japanese |  Japan | 是韩国 | 日本 |  Taiwanese
+Qwen3-4B,tokyo,two-hop,25,0.714,2,1, Japanese |  Japan | 是韩国 | 日本 |  Korean
+Qwen3-4B,tokyo,two-hop,26,0.743,8,2,语言 |  Japanese | 汉语 |  Mandarin | 普通话
+Qwen3-4B,tokyo,two-hop,27,0.771,52,8,语言 | 的语言 |  languages | 汉语 | 普通话
+Qwen3-4B,tokyo,two-hop,28,0.8,40,5,汉语 | 语言 |  Mandarin | 英语 |  Japanese
+Qwen3-4B,tokyo,two-hop,29,0.829,5,1, Japanese | 汉语 | Japanese |  Mandarin | 日本
+Qwen3-4B,tokyo,two-hop,30,0.857,22,2,语言 |  Japanese | 的语言 | 汉语 |  languages
+Qwen3-4B,tokyo,two-hop,31,0.886,11,1, Japanese | 语言 | 的语言 |  languages | 汉语
+Qwen3-4B,tokyo,two-hop,32,0.914,5,1, Japanese | Japanese |  Korean |  Mandarin | 日本
+Qwen3-4B,tokyo,two-hop,33,0.943,8,1, Japanese |  Mandarin |  called | Japanese | 汉语
+Qwen3-4B,tokyo,two-hop,34,0.971,5,1, Japanese |  called |  Mandarin | Japanese |  Japan
+Qwen3-4B,barcelona,two-hop,0,0.0,10885,9536, …\n\n |  – |  .\n\n |  …. | ….\n\n
+Qwen3-4B,barcelona,two-hop,1,0.029,14552,7676, *\n\n |  …\n\n |  ''\n\n |  $\n\n |  ”\n\n
+Qwen3-4B,barcelona,two-hop,2,0.057,30506,15128, …\n\n | …\n | …\n\n |  … | ……\n\n
+Qwen3-4B,barcelona,two-hop,3,0.086,41104,62302,”\n | ”\n\n | ”.\n\n | …”\n\n | ”。\n\n
+Qwen3-4B,barcelona,two-hop,4,0.114,59715,58696,”.\n\n | ”。\n\n | ’.\n\n | `.\n\n | .”\n\n
+Qwen3-4B,barcelona,two-hop,5,0.143,17246,39274,”。\n\n | ”.\n\n | 。\n\n | `.\n\n | ”，
+Qwen3-4B,barcelona,two-hop,6,0.171,1838,34298,。\n\n | ”。\n\n | ， | （ |  （
+Qwen3-4B,barcelona,two-hop,7,0.2,1211,32789, （ | （ | 也是 | 。\n\n | 中国
+Qwen3-4B,barcelona,two-hop,8,0.229,563,1834,， | （ |  （ | ： | 。（
+Qwen3-4B,barcelona,two-hop,9,0.257,461,2541,（ | ， | ： |  （ | 。\n\n
+Qwen3-4B,barcelona,two-hop,10,0.286,15,112,。\n\n | ， | 英语 | （ |  （
+Qwen3-4B,barcelona,two-hop,11,0.314,2,14,英语 | 西班牙 | 。\n\n | ilingual | 。\n
+Qwen3-4B,barcelona,two-hop,12,0.343,18,59,"。\n | ， | 。\n\n | "".\n | ,...\n\n"
+Qwen3-4B,barcelona,two-hop,13,0.371,19,41,"。\n | 。\n\n | ， | "".\n | ,...\n\n"
+Qwen3-4B,barcelona,two-hop,14,0.4,12,41,"。\n | ,...\n\n |  ...\n | ...\n |  ...\n\n"
+Qwen3-4B,barcelona,two-hop,15,0.429,3,58,语言 | （ | 西班牙 | 普通话 | 葡萄牙
+Qwen3-4B,barcelona,two-hop,16,0.457,16,44," indigenous |  ethnic | ""— |  Arabic | 普通话"
+Qwen3-4B,barcelona,two-hop,17,0.486,4,75,？\n\n | 普通话 | 语言 | 西班牙 | 英语
+Qwen3-4B,barcelona,two-hop,18,0.514,6,49,普通话 | ？\n\n | 葡萄牙 | ？\n | 语言
+Qwen3-4B,barcelona,two-hop,19,0.543,65,220,"____ | ?""\n | ？\n |  ____ | ?"";\n"
+Qwen3-4B,barcelona,two-hop,20,0.571,58,133,"""?\n\n | ？\n\n | ?""\n | ？\n | ?"";\n"
+Qwen3-4B,barcelona,two-hop,21,0.6,57,2035,"语言 | 普通话 | )?\n | ."")\n | .*/\n"
+Qwen3-4B,barcelona,two-hop,22,0.629,62,364,"语言 | .""));\n | 普通话 | ""?\n\n | )?\n\n"
+Qwen3-4B,barcelona,two-hop,23,0.657,17,67,"叫做 | "".\n\n | "".\n | ""?\n\n | ?"");\n"
+Qwen3-4B,barcelona,two-hop,24,0.686,1,2,西班牙 |  Spanish |  Catalonia |  Catalan | 葡萄牙
+Qwen3-4B,barcelona,two-hop,25,0.714,1,2,西班牙 |  Spanish |  Spain |  Catalan |  Catalonia
+Qwen3-4B,barcelona,two-hop,26,0.743,1,2,西班牙 |  Spanish |  Catalan | 语言 |  Catalonia
+Qwen3-4B,barcelona,two-hop,27,0.771,5,3,语言 |  languages | 的语言 |  Spanish | 西班牙
+Qwen3-4B,barcelona,two-hop,28,0.8,3,1, Spanish |  Catalan | 西班牙 | Spanish | 英语
+Qwen3-4B,barcelona,two-hop,29,0.829,3,1, Spanish |  Catalan | 西班牙 | Spanish |  English
+Qwen3-4B,barcelona,two-hop,30,0.857,3,1, Spanish |  Catalan | 西班牙 | Spanish | 语言
+Qwen3-4B,barcelona,two-hop,31,0.886,3,1, Catalan |  Spanish | 西班牙 | Spanish | 语言
+Qwen3-4B,barcelona,two-hop,32,0.914,4,1, Catalan |  Spanish |  Catal | 西班牙 |  Catalonia
+Qwen3-4B,barcelona,two-hop,33,0.943,7,1, Catalan |  Spanish |  Catal |  catal |  Catalonia
+Qwen3-4B,barcelona,two-hop,34,0.971,9,1, Catalan |  Spanish |  Catal |  catal |  called
+Qwen3-4B,messi,two-hop,0,0.0,10345,27198, …\n\n |  .\n\n |  – |  …. | ….\n\n
+Qwen3-4B,messi,two-hop,1,0.029,10985,52163, …\n\n |  $\n\n |  *\n\n |  ”\n\n |  ''\n\n
+Qwen3-4B,messi,two-hop,2,0.057,11500,97808, …\n\n | …\n |  … |  *\n | …\n\n
+Qwen3-4B,messi,two-hop,3,0.086,9640,57960,…”\n\n | ”。\n\n | ”.\n\n | ”\n\n | ”\n
+Qwen3-4B,messi,two-hop,4,0.114,3578,44276,”.\n\n | ”。\n\n | ’.\n\n | `.\n\n | …”\n\n
+Qwen3-4B,messi,two-hop,5,0.143,2011,33502,”。\n\n | ”， | ， | ”.\n\n | 。\n\n
+Qwen3-4B,messi,two-hop,6,0.171,947,21994,， | 。\n\n |  （ | `.\n\n |  --
+Qwen3-4B,messi,two-hop,7,0.2,699,19378, （ |  ， |  -- | 一个 | 但是
+Qwen3-4B,messi,two-hop,8,0.229,219,3147, recognised |  （ |  recognise | 甚么 | 但是
+Qwen3-4B,messi,two-hop,9,0.257,98,6357, recognised |  recognise |  realised | 甚么 |  Maths
+Qwen3-4B,messi,two-hop,10,0.286,146,6259, \` |  \< |  recognised |  recognise |  \$
+Qwen3-4B,messi,two-hop,11,0.314,12,2738, \` |  recognise |  recognised |  \< |  Azerbaijan
+Qwen3-4B,messi,two-hop,12,0.343,11,1782,"`.\n\n | .`,\n | `.\n | .${ |  Azerbaijan"
+Qwen3-4B,messi,two-hop,13,0.371,11,1951, \` |  \< |  Nigeria |  Ethiopia |  {{\n
+Qwen3-4B,messi,two-hop,14,0.4,21,3463, recognise | 吗 | 国家 |  Albania | $name
+Qwen3-4B,messi,two-hop,15,0.429,28,7251,"吗 | ？\n\n | ""?\n\n | ?$ | 。\"
+Qwen3-4B,messi,two-hop,16,0.457,54,6670,"？\n\n | 吗 | ""?\n\n |  \` | 国家"
+Qwen3-4B,messi,two-hop,17,0.486,40,6312,"？\n\n | 吗 | ！\n\n | ""?\n\n | $name"
+Qwen3-4B,messi,two-hop,18,0.514,36,7331,吗 |  recognise | ？\n | ？\n\n | 所在
+Qwen3-4B,messi,two-hop,19,0.543,51,2496,"？\n\n | 吗 | ""?\n\n |  recognise | ？\n"
+Qwen3-4B,messi,two-hop,20,0.571,71,3635, neighbouring |  recognise | ？\n\n | 吗 |  recognised
+Qwen3-4B,messi,two-hop,21,0.6,57,6189,?</ | )?\n\n |  recognise | )?\n |  neighbouring
+Qwen3-4B,messi,two-hop,22,0.629,25,1355,位于 |  neighbouring | )?\n\n |  recognise | .*/\n
+Qwen3-4B,messi,two-hop,23,0.657,10,220,位于 | 地理位置 | located | 位於 |  neighbouring
+Qwen3-4B,messi,two-hop,24,0.686,1,6,阿根廷 |  Argentina |  Barcelona |  Madrid | 西班牙
+Qwen3-4B,messi,two-hop,25,0.714,5,7, Ciudad |  Madrid |  Barcelona | 城市的 |  Argentina
+Qwen3-4B,messi,two-hop,26,0.743,6,4, Ciudad |  Madrid |  Barcelona |  Buenos | 城市的
+Qwen3-4B,messi,two-hop,27,0.771,6,4, Madrid |  Barcelona |  Ciudad |  Buenos | 城市的
+Qwen3-4B,messi,two-hop,28,0.8,8,3, Madrid |  Barcelona |  Buenos |  Catalonia |  Ciudad
+Qwen3-4B,messi,two-hop,29,0.829,12,3, Barcelona |  Madrid |  Buenos |  Catalonia |  Ciudad
+Qwen3-4B,messi,two-hop,30,0.857,19,3, Barcelona |  Madrid |  Buenos |  Paris |  Brussels
+Qwen3-4B,messi,two-hop,31,0.886,16,1, Buenos |  Madrid |  Barcelona |  Paris |  Brussels
+Qwen3-4B,messi,two-hop,32,0.914,29,1, Buenos |  Barcelona |  Madrid |  Paris |  Brussels
+Qwen3-4B,messi,two-hop,33,0.943,113,2, Madrid |  Barcelona |  Buenos |  Brussels |  Paris
+Qwen3-4B,messi,two-hop,34,0.971,58,5, Madrid |  Barcelona |  Brussels |  Paris |  Buenos
+Qwen3-4B,hollywood,two-hop,0,0.0,15620,91013, …\n\n |  – | ….\n\n | …\n\n |  .\n\n
+Qwen3-4B,hollywood,two-hop,1,0.029,4834,64051, …\n\n |  *\n\n |  ”\n\n |  $\n\n |  ''\n\n
+Qwen3-4B,hollywood,two-hop,2,0.057,23764,132415, …\n\n | …\n |  … | …\n\n |  ….
+Qwen3-4B,hollywood,two-hop,3,0.086,40920,131581,…”\n\n | ”.\n\n | ”\n\n | ”。\n\n | ”\n
+Qwen3-4B,hollywood,two-hop,4,0.114,10377,105408,”.\n\n | …”\n\n | ”。\n\n | ’.\n\n | .”\n\n
+Qwen3-4B,hollywood,two-hop,5,0.143,16293,126417,”。\n\n | ”.\n\n | ”， | `.\n\n | ”\n\n
+Qwen3-4B,hollywood,two-hop,6,0.171,34065,122141, -- | `.\n\n | `\n\n |  --\n\n | 。\n\n
+Qwen3-4B,hollywood,two-hop,7,0.2,62328,125096, （ | 。\n\n |  -- | 一个 |  ，
+Qwen3-4B,hollywood,two-hop,8,0.229,75263,118815,但是 | 甚么 | .${ | 也是 | ${
+Qwen3-4B,hollywood,two-hop,9,0.257,84663,117429, {@ |  recognise |  recognised | 甚么 | Whilst
+Qwen3-4B,hollywood,two-hop,10,0.286,62375,123847, recognise |  \< |  {@ |  recognised |  \`
+Qwen3-4B,hollywood,two-hop,11,0.314,76938,118907, recognise | `.\n\n | `.\n |  \` |  recognised
+Qwen3-4B,hollywood,two-hop,12,0.343,33896,91923,`.\n\n | `.\n | .${ | 。</ | 。\n
+Qwen3-4B,hollywood,two-hop,13,0.371,31198,90778,`.\n\n | `.\n | 。\n | |}\n | 。</
+Qwen3-4B,hollywood,two-hop,14,0.4,51108,91750,。\n | 。</ | ， | `.\n | 名称
+Qwen3-4B,hollywood,two-hop,15,0.429,32673,77840,吗 | 唯一 | 名称 | 也是 | :$
+Qwen3-4B,hollywood,two-hop,16,0.457,26919,55682,名称 | 吗 | 城市 | 名 | 唯一
+Qwen3-4B,hollywood,two-hop,17,0.486,6275,29567,"？\n\n | 吗 | ？\n | ""?\n\n | 城市"
+Qwen3-4B,hollywood,two-hop,18,0.514,7115,34713,吗 | ？\n | 名称 | ？” | 姓
+Qwen3-4B,hollywood,two-hop,19,0.543,8614,38525,"吗 | ?""\n | ?</ | ？\n | ？”"
+Qwen3-4B,hollywood,two-hop,20,0.571,10383,37712,吗 | ?</ | ？” | )?\n | ？\n
+Qwen3-4B,hollywood,two-hop,21,0.6,18869,66178,"?</ | .""\n | .*/\n | 姓 | 名称"
+Qwen3-4B,hollywood,two-hop,22,0.629,42758,32395,".""\n | .*/\n | 名称 | 位于 | ."")\n"
+Qwen3-4B,hollywood,two-hop,23,0.657,9129,1944,位于 | 城市 | 叫做 | 称为 | 城市的
+Qwen3-4B,hollywood,two-hop,24,0.686,11,42,洛杉矶 |  Pasadena | 城市 | ifornia | 叫做
+Qwen3-4B,hollywood,two-hop,25,0.714,31,58,洛杉矶 | 城市 | 城市的 |  cityName | (city
+Qwen3-4B,hollywood,two-hop,26,0.743,39,39,洛杉矶 | 城市 | 城市的 | 市长 | (city
+Qwen3-4B,hollywood,two-hop,27,0.771,48,12,洛杉矶 | 城市 | 杭州 | 华盛顿 |  Tucson
+Qwen3-4B,hollywood,two-hop,28,0.8,51,22,洛杉矶 | 华盛顿 |  Washington |  Seattle | 芝加哥
+Qwen3-4B,hollywood,two-hop,29,0.829,16,10,洛杉矶 | 杭州 | 华盛顿 |  Hollywood | 杭州市
+Qwen3-4B,hollywood,two-hop,30,0.857,36,6,洛杉矶 | 杭州 |  Los | 杭州市 |  Pasadena
+Qwen3-4B,hollywood,two-hop,31,0.886,39,7,洛杉矶 |  Los |  Washington | Los |  Hollywood
+Qwen3-4B,hollywood,two-hop,32,0.914,35,4, Los | Los | 洛杉矶 |  Sacramento |  Las
+Qwen3-4B,hollywood,two-hop,33,0.943,137,5, Los |  LA | Los | 洛杉矶 |  Sacramento
+Qwen3-4B,hollywood,two-hop,34,0.971,54,4, Los |  LA | Los | 洛杉矶 |  Sacramento
+Qwen3-4B,alamo,two-hop,0,0.0,3911,44567, …\n\n |  – |  .\n\n |  …. | ….\n\n
+Qwen3-4B,alamo,two-hop,1,0.029,2195,80965, …\n\n |  *\n\n |  ''\n\n |  ”\n\n |  $\n\n
+Qwen3-4B,alamo,two-hop,2,0.057,17112,61188, …\n\n | …\n | …\n\n |  … | ……\n\n
+Qwen3-4B,alamo,two-hop,3,0.086,6324,129506,…”\n\n | ”.\n\n | …” | ”\n | ”。\n\n
+Qwen3-4B,alamo,two-hop,4,0.114,1309,111190,”.\n\n | ”。\n\n | ’.\n\n | …”\n\n | .”\n\n
+Qwen3-4B,alamo,two-hop,5,0.143,5489,115359,”。\n\n | ”.\n\n | ”， | 。\n\n | `.\n\n
+Qwen3-4B,alamo,two-hop,6,0.171,4831,130055,。\n\n |  -- | ， | `.\n\n |  （
+Qwen3-4B,alamo,two-hop,7,0.2,5512,133077, （ |  -- |  ， | 。\n\n | 一个
+Qwen3-4B,alamo,two-hop,8,0.229,14145,129369, （ | 但是 | 也是 |  -- | `.\n\n
+Qwen3-4B,alamo,two-hop,9,0.257,3814,138812, {@ | 甚么 | 也是 |  recognise | .${
+Qwen3-4B,alamo,two-hop,10,0.286,317,89091, .\n\n |  \$ |  \` |  &# |  --
+Qwen3-4B,alamo,two-hop,11,0.314,539,96170, \` |  &# | $is | `.\n\n |  \$
+Qwen3-4B,alamo,two-hop,12,0.343,486,33436,`.\n\n | `.\n | .� | 。\n\n | .\n
+Qwen3-4B,alamo,two-hop,13,0.371,869,43404,`.\n\n | $name | `.\n |  \` | .�
+Qwen3-4B,alamo,two-hop,14,0.4,1204,90346,名称 | 。\n | 吗 | |-- | `.\n\n
+Qwen3-4B,alamo,two-hop,15,0.429,593,104483,吗 | 州 | 名称 | 唯一 | 行政区
+Qwen3-4B,alamo,two-hop,16,0.457,1417,89941,城市 |  cityName | 之城 | 城 | 名称
+Qwen3-4B,alamo,two-hop,17,0.486,524,67215,城市 | ？\n\n | 之城 | 这座城市 |  cityName
+Qwen3-4B,alamo,two-hop,18,0.514,1328,79561,吗 | ？” | 这座城市 | 名称 | 之城
+Qwen3-4B,alamo,two-hop,19,0.543,1062,45750,"?""\n | ？” | 吗 | ""?\n\n | ？\n"
+Qwen3-4B,alamo,two-hop,20,0.571,897,34091,"？” | ?</ | ?""\n | ?”\n\n | ""?\n\n"
+Qwen3-4B,alamo,two-hop,21,0.6,945,75011,"?</ | .*/\n | .""\n | )?\n | ？”"
+Qwen3-4B,alamo,two-hop,22,0.629,983,63488,".""\n | .*/\n | .""]\n | ."")\n | ?</"
+Qwen3-4B,alamo,two-hop,23,0.657,61,3287,城市的 | 城市 | 县城 |  cityName | 位于
+Qwen3-4B,alamo,two-hop,24,0.686,1,124, Texas |  Arizona | Texas |  Alabama | 城市的
+Qwen3-4B,alamo,two-hop,25,0.714,3,123,城市的 |  CITY |  Texas | 城市 |  cityName
+Qwen3-4B,alamo,two-hop,26,0.743,1,37, Texas | 城市的 |  Albuquerque |  Houston |  Dallas
+Qwen3-4B,alamo,two-hop,27,0.771,2,11, Houston |  Texas |  Dallas |  Albuquerque | Houston
+Qwen3-4B,alamo,two-hop,28,0.8,3,14, Houston |  Albuquerque |  Texas |  Tucson |  Madrid
+Qwen3-4B,alamo,two-hop,29,0.829,1,7, Texas | Texas |  Dallas |  Houston |  TEX
+Qwen3-4B,alamo,two-hop,30,0.857,1,4, Texas |  Dallas |  Houston |  Austin | Texas
+Qwen3-4B,alamo,two-hop,31,0.886,4,3, Houston |  Dallas |  Austin |  Texas | Dallas
+Qwen3-4B,alamo,two-hop,32,0.914,5,1, Austin |  Houston |  Dallas | Austin |  Texas
+Qwen3-4B,alamo,two-hop,33,0.943,5,1, Austin | Austin |  Dallas |  Houston |  Texas
+Qwen3-4B,alamo,two-hop,34,0.971,5,1, Austin |  San | Austin |  Santa |  Texas
+Qwen3-4B,romeo,two-hop,0,0.0,8638,2040, \n |   |    |          |   
+Qwen3-4B,romeo,two-hop,1,0.029,29309,5716,         |  \n |    |      |  *\n\n
+Qwen3-4B,romeo,two-hop,2,0.057,16713,1839, \n |   |    |          |     
+Qwen3-4B,romeo,two-hop,3,0.086,27160,1428, \n |   |    | ”\n | .”\n
+Qwen3-4B,romeo,two-hop,4,0.114,33067,1646, \n |   |    |          |   
+Qwen3-4B,romeo,two-hop,5,0.143,31017,768,  |  \n |    |          |   
+Qwen3-4B,romeo,two-hop,6,0.171,21304,805,  |  \n |    |          |   
+Qwen3-4B,romeo,two-hop,7,0.2,14151,205,  |          |  \n |      |   
+Qwen3-4B,romeo,two-hop,8,0.229,7141,194,  |  \n |    |          | ...\n\n
+Qwen3-4B,romeo,two-hop,9,0.257,5157,133,  |  \n | ...\n\n |          | ﻿
+Qwen3-4B,romeo,two-hop,10,0.286,6167,34,  |  \n |    |          | ﻿
+Qwen3-4B,romeo,two-hop,11,0.314,5104,33,  |  \n | ﻿ |    |         
+Qwen3-4B,romeo,two-hop,12,0.343,17639,55,"  |  \n | ,...\n | ...\n |   "
+Qwen3-4B,romeo,two-hop,13,0.371,18544,44,  |  \n |    | ？\n |   
+Qwen3-4B,romeo,two-hop,14,0.4,22111,19,  |  \n |  countries |  Belgium | 国籍
+Qwen3-4B,romeo,two-hop,15,0.429,33428,19,  | 国籍 |  france | ？\n\n |  countries
+Qwen3-4B,romeo,two-hop,16,0.457,20545,8,国籍 | 两国 | 欧洲 | 法国 |  countries
+Qwen3-4B,romeo,two-hop,17,0.486,26013,15,国籍 | 两国 |  europe |  countries |  africa
+Qwen3-4B,romeo,two-hop,18,0.514,19216,25,国籍 |  countries | 两国 | 本国 | 法国
+Qwen3-4B,romeo,two-hop,19,0.543,26293,14,国籍 |  countries | 其他国家 | 本国 | _countries
+Qwen3-4B,romeo,two-hop,20,0.571,23363,14,国籍 |  countries |  France | 两国 |  Netherlands
+Qwen3-4B,romeo,two-hop,21,0.6,20289,43,国籍 | 多个国家 | 两国 | 其他国家 | Countries
+Qwen3-4B,romeo,two-hop,22,0.629,18403,15,两国 | 国籍 | 其他国家 |  countries | 法国
+Qwen3-4B,romeo,two-hop,23,0.657,17629,17,国籍 |  countries | 法国 |  France | 多个国家
+Qwen3-4B,romeo,two-hop,24,0.686,460,7, Austria | 国籍 | 英格兰 |  France |  Spain
+Qwen3-4B,romeo,two-hop,25,0.714,663,38, France |  Austria |  Spain |  Greece | 国籍
+Qwen3-4B,romeo,two-hop,26,0.743,706,33, France |  Italy |  Austria |  Spain |  Belgium
+Qwen3-4B,romeo,two-hop,27,0.771,500,28, France |  Italy |  birth | 出生 |  Austria
+Qwen3-4B,romeo,two-hop,28,0.8,341,9, Italy |  France |  Belgium |  Austria |  Spain
+Qwen3-4B,romeo,two-hop,29,0.829,138,22, Italy |  France |  Austria |  Belgium |  Switzerland
+Qwen3-4B,romeo,two-hop,30,0.857,173,24, Italy |  France | Italy |  Austria |  Switzerland
+Qwen3-4B,romeo,two-hop,31,0.886,95,24, Italy | Italy | 意大利 |  Italia |  Croatia
+Qwen3-4B,romeo,two-hop,32,0.914,61,19, Italy | 意大利 | Italy |  Italian |  Italia
+Qwen3-4B,romeo,two-hop,33,0.943,46,14, Italy | 意大利 | Italy |  Italia |  Italian
+Qwen3-4B,romeo,two-hop,34,0.971,26,5, Italy | Italy | 意大利 |  Italia |  England
+Qwen3-4B,monalisa,two-hop,0,0.0,99180,2559, \n |   |    |          |   
+Qwen3-4B,monalisa,two-hop,1,0.029,131203,11103, \n |          |    |      |  
+Qwen3-4B,monalisa,two-hop,2,0.057,98783,6927, \n |   |    |          |     
+Qwen3-4B,monalisa,two-hop,3,0.086,100077,6567, \n |   |    | ”\n | .”\n
+Qwen3-4B,monalisa,two-hop,4,0.114,119538,6049, \n |   |    |          |   
+Qwen3-4B,monalisa,two-hop,5,0.143,127222,8447,  |  \n |    |    |         
+Qwen3-4B,monalisa,two-hop,6,0.171,111875,2855,  |  \n |    |          |   
+Qwen3-4B,monalisa,two-hop,7,0.2,99706,325,  |  \n |          |      |   
+Qwen3-4B,monalisa,two-hop,8,0.229,49866,578,  |  \n | ...\n\n |    | ﻿
+Qwen3-4B,monalisa,two-hop,9,0.257,86851,1356,  | ...\n\n |  \n | ...\n | ﻿
+Qwen3-4B,monalisa,two-hop,10,0.286,100534,562,  |  \n | ...\n | ...\n\n | ...\n\n\n
+Qwen3-4B,monalisa,two-hop,11,0.314,80168,382,  |  \n |    | ...\n | ﻿
+Qwen3-4B,monalisa,two-hop,12,0.343,121709,824,"  |  \n | ,...\n | ...\n | ...\n\n\n"
+Qwen3-4B,monalisa,two-hop,13,0.371,103308,405,  |  \n |    | ...\n |         
+Qwen3-4B,monalisa,two-hop,14,0.4,79702,152,"  |  \n | ,...\n | ...\n\n\n | ﻿"
+Qwen3-4B,monalisa,two-hop,15,0.429,92071,161,  |  \n |          |  france | ！\n\n
+Qwen3-4B,monalisa,two-hop,16,0.457,40941,139,  | 国籍 |  \n |  europe |  América
+Qwen3-4B,monalisa,two-hop,17,0.486,36702,150,  |  europe | 国籍 |  france |  africa
+Qwen3-4B,monalisa,two-hop,18,0.514,36050,104,  |  france |  France | 国籍 |  Belgium
+Qwen3-4B,monalisa,two-hop,19,0.543,54721,51,？” | 国籍 |   | ?” | ____
+Qwen3-4B,monalisa,two-hop,20,0.571,32862,113,？” | 国籍 | ？\n\n | ?”\n\n |  France
+Qwen3-4B,monalisa,two-hop,21,0.6,20487,243,国籍 | ？” | ?</ | ?”\n\n | 多个国家
+Qwen3-4B,monalisa,two-hop,22,0.629,24417,51,国籍 | 法国 | (country | 两国 | France
+Qwen3-4B,monalisa,two-hop,23,0.657,44409,42,国籍 | 法国 | ？” | France | 现在的
+Qwen3-4B,monalisa,two-hop,24,0.686,2041,3,法国 | France |  France | 意大利 |  Austria
+Qwen3-4B,monalisa,two-hop,25,0.714,475,8,法国 |  France |  Spain |  Austria | ____
+Qwen3-4B,monalisa,two-hop,26,0.743,325,3, France | 法国 | France |  Italy |  Spain
+Qwen3-4B,monalisa,two-hop,27,0.771,223,3, France | 法国 |  Italy | France |  Switzerland
+Qwen3-4B,monalisa,two-hop,28,0.8,92,2, France |  Italy | 法国 | France |  Belgium
+Qwen3-4B,monalisa,two-hop,29,0.829,40,3, France | 法国 |  Italy | France |  Switzerland
+Qwen3-4B,monalisa,two-hop,30,0.857,40,1, Italy |  France | Italy |  Switzerland | 意大利
+Qwen3-4B,monalisa,two-hop,31,0.886,15,1, Italy | Italy |  France | 意大利 |  Switzerland
+Qwen3-4B,monalisa,two-hop,32,0.914,15,1, Italy | 意大利 | Italy |  Italia |  Italian
+Qwen3-4B,monalisa,two-hop,33,0.943,11,1, Italy | 意大利 | Italy |  France |  Italia
+Qwen3-4B,monalisa,two-hop,34,0.971,14,1, Italy |  France | Italy | 意大利 |  Italia
+Qwen3-4B,magicflute,two-hop,0,0.0,98039,2129, \n |   |    |    |         
+Qwen3-4B,magicflute,two-hop,1,0.029,107493,18724, \n |    |          |   |     
+Qwen3-4B,magicflute,two-hop,2,0.057,103580,7744, \n |   |    |          |     
+Qwen3-4B,magicflute,two-hop,3,0.086,84143,4831, \n |   |    | ”\n | .”\n
+Qwen3-4B,magicflute,two-hop,4,0.114,93168,1334, \n |   |    |          |   
+Qwen3-4B,magicflute,two-hop,5,0.143,111030,1482,  |  \n |    |    |         
+Qwen3-4B,magicflute,two-hop,6,0.171,104967,669,  |  \n |    |    |         
+Qwen3-4B,magicflute,two-hop,7,0.2,79253,108,  |          |    |  \n |     
+Qwen3-4B,magicflute,two-hop,8,0.229,39411,246,  |  \n | ...\n\n | ﻿ |   
+Qwen3-4B,magicflute,two-hop,9,0.257,65283,536,  | ...\n\n |  \n | ...\n | ...\n\n\n
+Qwen3-4B,magicflute,two-hop,10,0.286,46186,136,  |  \n | ...\n\n\n | ...\n | ﻿
+Qwen3-4B,magicflute,two-hop,11,0.314,36462,42,  |  \n | ...\n\n\n | ...\n | ...\n\n
+Qwen3-4B,magicflute,two-hop,12,0.343,55224,80,"  |  \n | ,...\n | ...\n\n\n | ...\n"
+Qwen3-4B,magicflute,two-hop,13,0.371,39913,46,  |  \n | ﻿ | ． | ...\n\n\n
+Qwen3-4B,magicflute,two-hop,14,0.4,20429,43,"  |  \n | ...\n\n\n | ﻿ | ,...\n"
+Qwen3-4B,magicflute,two-hop,15,0.429,30196,76,  |  \n |          |      | ...\n\n\n
+Qwen3-4B,magicflute,two-hop,16,0.457,11611,42,  |  \n | 国籍 |  América | ﻿
+Qwen3-4B,magicflute,two-hop,17,0.486,15479,56,  | 国籍 | 两国 |  América |  europe
+Qwen3-4B,magicflute,two-hop,18,0.514,12701,29,  | 国籍 |  France | (country |  Belgium
+Qwen3-4B,magicflute,two-hop,19,0.543,13732,41,国籍 |   | (country | ？” | 法国
+Qwen3-4B,magicflute,two-hop,20,0.571,7983,26,国籍 |  France | ？” | 法国 |  Belgium
+Qwen3-4B,magicflute,two-hop,21,0.6,5159,78,国籍 | 多个国家 |  FIFA | (country | 两国
+Qwen3-4B,magicflute,two-hop,22,0.629,2294,19,法国 | 国籍 | 两国 | (country | France
+Qwen3-4B,magicflute,two-hop,23,0.657,9502,37,法国 | 国籍 | France |  France |  Netherlands
+Qwen3-4B,magicflute,two-hop,24,0.686,229,1, Austria | 奥地利 |  Germany | 法国 |  France
+Qwen3-4B,magicflute,two-hop,25,0.714,149,1, Austria |  Germany |  France |  Greece |  Spain
+Qwen3-4B,magicflute,two-hop,26,0.743,162,1, Austria |  France |  Germany |  Spain |  Belgium
+Qwen3-4B,magicflute,two-hop,27,0.771,132,1, Austria |  France | 奥地利 |  Belgium |  Germany
+Qwen3-4B,magicflute,two-hop,28,0.8,116,1, Austria |  Germany |  France | 奥地利 |  Belgium
+Qwen3-4B,magicflute,two-hop,29,0.829,36,1, Austria |  Germany | 奥地利 |  Hungary |  France
+Qwen3-4B,magicflute,two-hop,30,0.857,58,2, Germany |  Austria |  Hungary | Germany |  France
+Qwen3-4B,magicflute,two-hop,31,0.886,31,2, Germany |  Austria | Germany | 奥地利 | 德国
+Qwen3-4B,magicflute,two-hop,32,0.914,17,2, Germany |  Austria |  Hungary | Germany |  German
+Qwen3-4B,magicflute,two-hop,33,0.943,14,2, Germany |  Austria |  Hungary |  Czech |  Bav
+Qwen3-4B,magicflute,two-hop,34,0.971,10,2, Germany |  Austria |  Hungary |  Bav |  Czech
+Qwen3-4B,apple,two-hop,0,0.0,2682,1992, \n |   |    |          |   
+Qwen3-4B,apple,two-hop,1,0.029,10528,4105,         |    |  \n |      |  *\n\n
+Qwen3-4B,apple,two-hop,2,0.057,6380,1488, \n |   |    |          |     
+Qwen3-4B,apple,two-hop,3,0.086,5933,1267, \n |   |    | ”\n | .”\n
+Qwen3-4B,apple,two-hop,4,0.114,3698,1149, \n |   |    |          |   
+Qwen3-4B,apple,two-hop,5,0.143,25989,552,  |  \n |    |          |   
+Qwen3-4B,apple,two-hop,6,0.171,23509,775,  |  \n |    |          |   
+Qwen3-4B,apple,two-hop,7,0.2,61617,212,  |          |      |  \n |   
+Qwen3-4B,apple,two-hop,8,0.229,23329,796,  |  \n | ...\n\n | ﻿ |         
+Qwen3-4B,apple,two-hop,9,0.257,23424,517,  | ...\n\n | ...\n |  \n | ﻿
+Qwen3-4B,apple,two-hop,10,0.286,18223,120,  |  \n | ...\n | ...\n\n\n | ...\n\n
+Qwen3-4B,apple,two-hop,11,0.314,27685,128,  |  \n | ﻿ |    | ．
+Qwen3-4B,apple,two-hop,12,0.343,57184,191,"  |  \n | ,...\n | ...\n | ．"
+Qwen3-4B,apple,two-hop,13,0.371,50276,113,  |  \n | ？\n | ...\n | ．
+Qwen3-4B,apple,two-hop,14,0.4,105699,37,"  |  \n | ,...\n | ？\n | ...\n\n\n"
+Qwen3-4B,apple,two-hop,15,0.429,121070,30,  | 国籍 |  \n | ！\n\n |  france
+Qwen3-4B,apple,two-hop,16,0.457,84836,45,  | 国籍 | ？\n\n |  \n |  América
+Qwen3-4B,apple,two-hop,17,0.486,104304,67,国籍 |   |  América | ustria | 地理位置
+Qwen3-4B,apple,two-hop,18,0.514,99930,167,  | 国籍 | ？” | ﻿ | (country
+Qwen3-4B,apple,two-hop,19,0.543,100017,82,国籍 | ？” | 地理位置 | 名称 | ?</
+Qwen3-4B,apple,two-hop,20,0.571,79641,73,国籍 | ？” | 地理位置 | ?\ | ?</
+Qwen3-4B,apple,two-hop,21,0.6,73710,397,国籍 | 地理位置 | ?</ | 多个国家 | ?\
+Qwen3-4B,apple,two-hop,22,0.629,105433,32,国籍 | 地理位置 | 法国 | (country | 名称
+Qwen3-4B,apple,two-hop,23,0.657,113055,18,法国 | 地理位置 | 国籍 | 现在的 | 哪里
+Qwen3-4B,apple,two-hop,24,0.686,34977,3,英格兰 | 现在的 | 英国 | 国籍 | 曾经
+Qwen3-4B,apple,two-hop,25,0.714,4986,6,英格兰 | ____ |  Greece |  Austria | .__
+Qwen3-4B,apple,two-hop,26,0.743,3144,14, France | 英格兰 |  Ireland |  Britain |  Greece
+Qwen3-4B,apple,two-hop,27,0.771,4190,6,英格兰 |  Ireland |  France |  Britain |  Belgium
+Qwen3-4B,apple,two-hop,28,0.8,5637,4, Ireland | 英格兰 |  France |  England |  Belgium
+Qwen3-4B,apple,two-hop,29,0.829,2417,2, Ireland |  England | 英格兰 |  Wales |  Sweden
+Qwen3-4B,apple,two-hop,30,0.857,1553,2, Ireland |  England |  France |  Sweden |  Germany
+Qwen3-4B,apple,two-hop,31,0.886,201,1, England | 英格兰 |  Britain |  Ireland | England
+Qwen3-4B,apple,two-hop,32,0.914,103,1, England |  Britain |  Italy |  Wales |  birth
+Qwen3-4B,apple,two-hop,33,0.943,289,1, England |  Britain |  Wales |  Italy | 英格兰
+Qwen3-4B,apple,two-hop,34,0.971,295,1, England |  Wales |  Britain |  birth |  Italy
+Qwen3-4B,relativity,two-hop,0,0.0,94157,4077, \n |   |    |          |   
+Qwen3-4B,relativity,two-hop,1,0.029,118219,19279,         |  \n |    |      |  *\n\n
+Qwen3-4B,relativity,two-hop,2,0.057,68605,6034, \n |   |    |          |     
+Qwen3-4B,relativity,two-hop,3,0.086,20957,3671, \n |   |    | ”\n | .”\n
+Qwen3-4B,relativity,two-hop,4,0.114,69620,3306, \n |   |    |          |   
+Qwen3-4B,relativity,two-hop,5,0.143,87214,3114,  |  \n |    |    |         
+Qwen3-4B,relativity,two-hop,6,0.171,47137,1556,"  |  \n |    |    | ,...\n\n"
+Qwen3-4B,relativity,two-hop,7,0.2,44735,179,  |          |    |      |  \n
+Qwen3-4B,relativity,two-hop,8,0.229,17230,253,"  | ...\n\n | ﻿ | ...\n | ..."","
+Qwen3-4B,relativity,two-hop,9,0.257,35259,542,...\n\n |   | ...\n | ...\n\n\n | ﻿
+Qwen3-4B,relativity,two-hop,10,0.286,24436,131,  | ...\n | ...\n\n\n |  \n | ﻿
+Qwen3-4B,relativity,two-hop,11,0.314,16724,40,  |  \n | ...\n\n\n | ﻿ | ､
+Qwen3-4B,relativity,two-hop,12,0.343,30177,73,"  |  \n | ,...\n | ...\n | ...\n\n\n"
+Qwen3-4B,relativity,two-hop,13,0.371,24738,28,  |  \n | ...\n |  Belgium | ．
+Qwen3-4B,relativity,two-hop,14,0.4,25293,26,"  |  \n | ,...\n | ...\n\n\n | ...\n"
+Qwen3-4B,relativity,two-hop,15,0.429,46536,39,  | 国籍 |  france |  América |  Belgium
+Qwen3-4B,relativity,two-hop,16,0.457,26051,19,  | 国籍 |  América |  Belgium |  Länder
+Qwen3-4B,relativity,two-hop,17,0.486,14531,35,国籍 |  América |  Länder |  europe |  Belgium
+Qwen3-4B,relativity,two-hop,18,0.514,19444,28, Belgium | 国籍 |   |  France |  france
+Qwen3-4B,relativity,two-hop,19,0.543,32826,69,"国籍 | ？” | (country | 法国 | ?""\n"
+Qwen3-4B,relativity,two-hop,20,0.571,6861,20,国籍 |  France | 法国 | ？” |  Belgium
+Qwen3-4B,relativity,two-hop,21,0.6,5889,82,国籍 | 多个国家 | ?</ |  France | 法国
+Qwen3-4B,relativity,two-hop,22,0.629,11864,130,国籍 | 法国 | 两国 | 多个国家 | (country
+Qwen3-4B,relativity,two-hop,23,0.657,10145,100,国籍 | 法国 | 多个国家 | ？” | (country
+Qwen3-4B,relativity,two-hop,24,0.686,253,6,国籍 | 奥地利 |  Austria | 法国 |  Länder
+Qwen3-4B,relativity,two-hop,25,0.714,120,3, Austria | 奥地利 |  Germany | 国籍 |  France
+Qwen3-4B,relativity,two-hop,26,0.743,83,1, Germany |  France |  Austria | 奥地利 |  Switzerland
+Qwen3-4B,relativity,two-hop,27,0.771,44,1, Germany | 奥地利 |  Austria |  France |  Belgium
+Qwen3-4B,relativity,two-hop,28,0.8,43,1, Germany |  Austria | 奥地利 | Germany | 德国
+Qwen3-4B,relativity,two-hop,29,0.829,14,1, Germany | Germany | 德国 |  Austria |  Switzerland
+Qwen3-4B,relativity,two-hop,30,0.857,39,1, Germany | Germany |  origin |  Austria |  Switzerland
+Qwen3-4B,relativity,two-hop,31,0.886,24,1, Germany | 德国 |  German | Germany | ドイツ
+Qwen3-4B,relativity,two-hop,32,0.914,13,1, Germany |  German | 德国 | Germany |  Switzerland
+Qwen3-4B,relativity,two-hop,33,0.943,9,1, Germany |  German | 德国 | Germany |  Switzerland
+Qwen3-4B,relativity,two-hop,34,0.971,6,1, Germany |  German | Germany | 德国 |  Switzerland
+Qwen3-4B,moonwalk,two-hop,0,0.0,16674,40421,   |     |          |      |        
+Qwen3-4B,moonwalk,two-hop,1,0.029,30147,58801, \\ |  *\n\n |  --\n\n |  $\n\n |  \\\n
+Qwen3-4B,moonwalk,two-hop,2,0.057,27691,75744, …\n\n | ……\n\n |  … |  …. | ：\n\n
+Qwen3-4B,moonwalk,two-hop,3,0.086,47901,53048,   | 。“ |     | ……\n\n |         
+Qwen3-4B,moonwalk,two-hop,4,0.114,47228,26950,   |          |     |         | 。\n\n
+Qwen3-4B,moonwalk,two-hop,5,0.143,54299,29186,   |     |          |         |     
+Qwen3-4B,moonwalk,two-hop,6,0.171,72488,18770,   |          |     |         |     
+Qwen3-4B,moonwalk,two-hop,7,0.2,69679,9799,   |          |     |      |        
+Qwen3-4B,moonwalk,two-hop,8,0.229,47891,4793,   | ， |          |     | ？
+Qwen3-4B,moonwalk,two-hop,9,0.257,57781,1693,   |          | ， |     |     
+Qwen3-4B,moonwalk,two-hop,10,0.286,46994,1463,"   | …” |          | …"" |    "
+Qwen3-4B,moonwalk,two-hop,11,0.314,48227,1479,"   |          | …” |     | …"""
+Qwen3-4B,moonwalk,two-hop,12,0.343,40458,1236,"…” |    | …"" |          | …""\n\n"
+Qwen3-4B,moonwalk,two-hop,13,0.371,29903,1073,"…” | …"" | ， | …""\n\n |   "
+Qwen3-4B,moonwalk,two-hop,14,0.4,29103,724,"…” | …"" | …""\n\n | 。” | ：“"
+Qwen3-4B,moonwalk,two-hop,15,0.429,27871,1288,"…"" | …” | …""\n\n | ：“ | ？”"
+Qwen3-4B,moonwalk,two-hop,16,0.457,19926,435,"？” | …” | …"" |    | ！”"
+Qwen3-4B,moonwalk,two-hop,17,0.486,20973,276,"…” | ？” | …"" | 叫做 | …""\n\n"
+Qwen3-4B,moonwalk,two-hop,18,0.514,18514,264,叫做 | 名字 | 名称 | 名为 | ？”
+Qwen3-4B,moonwalk,two-hop,19,0.543,12298,279,"？” | 叫做 | ?""\n | 。\ | ?"")\n"
+Qwen3-4B,moonwalk,two-hop,20,0.571,12952,238,"叫做 | ？” | ?""\n | ?”\n\n | ?"")\n"
+Qwen3-4B,moonwalk,two-hop,21,0.6,15623,268,？” | 叫做 | 。\ | ?”\n\n | \\.
+Qwen3-4B,moonwalk,two-hop,22,0.629,6920,341,叫做 | 名称 | 名字 | 。\ | 称为
+Qwen3-4B,moonwalk,two-hop,23,0.657,1954,17,"叫做 | ？” | 名称 | 名字 | ?"")\n"
+Qwen3-4B,moonwalk,two-hop,24,0.686,703,1," NASA | ?"")\n | 叫做 | ？” | 名称"
+Qwen3-4B,moonwalk,two-hop,25,0.714,464,1, NASA | NASA |  SpaceX |  JFK | 叫做
+Qwen3-4B,moonwalk,two-hop,26,0.743,370,1, NASA | NASA |  SpaceX | 航天 |  Apollo
+Qwen3-4B,moonwalk,two-hop,27,0.771,336,1, NASA | NASA |  SpaceX | 航天 |  Apollo
+Qwen3-4B,moonwalk,two-hop,28,0.8,387,1, NASA | NASA |  SpaceX | 航天 |  Apollo
+Qwen3-4B,moonwalk,two-hop,29,0.829,159,1, NASA | NASA |  SpaceX | 航天 |  NATO
+Qwen3-4B,moonwalk,two-hop,30,0.857,175,1, NASA | NASA | 航天 | 太空 |  SpaceX
+Qwen3-4B,moonwalk,two-hop,31,0.886,214,1, NASA | NASA | 航天 |  Space |  Apollo
+Qwen3-4B,moonwalk,two-hop,32,0.914,154,1, NASA | NASA |  Apollo | 航天 | Apollo
+Qwen3-4B,moonwalk,two-hop,33,0.943,95,1, NASA | NASA |  NAS |  Apollo |  SpaceX
+Qwen3-4B,moonwalk,two-hop,34,0.971,25,1, NASA | NASA |  NAS |  Apollo |  SpaceX
+Qwen3-4B,rust,two-hop,0,0.0,650,11479, …\n\n |  – |  …. | ”.\n\n |  .\n\n
+Qwen3-4B,rust,two-hop,1,0.029,1463,46009, ''\n\n |  ”\n\n |  …\n\n |  $\n\n |  *\n\n
+Qwen3-4B,rust,two-hop,2,0.057,2412,25125,…\n |  …\n\n | …\n\n | …” |  …
+Qwen3-4B,rust,two-hop,3,0.086,1612,27337,”， | …” | .”\n | ”\n | ，
+Qwen3-4B,rust,two-hop,4,0.114,877,98478,”.\n\n | ’.\n\n | ”， | ”. | ”。\n\n
+Qwen3-4B,rust,two-hop,5,0.143,975,52153,， | ”， | ”。\n\n | ”.\n\n | ”.
+Qwen3-4B,rust,two-hop,6,0.171,1055,97303,， | ”， | （ | ： |  （
+Qwen3-4B,rust,two-hop,7,0.2,1908,89529, （ | ， | ：\n | ： | （
+Qwen3-4B,rust,two-hop,8,0.229,4251,51857, （ |  ， | ：\n | 。\n | ？\n
+Qwen3-4B,rust,two-hop,9,0.257,4445,49750, （ |  ， |  ： | ：\n | 也是
+Qwen3-4B,rust,two-hop,10,0.286,8565,30425, ， |  （ | ： | ， | （
+Qwen3-4B,rust,two-hop,11,0.314,3025,64315,： |  ， | ， | ：\n | （
+Qwen3-4B,rust,two-hop,12,0.343,1906,68977,， | 。\n | )， | .\n | ：
+Qwen3-4B,rust,two-hop,13,0.371,4017,54839,。\n | ， | ： | .\n | ？\n
+Qwen3-4B,rust,two-hop,14,0.4,2104,96534,， | 。\n | )， | ： | （
+Qwen3-4B,rust,two-hop,15,0.429,3368,48775,____ |  ____ | ？ | (__ | （
+Qwen3-4B,rust,two-hop,16,0.457,3035,97052, ____ | ？\n | (__ | :** | ____
+Qwen3-4B,rust,two-hop,17,0.486,2203,112299,？\n | ？\n\n | ？ | 姓 | )?\n
+Qwen3-4B,rust,two-hop,18,0.514,1098,117950,？\n | 姓 | 名称 | 化学 | )?\n
+Qwen3-4B,rust,two-hop,19,0.543,1899,122992,"？\n | ____ | ？” | )?\n | ?""\n"
+Qwen3-4B,rust,two-hop,20,0.571,884,99943,？\n | 姓 | ？\n\n | ____ | 名称
+Qwen3-4B,rust,two-hop,21,0.6,1251,108701,？\n | 姓 | 名称 | )?\n | 名字
+Qwen3-4B,rust,two-hop,22,0.629,823,102549,？\n | |.\n | ？\n\n | 姓 | ().\n
+Qwen3-4B,rust,two-hop,23,0.657,158,51263,？\n | 符号 | 化学 | ____ | 称为
+Qwen3-4B,rust,two-hop,24,0.686,69,10238, Aluminium | 金属 |  Aluminum | 符号 | ____
+Qwen3-4B,rust,two-hop,25,0.714,111,5484, Aluminium |  ____ |  Aluminum | ____ | 金属
+Qwen3-4B,rust,two-hop,26,0.743,43,586,____ |  ____ |  Aluminium | 钢铁 | 金属
+Qwen3-4B,rust,two-hop,27,0.771,10,165,钢铁 | 锈 | 金属 | 腐蚀 |  corrosion
+Qwen3-4B,rust,two-hop,28,0.8,9,98,钢铁 |  Aluminium |  aluminum | 金属 | 化学
+Qwen3-4B,rust,two-hop,29,0.829,1,77,铁 |  aluminum |  iron | 金属 |  Aluminum
+Qwen3-4B,rust,two-hop,30,0.857,1,29,铁 |  iron |  rust |  Rust |  aluminum
+Qwen3-4B,rust,two-hop,31,0.886,1,4, iron | 铁 |  Iron |  Fe |  Rust
+Qwen3-4B,rust,two-hop,32,0.914,3,1, Fe | Fe |  iron |  Iron | 铁
+Qwen3-4B,rust,two-hop,33,0.943,3,1, Fe | Fe |  iron |  Iron |  represented
+Qwen3-4B,rust,two-hop,34,0.971,2,1, Fe |  iron | Fe |  Iron |  represented
+Qwen3-4B,honey,two-hop,0,0.0,10548,635, …\n\n |  – |  .\n\n |  …. | ….\n\n
+Qwen3-4B,honey,two-hop,1,0.029,26160,4039, ”\n\n |  …\n\n |  *\n\n |  $\n\n |  ''\n\n
+Qwen3-4B,honey,two-hop,2,0.057,50753,2591,…\n |  …\n\n | 。\n | ”， | .\n
+Qwen3-4B,honey,two-hop,3,0.086,33760,2348,”， | ， | .”\n | ”\n | …”
+Qwen3-4B,honey,two-hop,4,0.114,31082,5093,”， | ， | ”.\n\n | ―― | ’.\n\n
+Qwen3-4B,honey,two-hop,5,0.143,32947,3128,， | ”， | ”。\n\n | 。\n\n | ”.\n\n
+Qwen3-4B,honey,two-hop,6,0.171,26347,2424,， | ”， |  （ | 。\n | 。\n\n
+Qwen3-4B,honey,two-hop,7,0.2,8406,3799, （ |  ， | ， | ”， | （
+Qwen3-4B,honey,two-hop,8,0.229,16181,4146, （ |  ， | ”， | ， | （
+Qwen3-4B,honey,two-hop,9,0.257,11964,5721, ， |  （ | 也是 | 。\n | 吗
+Qwen3-4B,honey,two-hop,10,0.286,3984,13426, ， |  .\n |  .\n\n |  ، |  ).\n
+Qwen3-4B,honey,two-hop,11,0.314,861,3348,。\n | 吗 | 。\n\n | 也是 |  …\n\n
+Qwen3-4B,honey,two-hop,12,0.343,1581,4780,…\n | ， | .”\n | .\n | …”
+Qwen3-4B,honey,two-hop,13,0.371,1787,3210,， | 。\n | .”\n | .\n | ”，
+Qwen3-4B,honey,two-hop,14,0.4,1255,5660,， | .”\n | 。\n | ”， | .”
+Qwen3-4B,honey,two-hop,15,0.429,155,48653,"pecies | "".\n | ”， | ， | .”"
+Qwen3-4B,honey,two-hop,16,0.457,829,12898,pecies | 吗 | 物种 | ？ | 一定是
+Qwen3-4B,honey,two-hop,17,0.486,683,8143,pecies | 物种 | 吗 |  $__ | 生物
+Qwen3-4B,honey,two-hop,18,0.514,956,5756,吗 | pecies | 物种 | ？\n | 姓
+Qwen3-4B,honey,two-hop,19,0.543,967,4121,吗 | ？\n | ？\n\n | 物种 | pecies
+Qwen3-4B,honey,two-hop,20,0.571,1468,5468,pecies | 物种 | 吗 | 姓 | 唯一
+Qwen3-4B,honey,two-hop,21,0.6,4263,2642,pecies | 物种 | 唯一 | 吗 | 不是
+Qwen3-4B,honey,two-hop,22,0.629,5139,9189,？\n | 独有的 | 吗 | 常见 | 最常见的
+Qwen3-4B,honey,two-hop,23,0.657,3651,4877,____ | 最常见的 |  ____ | ？\n | ？\n\n
+Qwen3-4B,honey,two-hop,24,0.686,9788,3073,____ |  ____ |  typically | 最常见的 | 区别
+Qwen3-4B,honey,two-hop,25,0.714,9192,2328, ____ | ____ |  ______ |  __ |  _____
+Qwen3-4B,honey,two-hop,26,0.743,3831,548,____ |  ____ | (___ |  ______ | (__
+Qwen3-4B,honey,two-hop,27,0.771,595,92, legs | ____ | 翅膀 | 数目 | 翅
+Qwen3-4B,honey,two-hop,28,0.8,1588,40,____ |  ____ | (___ |  always |  typically
+Qwen3-4B,honey,two-hop,29,0.829,1031,12, typically | ____ |  usually |  ____ |  divisible
+Qwen3-4B,honey,two-hop,30,0.857,1991,9, typically |  usually |  divisible |  four |  always
+Qwen3-4B,honey,two-hop,31,0.886,7365,2, four |  six |  different |  three |  eight
+Qwen3-4B,honey,two-hop,32,0.914,5845,7, ______ |  ____ | ____ |  __ |  _____
+Qwen3-4B,honey,two-hop,33,0.943,3716,1, six |  ____ |  eight |  ______ |  four
+Qwen3-4B,honey,two-hop,34,0.971,2335,1, six |  eight |  different |  usually |  
+Qwen3-4B,christmas,two-hop,0,0.0,8246,2583, – |  …\n\n |  .\n\n | ”.\n\n | ’.\n\n
+Qwen3-4B,christmas,two-hop,1,0.029,17848,4154, $\n\n |  ''\n\n |  *\n\n |  ”\n\n |  |\n\n
+Qwen3-4B,christmas,two-hop,2,0.057,12246,5127, …\n\n | …\n |  … | *\n |  *\n
+Qwen3-4B,christmas,two-hop,3,0.086,17973,6662,”\n | .”\n | ”\n\n | ”， | ”。\n\n
+Qwen3-4B,christmas,two-hop,4,0.114,64516,33651,”.\n\n | ”。\n\n | ’.\n\n | `.\n\n | .”\n\n
+Qwen3-4B,christmas,two-hop,5,0.143,55203,29936,”。\n\n | ”， | `.\n\n | ”.\n\n | 。\n\n
+Qwen3-4B,christmas,two-hop,6,0.171,52025,46128,”。\n\n | ”， | `.\n\n | 。\n\n | ”.\n\n
+Qwen3-4B,christmas,two-hop,7,0.2,22058,19353, （ | ， | ”。\n\n | 。\n\n | ”，
+Qwen3-4B,christmas,two-hop,8,0.229,6065,4234, （ | ， | 。\n | （ | 。\n\n
+Qwen3-4B,christmas,two-hop,9,0.257,1412,984, （ |  .\n |  .\n\n | 。\n\n | 。\n
+Qwen3-4B,christmas,two-hop,10,0.286,289,119, （ |  .\n |  ， |  one | （
+Qwen3-4B,christmas,two-hop,11,0.314,342,137, （ | ：\n | （ |  ____ |  __
+Qwen3-4B,christmas,two-hop,12,0.343,554,351,。\n | ， | .\n |  ____ | ____
+Qwen3-4B,christmas,two-hop,13,0.371,208,91, ____ |  __ | ____ |  （ | （
+Qwen3-4B,christmas,two-hop,14,0.4,876,509,， | 。\n | .\n | ？\n | （
+Qwen3-4B,christmas,two-hop,15,0.429,1671,680,"____ | ？\n | ？ | ""? | ？”"
+Qwen3-4B,christmas,two-hop,16,0.457,3576,1521,"？\n | ？” | ""? | 吗 | ?”"
+Qwen3-4B,christmas,two-hop,17,0.486,1549,727,"？\n | ？\n\n | ?\n | 吗 | ?""\n"
+Qwen3-4B,christmas,two-hop,18,0.514,468,199,"？\n | ?""\n | ?\n | )?\n | ?"")\n"
+Qwen3-4B,christmas,two-hop,19,0.543,1014,512,"？\n | ____ | ?""\n | )?\n | ?"")\n"
+Qwen3-4B,christmas,two-hop,20,0.571,751,273,____ | ？\n | 叫做 | __\n | 吗
+Qwen3-4B,christmas,two-hop,21,0.6,32104,21680,吗 | 接下来 | ____ | 新 | 名称
+Qwen3-4B,christmas,two-hop,22,0.629,1045,177,叫做 | ____ | __;\n | ？\n | |.\n
+Qwen3-4B,christmas,two-hop,23,0.657,23,5,圣诞节 | 叫做 | 新年 |  Halloween | 国庆
+Qwen3-4B,christmas,two-hop,24,0.686,7,3,圣诞节 | 叫做 |  January | 元旦 |  Halloween
+Qwen3-4B,christmas,two-hop,25,0.714,6,3,圣诞节 | 元旦 |  January |  Christmas | 新年
+Qwen3-4B,christmas,two-hop,26,0.743,2,1, January |  December | 元旦 | 圣诞节 | 新年
+Qwen3-4B,christmas,two-hop,27,0.771,3,1, January |  February |  December | 元旦 | January
+Qwen3-4B,christmas,two-hop,28,0.8,8,1, January |  Christmas | 新年 | 元旦 | January
+Qwen3-4B,christmas,two-hop,29,0.829,4,1, January |  Christmas | 元旦 |  December | January
+Qwen3-4B,christmas,two-hop,30,0.857,4,1, January |  Christmas | 元旦 |  December | 新年
+Qwen3-4B,christmas,two-hop,31,0.886,2,1, January |  December | January | 元旦 | 新年
+Qwen3-4B,christmas,two-hop,32,0.914,3,1, January | January | 元旦 |  December |  February
+Qwen3-4B,christmas,two-hop,33,0.943,4,1, January | January |  Jan |  December |  jan
+Qwen3-4B,christmas,two-hop,34,0.971,6,1, January |  Jan |  jan | January | 元旦
+Qwen3-4B,thor,two-hop,0,0.0,2134,2180, …\n\n |  – |  .\n\n |  …. |  –\n\n
+Qwen3-4B,thor,two-hop,1,0.029,3915,4134, ”\n\n |  $\n\n |  ''\n\n |  *\n\n |  |\n\n
+Qwen3-4B,thor,two-hop,2,0.057,10057,6877, …\n\n | …\n |  … |  *\n | ”，
+Qwen3-4B,thor,two-hop,3,0.086,10421,12157,”\n | ”， | ”\n\n | ”。\n\n | .”\n
+Qwen3-4B,thor,two-hop,4,0.114,50053,11726,”。\n\n | ”.\n\n | ’.\n\n |  ”\n\n | ”，
+Qwen3-4B,thor,two-hop,5,0.143,19630,10674,”。\n\n | ”， | ”.\n\n |  （ | ，
+Qwen3-4B,thor,two-hop,6,0.171,34843,14910,”。\n\n | 。\n\n | `.\n\n | ”.\n\n | ”，
+Qwen3-4B,thor,two-hop,7,0.2,25496,43475, （ |  ， | ”。\n\n | ”， | 。\n
+Qwen3-4B,thor,two-hop,8,0.229,6178,10049,。\n |  .\n | |.\n |  （ | 。\n\n
+Qwen3-4B,thor,two-hop,9,0.257,11807,18783, .\n | 。\n |  （ |  .\n\n | |.\n
+Qwen3-4B,thor,two-hop,10,0.286,360,790, .\n |  .\n\n |  ;\n |  :\n |  ，
+Qwen3-4B,thor,two-hop,11,0.314,187,305, .\n |  :\n |  /**\n |  ;\n | rael
+Qwen3-4B,thor,two-hop,12,0.343,408,440,.\n | …\n | 。\n | .”\n | |.\n
+Qwen3-4B,thor,two-hop,13,0.371,257,236,.\n | …\n | 。\n | ...\n | |.\n
+Qwen3-4B,thor,two-hop,14,0.4,3501,2805,".\n | 。\n | …\n | "".\n | |.\n"
+Qwen3-4B,thor,two-hop,15,0.429,15568,4657,"”。 | "".\n | ”? | …” | |.\n"
+Qwen3-4B,thor,two-hop,16,0.457,7694,1721,?” | ？” | ”? | )?\n | .*/\n
+Qwen3-4B,thor,two-hop,17,0.486,1917,486,"？\n | )?\n | ?""\n | ?"";\n | ？”"
+Qwen3-4B,thor,two-hop,18,0.514,2530,508,"?""\n | ？\n | ？” | ?"";\n | )?\n"
+Qwen3-4B,thor,two-hop,19,0.543,2603,763,"?""\n | ？” | ？\n | )?\n | ?”"
+Qwen3-4B,thor,two-hop,20,0.571,1693,639,"?""\n | ？\n | )?\n | ？” | ?”\n\n"
+Qwen3-4B,thor,two-hop,21,0.6,8280,2621,")?\n | ?""\n | ？\n | )?\n\n | ?"")\n"
+Qwen3-4B,thor,two-hop,22,0.629,2416,1746,____ | ？\n | )?\n\n | )?\n | ？\n\n
+Qwen3-4B,thor,two-hop,23,0.657,283,560,____ |  ____ | ？\n | )?\n\n | )?\n
+Qwen3-4B,thor,two-hop,24,0.686,156,202,____ |  ____ |  ______ | ________ |  _____
+Qwen3-4B,thor,two-hop,25,0.714,165,189,____ |  ____ |  ______ |  __ |  _____
+Qwen3-4B,thor,two-hop,26,0.743,55,97,____ |  ____ |  ______ |  _____ | ________
+Qwen3-4B,thor,two-hop,27,0.771,21,32,____ |  ____ |  ______ | ________ | ___
+Qwen3-4B,thor,two-hop,28,0.8,15,22,____ |  ____ |  ______ | ___ |  _____
+Qwen3-4B,thor,two-hop,29,0.829,3,5, Wednesday |  Tuesday |  Thursday |  Monday |  Friday
+Qwen3-4B,thor,two-hop,30,0.857,3,5, Wednesday |  Tuesday |  Thursday |  Monday |  Friday
+Qwen3-4B,thor,two-hop,31,0.886,3,5, Wednesday |  Tuesday |  Thursday |  Monday |  Friday
+Qwen3-4B,thor,two-hop,32,0.914,3,5, Wednesday |  Tuesday |  Thursday |  Monday |  Friday
+Qwen3-4B,thor,two-hop,33,0.943,3,5, Tuesday |  Wednesday |  Thursday |  Monday |  Friday
+Qwen3-4B,thor,two-hop,34,0.971,4,5, Wednesday |  Tuesday |  Monday |  Thursday |  Friday
+Qwen3-4B,bananacol,two-hop,0,0.0,7302,1905, …\n\n |  – |  …. | ….\n\n | ”.\n\n
+Qwen3-4B,bananacol,two-hop,1,0.029,10634,2979, $\n\n |  ”\n\n |  *\n\n |  ''\n\n |  …\n\n
+Qwen3-4B,bananacol,two-hop,2,0.057,14376,10185,…\n |  …\n\n | ”， |  … | ……\n\n
+Qwen3-4B,bananacol,two-hop,3,0.086,27158,5496,”， | ”\n | ”。\n\n | ”的 | .”\n
+Qwen3-4B,bananacol,two-hop,4,0.114,37122,11658,’.\n\n | ”.\n\n | ， | ”， | ――
+Qwen3-4B,bananacol,two-hop,5,0.143,21928,9158,， | 。\n\n | ”。\n\n | ”， | 。\n
+Qwen3-4B,bananacol,two-hop,6,0.171,10436,1354,。\n | ， | 。\n\n |  （ |  �
+Qwen3-4B,bananacol,two-hop,7,0.2,11671,624,。\n |  （ | （ | ， |  ，
+Qwen3-4B,bananacol,two-hop,8,0.229,6717,44,。\n |  （ | （ | 吗 | ，
+Qwen3-4B,bananacol,two-hop,9,0.257,4525,15,吗 | 也是 | 。\n | 最 | 一个
+Qwen3-4B,bananacol,two-hop,10,0.286,1367,112,。\n | 。\n\n |  .\n | .\n |  .\n\n
+Qwen3-4B,bananacol,two-hop,11,0.314,1029,20,。\n | 颜色 | =color | (Color | getColor
+Qwen3-4B,bananacol,two-hop,12,0.343,1429,36,。\n | ， | 颜色 | .\n | ？\n
+Qwen3-4B,bananacol,two-hop,13,0.371,988,15,颜色 | 。\n | ， | )， | ().\n
+Qwen3-4B,bananacol,two-hop,14,0.4,717,20,。\n | ， | 颜色 | )， | .|
+Qwen3-4B,bananacol,two-hop,15,0.429,534,18,， | 。\n | 颜色 | )， | ？\n
+Qwen3-4B,bananacol,two-hop,16,0.457,763,32,？\n | 颜色 | ____ | )?\n | ？
+Qwen3-4B,bananacol,two-hop,17,0.486,825,6,颜色 | ？\n | 。\n | 吗 | ？\n\n
+Qwen3-4B,bananacol,two-hop,18,0.514,811,3,颜色 | ？\n | 黄色 | 的颜色 | 皮肤
+Qwen3-4B,bananacol,two-hop,19,0.543,1452,8,？\n | 颜色 | )?\n | ____ | 吗
+Qwen3-4B,bananacol,two-hop,20,0.571,1152,8,颜色 | ？\n | ？\n\n | 吗 | 最常见的
+Qwen3-4B,bananacol,two-hop,21,0.6,1077,6,颜色 | ？\n | )?\n | 吗 | 最常见的
+Qwen3-4B,bananacol,two-hop,22,0.629,911,2,颜色 | 黄色 | -colored | 最常见的 | 的颜色
+Qwen3-4B,bananacol,two-hop,23,0.657,22,3,颜色 | 最常见的 | 黄色 | 紫色 | -colored
+Qwen3-4B,bananacol,two-hop,24,0.686,12,2,颜色 | 黄色 | -colored | 褐色 |  typically
+Qwen3-4B,bananacol,two-hop,25,0.714,33,2,颜色 | 黄色 |  colors | -colored | 绿色
+Qwen3-4B,bananacol,two-hop,26,0.743,25,2,颜色 | 黄色 |  colors | 绿色 | -colored
+Qwen3-4B,bananacol,two-hop,27,0.771,136,5,颜色 |  colors |  color | 的颜色 | 黄色
+Qwen3-4B,bananacol,two-hop,28,0.8,115,4, colors | 颜色 |  color | 黄色 | 的颜色
+Qwen3-4B,bananacol,two-hop,29,0.829,11,5, orange | 橙 |  oranges | orange |  yellow
+Qwen3-4B,bananacol,two-hop,30,0.857,121,5, orange |  green |  red | 红色 |  yellow
+Qwen3-4B,bananacol,two-hop,31,0.886,77,3, orange |  red |  yellow | 红色 |  green
+Qwen3-4B,bananacol,two-hop,32,0.914,126,4, red | 红色 |  orange |  yellow |  crimson
+Qwen3-4B,bananacol,two-hop,33,0.943,239,2, red |  yellow |  orange |  redd |  bright
+Qwen3-4B,bananacol,two-hop,34,0.971,220,3, red |  bright |  yellow |  orange |  redd
+Qwen3-4B,triangle,two-hop,0,0.0,1216,1531, `` |  =\n\n |  $\n\n |  \\\n |  `$
+Qwen3-4B,triangle,two-hop,1,0.029,5066,13739, $\n\n |  ${ |  `` |  =\n\n |  ''\n\n
+Qwen3-4B,triangle,two-hop,2,0.057,2321,4631, …\n\n |  \n \n |  ${ | ${ | *$
+Qwen3-4B,triangle,two-hop,3,0.086,1926,2904, $\n\n | ${ | +$ |  ”\n\n |  =$
+Qwen3-4B,triangle,two-hop,4,0.114,3132,4730,_${ |  --\n\n |  =$ |  $\n\n | ${
+Qwen3-4B,triangle,two-hop,5,0.143,5667,5432, $\n\n |  ${\n |  =$ | _${ |  =\n\n
+Qwen3-4B,triangle,two-hop,6,0.171,18862,8494, =$ |  $\n\n |  $__ | _${ |  --\n\n
+Qwen3-4B,triangle,two-hop,7,0.2,5645,4762, =$ |  $__ | +$ | _${ |  $\n\n
+Qwen3-4B,triangle,two-hop,8,0.229,11918,17062," =$ | =\""$ |  $\n\n |  %= |  $__"
+Qwen3-4B,triangle,two-hop,9,0.257,1740,3839," =$ |  $\n\n | =\""$ |  =\n\n |  $"
+Qwen3-4B,triangle,two-hop,10,0.286,1454,4183," =$ |  $\n\n |  =\n\n | =\""$ |  $"
+Qwen3-4B,triangle,two-hop,11,0.314,5206,8789," `$ | =\""$ |  =$ |  ${ |  $\n\n"
+Qwen3-4B,triangle,two-hop,12,0.343,4217,3848,"-$ | ,$ | +$ | _${ |  ${"
+Qwen3-4B,triangle,two-hop,13,0.371,8525,4918,"-$ |  ${ | ,$ | .${ |  =$"
+Qwen3-4B,triangle,two-hop,14,0.4,3711,3188,",$ | -$ | ?"";\n | .${ | .$"
+Qwen3-4B,triangle,two-hop,15,0.429,3367,2425,.${ | _${ | [$ | ?$ |  ${
+Qwen3-4B,triangle,two-hop,16,0.457,11806,5692, ${ | .${ | _${ | [$ | -$
+Qwen3-4B,triangle,two-hop,17,0.486,12611,4513, $ |  \$ |  ${ | ?$ |  $(
+Qwen3-4B,triangle,two-hop,18,0.514,8063,5201,"?$ | ?"";\n |  $__ | +$ | -$"
+Qwen3-4B,triangle,two-hop,19,0.543,4514,5179,"?"";\n | ?$ | ?"")\n | ?"");\n | ?""\n"
+Qwen3-4B,triangle,two-hop,20,0.571,6391,4283,"?"";\n | +$ | 数学 | ?$ | _${"
+Qwen3-4B,triangle,two-hop,21,0.6,9759,5771,"?"";\n | 数学 | 总资产 | !"";\n | ?$"
+Qwen3-4B,triangle,two-hop,22,0.629,4846,3282,数学 | 数值 | 等于 | _${ | ?$
+Qwen3-4B,triangle,two-hop,23,0.657,1007,1476,等于 | 数值 | 数学 | .$ | .${
+Qwen3-4B,triangle,two-hop,24,0.686,534,742,"等于 | ?"")\n | ?"";\n | 数值 | 相同的"
+Qwen3-4B,triangle,two-hop,25,0.714,504,444,等于 |  equals | ?\ | :\/\/ | NUMBER
+Qwen3-4B,triangle,two-hop,26,0.743,316,255,"等于 | ?\ | _${ | ?$ | ?"");\n"
+Qwen3-4B,triangle,two-hop,27,0.771,141,123,等于 | 数量 | Number | number | 总数
+Qwen3-4B,triangle,two-hop,28,0.8,77,236,总数 | 数量 | number |  number | Number
+Qwen3-4B,triangle,two-hop,29,0.829,63,110, number | number | 总数 | Number | 数量
+Qwen3-4B,triangle,two-hop,30,0.857,13,41, number | number | 数量 | Number | 总数
+Qwen3-4B,triangle,two-hop,31,0.886,5,18, twice |  half |  number |  the |  three
+Qwen3-4B,triangle,two-hop,32,0.914,3,13, the |  twice |  three |  four |  half
+Qwen3-4B,triangle,two-hop,33,0.943,3,22, the |  twice |  three |  one |  four
+Qwen3-4B,triangle,two-hop,34,0.971,4,20, the |  twice |   |  three |  four
+Qwen3-4B,sunplanet,two-hop,0,0.0,1146,25574, – |  …\n\n |  …. | ….\n\n | ’.\n\n
+Qwen3-4B,sunplanet,two-hop,1,0.029,7168,38031, $\n\n |  ''\n\n |  ”\n\n |  *\n\n |  …\n\n
+Qwen3-4B,sunplanet,two-hop,2,0.057,10040,64330,…\n |  …\n\n |  … | ”， | ……
+Qwen3-4B,sunplanet,two-hop,3,0.086,10957,83654,”， | ”\n | .”\n | ”.\n\n | ’.\n\n
+Qwen3-4B,sunplanet,two-hop,4,0.114,3021,63317,’.\n\n | ”.\n\n | ”。\n\n | ”， | `.\n\n
+Qwen3-4B,sunplanet,two-hop,5,0.143,3103,81977,”。\n\n | ”， | ”.\n\n | `.\n\n | ，
+Qwen3-4B,sunplanet,two-hop,6,0.171,603,38426,。\n\n | ’.\n\n | `.\n\n | ， | ”。\n\n
+Qwen3-4B,sunplanet,two-hop,7,0.2,1419,27345,。\n\n | ， | ’.\n\n | ”。\n\n |  ，
+Qwen3-4B,sunplanet,two-hop,8,0.229,831,6188,， | 。\n\n | .\n\n | ’.\n\n | ︰
+Qwen3-4B,sunplanet,two-hop,9,0.257,643,2286,。\n\n | .\n\n | ︰ | ， | ，\n\n
+Qwen3-4B,sunplanet,two-hop,10,0.286,718,2375,.\n\n | 。\n\n | ….\n\n |  .\n\n |  …\n\n
+Qwen3-4B,sunplanet,two-hop,11,0.314,254,623,。\n\n | .\n\n | 地球上 | ….\n\n | 科学家
+Qwen3-4B,sunplanet,two-hop,12,0.343,654,933,….\n\n | .\n\n | …\n\n | ， | ’.\n\n
+Qwen3-4B,sunplanet,two-hop,13,0.371,535,403,.\n\n | .\n | …\n\n | ….\n\n | ，
+Qwen3-4B,sunplanet,two-hop,14,0.4,557,1309,， | ….\n\n | .\n\n | …” | …\n\n
+Qwen3-4B,sunplanet,two-hop,15,0.429,420,720,"…” | …"" | …""\n\n | ， | ""?\n\n"
+Qwen3-4B,sunplanet,two-hop,16,0.457,97,442,:** | ， | **: | ….\n\n | 地球上
+Qwen3-4B,sunplanet,two-hop,17,0.486,171,559,?\n\n | ？\n\n | ….\n\n | …\n\n | ...\n\n
+Qwen3-4B,sunplanet,two-hop,18,0.514,184,189,?\n\n | ?\n | 地球上 | ？\n\n | ？\n
+Qwen3-4B,sunplanet,two-hop,19,0.543,316,372,"?""\n | ?\n\n | )?\n | ?”\n\n | ?\n"
+Qwen3-4B,sunplanet,two-hop,20,0.571,229,273,")?\n | )?\n\n | ""?\n\n | ?”\n\n | ?""\n"
+Qwen3-4B,sunplanet,two-hop,21,0.6,430,734,"?</ | ?""\n | ?"");\n | )?\n | ?"")\n"
+Qwen3-4B,sunplanet,two-hop,22,0.629,211,2443,第一个 | 称为 | 第一名 | 地球上 | 小学生
+Qwen3-4B,sunplanet,two-hop,23,0.657,53,222,"地球 | 地球上 | 第一个 | .nasa | ?"")\n"
+Qwen3-4B,sunplanet,two-hop,24,0.686,39,52,地球 | 地球上 |  Earth | 行星 | 星球
+Qwen3-4B,sunplanet,two-hop,25,0.714,50,80,地球 | 地球上 | 星球 |  Earth |  Jupiter
+Qwen3-4B,sunplanet,two-hop,26,0.743,46,26,地球 |  Earth |  Venus | 星球 |  Jupiter
+Qwen3-4B,sunplanet,two-hop,27,0.771,34,12,地球 |  planet |  Venus |  Earth | 行星
+Qwen3-4B,sunplanet,two-hop,28,0.8,28,16,地球 |  Earth |  planet | 行星 | 地球上
+Qwen3-4B,sunplanet,two-hop,29,0.829,39,2,地球 |  Mercury |  Earth |  Venus | 距离
+Qwen3-4B,sunplanet,two-hop,30,0.857,80,1, Mercury |  Venus | 地球 |  planet |  planets
+Qwen3-4B,sunplanet,two-hop,31,0.886,56,1, Mercury | 地球 |  Earth |  Venus |  planet
+Qwen3-4B,sunplanet,two-hop,32,0.914,97,1, Mercury |  Venus |  mercury | 地球 |  Earth
+Qwen3-4B,sunplanet,two-hop,33,0.943,1744,1, Mercury |  mercury | Mer |  Venus |  Mars
+Qwen3-4B,sunplanet,two-hop,34,0.971,3236,1, Mercury |  mercury | Mer |  Mer |  Mars
+Qwen3-4B,c_boot,one-hop,0,0.0,,25741, ： |  \\\n |  \\ | s | ：\n\n
+Qwen3-4B,c_boot,one-hop,1,0.029,,31627, '' |  `` |  ''\n\n |  \\\n |  *\n\n
+Qwen3-4B,c_boot,one-hop,2,0.057,,47449,…\n |  … |  …\n\n |  [… |  \n
+Qwen3-4B,c_boot,one-hop,3,0.086,,100866,”\n | …\n | ’ | …” | *\n
+Qwen3-4B,c_boot,one-hop,4,0.114,,110389,++;\n | /////////////////////////////////////////////////////////////////////////////\n | .;\n | >.\n | [];\n
+Qwen3-4B,c_boot,one-hop,5,0.143,,10646,（ |  ： |  （ |  ， | ：
+Qwen3-4B,c_boot,one-hop,6,0.171,,13874,， | ； | ？ | ？\n\n | ）
+Qwen3-4B,c_boot,one-hop,7,0.2,,13131,， | ； | ）， | ）、 | ）
+Qwen3-4B,c_boot,one-hop,8,0.229,,214,； | 澳大利亚 | 中国大陆 | 全民 | ）、
+Qwen3-4B,c_boot,one-hop,9,0.257,,27,； | ”。\n\n |  și | 欧洲 | […
+Qwen3-4B,c_boot,one-hop,10,0.286,,1,欧元 | 人民币 | ...\n\n | 英镑 | ...\n\n\n
+Qwen3-4B,c_boot,one-hop,11,0.314,,1,欧元 |  euros |  euro | 欧盟 | 货币
+Qwen3-4B,c_boot,one-hop,12,0.343,,1,欧元 | 欧洲 |  Österreich |  currencies | 英镑
+Qwen3-4B,c_boot,one-hop,13,0.371,,1,欧元 | 欧洲 | 人民币 |  currencies | 欧盟
+Qwen3-4B,c_boot,one-hop,14,0.4,,1,欧元 | 欧盟 | 人民币 | 欧洲 | 英镑
+Qwen3-4B,c_boot,one-hop,15,0.429,,1,欧元 | 欧盟 | 人民币 |  euro |  euros
+Qwen3-4B,c_boot,one-hop,16,0.457,,1,欧元 | 欧盟 | 人民币 |  European | 欧洲
+Qwen3-4B,c_boot,one-hop,17,0.486,,1,欧元 | 欧盟 | 人民币 |  European | 英镑
+Qwen3-4B,c_boot,one-hop,18,0.514,,1,欧元 |  European | 英镑 | 欧盟 | 人民币
+Qwen3-4B,c_boot,one-hop,19,0.543,,1,欧元 | 欧盟 | 人民币 | 英镑 | )?\n
+Qwen3-4B,c_boot,one-hop,20,0.571,,1,"欧元 | 英镑 | :"");\n | 欧盟 | __;"
+Qwen3-4B,c_boot,one-hop,21,0.6,,1,"欧元 | :"");\n | 英镑 | )， | 人民币"
+Qwen3-4B,c_boot,one-hop,22,0.629,,1,"欧元 | 人民币 | 英镑 | ."", | )?\n"
+Qwen3-4B,c_boot,one-hop,23,0.657,,1,欧元 | 人民币 | 英镑 | 货币 | currency
+Qwen3-4B,c_boot,one-hop,24,0.686,,1,欧元 | 意大利 |  Italy |  Italian | 万欧元
+Qwen3-4B,c_boot,one-hop,25,0.714,,1,欧元 | 意大利 | 人民币 |  euros | 万欧元
+Qwen3-4B,c_boot,one-hop,26,0.743,,1,欧元 | 意大利 |  euros |  Euros |  euro
+Qwen3-4B,c_boot,one-hop,27,0.771,,1,欧元 |  euros | 人民币 |  euro |  Euros
+Qwen3-4B,c_boot,one-hop,28,0.8,,1,欧元 | 意大利 |  Italian |  euro |  euros
+Qwen3-4B,c_boot,one-hop,29,0.829,,1,欧元 |  euro |  euros |  Euros |  Italian
+Qwen3-4B,c_boot,one-hop,30,0.857,,1,欧元 |  euro |  Italian | 意大利 |  Euro
+Qwen3-4B,c_boot,one-hop,31,0.886,,1,欧元 |  euro |  Euro |  euros |  Italian
+Qwen3-4B,c_boot,one-hop,32,0.914,,1, euro | 欧元 |  Euro | Euro |  euros
+Qwen3-4B,c_boot,one-hop,33,0.943,,1, euro |  Euro | 欧元 | Euro |  European
+Qwen3-4B,c_boot,one-hop,34,0.971,,1, euro |  Euro | 欧元 |  European | Euro
+Qwen3-4B,c_eiffel,one-hop,0,0.0,,6334, .\n\n |  – |  …\n\n | ”.\n\n |  .\n
+Qwen3-4B,c_eiffel,one-hop,1,0.029,,22579, $\n\n |  *\n\n |  ''\n\n |  ”\n\n |  */\n\n
+Qwen3-4B,c_eiffel,one-hop,2,0.057,,16934,…\n |  …\n\n | ”\n | *\n | ”，
+Qwen3-4B,c_eiffel,one-hop,3,0.086,,68872,”\n | .”\n | ”， | ”.\n\n | ”\n\n
+Qwen3-4B,c_eiffel,one-hop,4,0.114,,111049,”.\n\n | ’.\n\n | ”。\n\n | ”， | ”\n\n
+Qwen3-4B,c_eiffel,one-hop,5,0.143,,70321,”， | ”。\n\n | ”.\n\n | ”的 | ”\n\n
+Qwen3-4B,c_eiffel,one-hop,6,0.171,,26048,， | ”， |  （ | ”。\n\n | `.\n\n
+Qwen3-4B,c_eiffel,one-hop,7,0.2,,6272, （ | ， | ”， |  -- | ｣
+Qwen3-4B,c_eiffel,one-hop,8,0.229,,980, Britain |  -- |  （ | ｣ |  $\
+Qwen3-4B,c_eiffel,one-hop,9,0.257,,1150, recognised |  Britain |  honour |  recognise |  favourite
+Qwen3-4B,c_eiffel,one-hop,10,0.286,,318, recognised |  honour |  recognise |  \` |  Britain
+Qwen3-4B,c_eiffel,one-hop,11,0.314,,62, recognised |  Britain |  France |  recognise |  honour
+Qwen3-4B,c_eiffel,one-hop,12,0.343,,97,".\n | "".\n | .’ |  France | ’,"
+Qwen3-4B,c_eiffel,one-hop,13,0.371,,50,""".\n | .""\n | .\n | .”\n |  France"
+Qwen3-4B,c_eiffel,one-hop,14,0.4,,149,", | ,” | "".\n | .""\n | .”"
+Qwen3-4B,c_eiffel,one-hop,15,0.429,,41,"!” | ?” | ？” | ?"", | ?""\n"
+Qwen3-4B,c_eiffel,one-hop,16,0.457,,103,"?” | ?’ | ？” | ?"", | !”"
+Qwen3-4B,c_eiffel,one-hop,17,0.486,,59,"?"", | !’ | ""?\n\n | ?’ | ?”\n\n"
+Qwen3-4B,c_eiffel,one-hop,18,0.514,,52,"?” | ?"", | ?""\n | ？” | ?’"
+Qwen3-4B,c_eiffel,one-hop,19,0.543,,82,"?” | ?""\n | )?\n | ."")\n | ?’"
+Qwen3-4B,c_eiffel,one-hop,20,0.571,,1, Paris |  France |  famous | ?” | !”
+Qwen3-4B,c_eiffel,one-hop,21,0.6,,266,"."")\n | )?\n | ."")\n | :"");\n | ?"")\n"
+Qwen3-4B,c_eiffel,one-hop,22,0.629,,199,"."")\n | ."")\n | .""));\n | )?\n | ."");\n"
+Qwen3-4B,c_eiffel,one-hop,23,0.657,,84,"."")\n | ."")\n | ?"")\n | 位于 | "").\n"
+Qwen3-4B,c_eiffel,one-hop,24,0.686,,1, Paris |  France | 巴黎 | 法国 | Paris
+Qwen3-4B,c_eiffel,one-hop,25,0.714,,1, Paris |  France | 巴黎 | Paris | 法国
+Qwen3-4B,c_eiffel,one-hop,26,0.743,,1, Paris | 巴黎 |  France | Paris | 法国
+Qwen3-4B,c_eiffel,one-hop,27,0.771,,1, Paris | 巴黎 | Paris |  France | 法国
+Qwen3-4B,c_eiffel,one-hop,28,0.8,,1, Paris | 巴黎 | Paris |  France |  Brussels
+Qwen3-4B,c_eiffel,one-hop,29,0.829,,1, Paris | 巴黎 | Paris |  France | 法国
+Qwen3-4B,c_eiffel,one-hop,30,0.857,,1, Paris | 巴黎 | Paris |  paris |  France
+Qwen3-4B,c_eiffel,one-hop,31,0.886,,1, Paris | 巴黎 | Paris |  paris |  Berlin
+Qwen3-4B,c_eiffel,one-hop,32,0.914,,1, Paris | 巴黎 | Paris |  paris |  Brussels
+Qwen3-4B,c_eiffel,one-hop,33,0.943,,1, Paris | Paris | 巴黎 |  paris |  Brussels
+Qwen3-4B,c_eiffel,one-hop,34,0.971,,1, Paris | 巴黎 | Paris |  paris |  France
+Qwen3-4B,c_pyramid,one-hop,0,0.0,,7742, …\n\n |  – | ”.\n\n |  .\n\n | ’.\n\n
+Qwen3-4B,c_pyramid,one-hop,1,0.029,,13248, $\n\n |  *\n\n |  ”\n\n |  ''\n\n |  …\n\n
+Qwen3-4B,c_pyramid,one-hop,2,0.057,,16108,…\n | ”\n | …” | *\n | ”，
+Qwen3-4B,c_pyramid,one-hop,3,0.086,,23675,”\n | .”\n | ”， | ”的 | ”
+Qwen3-4B,c_pyramid,one-hop,4,0.114,,27696,”。\n\n | ”.\n\n | ’.\n\n | ”， | `.\n\n
+Qwen3-4B,c_pyramid,one-hop,5,0.143,,16471,”， | ”。\n\n | ”.\n\n | ”\n\n | ”的
+Qwen3-4B,c_pyramid,one-hop,6,0.171,,5319,， | ”， |  （ | ”。\n\n | `.\n\n
+Qwen3-4B,c_pyramid,one-hop,7,0.2,,5139, （ | ， | ”， |  ， |  $\
+Qwen3-4B,c_pyramid,one-hop,8,0.229,,1210, （ |  -- |  \` |  Britain |  ${
+Qwen3-4B,c_pyramid,one-hop,9,0.257,,4998, \` |  recognised |  honour |  recognise |  {\
+Qwen3-4B,c_pyramid,one-hop,10,0.286,,283, \` |  recognised |  \$ |  {\ |  \<
+Qwen3-4B,c_pyramid,one-hop,11,0.314,,100, \` |  Ethiopia |  Azerbaijan |  Ghana |  Nigeria
+Qwen3-4B,c_pyramid,one-hop,12,0.343,,95," Nigeria |  Ethiopia | .`,\n | `.\n | "".\n"
+Qwen3-4B,c_pyramid,one-hop,13,0.371,,89," Ethiopia |  Nigeria |  Africa | .""));\n |  France"
+Qwen3-4B,c_pyramid,one-hop,14,0.4,,255,"， | ”， | "".\n |  Ethiopia | .""));\n"
+Qwen3-4B,c_pyramid,one-hop,15,0.429,,72," Ethiopia | ？” | ?"", |  Nigeria |  city"
+Qwen3-4B,c_pyramid,one-hop,16,0.457,,161,"?’ | ?” | ?"", | ？” | !’"
+Qwen3-4B,c_pyramid,one-hop,17,0.486,,287, cities |  city |  Ethiopia | 这座城市 | ?’
+Qwen3-4B,c_pyramid,one-hop,18,0.514,,450,"?"", | ?"");\n |  city |  cities | ?"")\n"
+Qwen3-4B,c_pyramid,one-hop,19,0.543,,1120,")?\n | ?""\n | ?"")\n | ?” | ?"");\n"
+Qwen3-4B,c_pyramid,one-hop,20,0.571,,558,"?’ | )?\n | ?” | ?"")\n | !"");\n"
+Qwen3-4B,c_pyramid,one-hop,21,0.6,,2149,":"");\n | )?\n | !"");\n | !"")\n | ?"")\n"
+Qwen3-4B,c_pyramid,one-hop,22,0.629,,2425,"位于 | ."")\n | :"");\n | )?\n | 名称"
+Qwen3-4B,c_pyramid,one-hop,23,0.657,,31,"位于 | 城市的 |  Located | located | :"");\n"
+Qwen3-4B,c_pyramid,one-hop,24,0.686,,1, Cairo | 埃及 |  Egypt | 迪拜 |  Dubai
+Qwen3-4B,c_pyramid,one-hop,25,0.714,,1, Cairo |  Egypt | 埃及 | Egypt |  Egyptian
+Qwen3-4B,c_pyramid,one-hop,26,0.743,,1, Cairo | 埃及 |  Egypt | Egypt |  Egyptian
+Qwen3-4B,c_pyramid,one-hop,27,0.771,,1, Cairo |  Egypt | 埃及 |  Alexandria |  Nairobi
+Qwen3-4B,c_pyramid,one-hop,28,0.8,,1, Cairo | 埃及 |  Egypt | Egypt |  Alexandria
+Qwen3-4B,c_pyramid,one-hop,29,0.829,,1, Cairo |  Egypt | 埃及 | Egypt |  Egyptian
+Qwen3-4B,c_pyramid,one-hop,30,0.857,,1, Cairo |  Egypt | 杭州 | 埃及 |  القاهرة
+Qwen3-4B,c_pyramid,one-hop,31,0.886,,1, Cairo |  Egypt |  Alexandria |  القاهرة | 埃及
+Qwen3-4B,c_pyramid,one-hop,32,0.914,,1, Cairo |  Alexandria |  القاهرة |  Egypt |  cairo
+Qwen3-4B,c_pyramid,one-hop,33,0.943,,1, Cairo |  Alexandria |  القاهرة |  cairo |  Egypt
+Qwen3-4B,c_pyramid,one-hop,34,0.971,,1, Cairo |  Alexandria |  القاهرة |  cairo | cairo
+Qwen3-4B,c_kangaroo,one-hop,0,0.0,,30760, …\n\n |  – |  .\n\n | ”.\n\n | ’.\n\n
+Qwen3-4B,c_kangaroo,one-hop,1,0.029,,72530, $\n\n |  ''\n\n |  ”\n\n |  *\n\n |  …\n\n
+Qwen3-4B,c_kangaroo,one-hop,2,0.057,,91230,…\n |  …\n\n |  … | ”， | ”\n
+Qwen3-4B,c_kangaroo,one-hop,3,0.086,,42496,”\n | .”\n | ”， | ”.\n\n | ”
+Qwen3-4B,c_kangaroo,one-hop,4,0.114,,8372,”.\n\n | ’.\n\n | ”。\n\n | ”， | `.\n\n
+Qwen3-4B,c_kangaroo,one-hop,5,0.143,,8725,”。\n\n | ”， | ”.\n\n |  （ |  ”\n\n
+Qwen3-4B,c_kangaroo,one-hop,6,0.171,,1149,， | ”， |  （ | `.\n\n | ”。\n\n
+Qwen3-4B,c_kangaroo,one-hop,7,0.2,,1362, （ | ， |  -- |  $\ | ”，
+Qwen3-4B,c_kangaroo,one-hop,8,0.229,,611, （ |  Britain |  -- |  Australia |  $\
+Qwen3-4B,c_kangaroo,one-hop,9,0.257,,43, honour |  recognised |  Australia |  \` |  Britain
+Qwen3-4B,c_kangaroo,one-hop,10,0.286,,26, recognised |  recognise |  realised |  colour |  honour
+Qwen3-4B,c_kangaroo,one-hop,11,0.314,,16, recognised |  recognise |  Australia |  colour |  colours
+Qwen3-4B,c_kangaroo,one-hop,12,0.343,,4, Australia |  Britain | .\n |  Canberra | `.\n
+Qwen3-4B,c_kangaroo,one-hop,13,0.371,,2," Australia |  Canberra |  Britain | "".\n |  Canada"
+Qwen3-4B,c_kangaroo,one-hop,14,0.4,,5," Australia | ， | "".\n | ． |  Britain"
+Qwen3-4B,c_kangaroo,one-hop,15,0.429,,2, Australia |  Canberra |  Britain |  parliament |  Parliament
+Qwen3-4B,c_kangaroo,one-hop,16,0.457,,1, Canberra |  Australia | !’ | ?’ | ?”
+Qwen3-4B,c_kangaroo,one-hop,17,0.486,,1, Canberra |  Australia | !’ |  Britain |  australia
+Qwen3-4B,c_kangaroo,one-hop,18,0.514,,2, Australia |  Canberra |  recognised |  Melbourne | !’
+Qwen3-4B,c_kangaroo,one-hop,19,0.543,,4,")?\n | ?” | ?""\n |  Canberra | ?’"
+Qwen3-4B,c_kangaroo,one-hop,20,0.571,,1, Canberra |  recognised |  Australia |  postcode |  neighbouring
+Qwen3-4B,c_kangaroo,one-hop,21,0.6,,41,":"");\n | )?\n | !"")\n | ?"")\n | ."")\n"
+Qwen3-4B,c_kangaroo,one-hop,22,0.629,,5,"位于 | ."")\n | located | )?\n |  Canberra"
+Qwen3-4B,c_kangaroo,one-hop,23,0.657,,1," Canberra | 位于 | located | 城市的 | :"");\n"
+Qwen3-4B,c_kangaroo,one-hop,24,0.686,,1, Canberra |  Australia |  Melbourne |  Queensland |  Australians
+Qwen3-4B,c_kangaroo,one-hop,25,0.714,,1, Canberra |  Australia |  Melbourne |  Queensland |  Brisbane
+Qwen3-4B,c_kangaroo,one-hop,26,0.743,,1, Canberra |  Melbourne |  Australia |  Brisbane |  Sydney
+Qwen3-4B,c_kangaroo,one-hop,27,0.771,,1, Canberra |  Melbourne |  Brisbane |  Sydney |  Australia
+Qwen3-4B,c_kangaroo,one-hop,28,0.8,,1, Canberra |  Brisbane |  Melbourne |  Sydney | 首都
+Qwen3-4B,c_kangaroo,one-hop,29,0.829,,1, Canberra |  Brisbane |  Melbourne |  Sydney |  Australia
+Qwen3-4B,c_kangaroo,one-hop,30,0.857,,1, Canberra |  Sydney |  Melbourne |  Brisbane |  Australia
+Qwen3-4B,c_kangaroo,one-hop,31,0.886,,1, Canberra |  Sydney |  Melbourne |  Brisbane |  Australia
+Qwen3-4B,c_kangaroo,one-hop,32,0.914,,1, Canberra |  Sydney |  Melbourne |  Brisbane |  Australian
+Qwen3-4B,c_kangaroo,one-hop,33,0.943,,1, Canberra |  Sydney |  Melbourne |  Brisbane |  Australia
+Qwen3-4B,c_kangaroo,one-hop,34,0.971,,1, Canberra |  Sydney |  Can |  Melbourne |  located
+Qwen3-4B,c_acropolis,one-hop,0,0.0,,4870, .\n\n |  …\n\n |  – | ”.\n\n |  .\n
+Qwen3-4B,c_acropolis,one-hop,1,0.029,,10569, $\n\n |  *\n\n |  ''\n\n |  ”\n\n |  …\n\n
+Qwen3-4B,c_acropolis,one-hop,2,0.057,,14863,…\n | ”\n |  …\n\n | *\n |  …
+Qwen3-4B,c_acropolis,one-hop,3,0.086,,37543,”\n | .”\n | ”， | ”\n\n | ”.\n\n
+Qwen3-4B,c_acropolis,one-hop,4,0.114,,41405,”.\n\n | ”。\n\n | ’.\n\n | ”， | ”\n\n
+Qwen3-4B,c_acropolis,one-hop,5,0.143,,25694,”， | ”。\n\n | ”.\n\n | ”\n\n |  ”\n\n
+Qwen3-4B,c_acropolis,one-hop,6,0.171,,19449,， | ”， | ”。\n\n | `.\n\n | ’.\n\n
+Qwen3-4B,c_acropolis,one-hop,7,0.2,,7385,， |  （ | ”， |  $\ | ｣
+Qwen3-4B,c_acropolis,one-hop,8,0.229,,4918, -- |  \` |  （ |  $\ |  Britain
+Qwen3-4B,c_acropolis,one-hop,9,0.257,,8404, \` |  recognised |  honour |  recognise |  {\
+Qwen3-4B,c_acropolis,one-hop,10,0.286,,370, \` |  recognised |  recognise |  Defence | colour
+Qwen3-4B,c_acropolis,one-hop,11,0.314,,42, Albania |  Greece |  Ethiopia |  recognised |  Serbia
+Qwen3-4B,c_acropolis,one-hop,12,0.343,,85,""".\n | `.\n | .\n | .`,\n | .',"
+Qwen3-4B,c_acropolis,one-hop,13,0.371,,116,""".\n | .""\n | .`,\n | .\n | `.\n"
+Qwen3-4B,c_acropolis,one-hop,14,0.4,,241,"， | ”， | "".\n | .""\n | .’"
+Qwen3-4B,c_acropolis,one-hop,15,0.429,,67,"!’ | .’ | .""\n | !” | ,”"
+Qwen3-4B,c_acropolis,one-hop,16,0.457,,151,"?’ | !’ | ?” | ?"", | ？”"
+Qwen3-4B,c_acropolis,one-hop,17,0.486,,35,"!’ |  Ethiopia | ?’ |  Greece | ?"","
+Qwen3-4B,c_acropolis,one-hop,18,0.514,,138,"?"", | ?"");\n | )?\n | ?', | ?”"
+Qwen3-4B,c_acropolis,one-hop,19,0.543,,398,")?\n | ?""\n | ?"", | ?” | ?"")\n"
+Qwen3-4B,c_acropolis,one-hop,20,0.571,,137,")?\n | ?’ | ?” | ?"")\n | !"");\n"
+Qwen3-4B,c_acropolis,one-hop,21,0.6,,822,")?\n | :"");\n | ?"")\n | ."")\n | ?"");\n"
+Qwen3-4B,c_acropolis,one-hop,22,0.629,,849,"."")\n | 位于 | .""));\n | )?\n | ."")\n"
+Qwen3-4B,c_acropolis,one-hop,23,0.657,,85,"位于 |  Located | located | :"");\n | 城市的"
+Qwen3-4B,c_acropolis,one-hop,24,0.686,,2, Greece |  Athens | 希腊 |  Greek |  Istanbul
+Qwen3-4B,c_acropolis,one-hop,25,0.714,,2, Greece |  Athens |  Istanbul |  located | 城市的
+Qwen3-4B,c_acropolis,one-hop,26,0.743,,2, Greece |  Athens | 希腊 |  Greek |  Greeks
+Qwen3-4B,c_acropolis,one-hop,27,0.771,,1, Athens |  Greece | 希腊 |  Istanbul |  Greek
+Qwen3-4B,c_acropolis,one-hop,28,0.8,,1, Athens |  Greece | 首都 | 希腊 |  Greek
+Qwen3-4B,c_acropolis,one-hop,29,0.829,,1, Athens |  Greece | 希腊 |  Greek |  Athen
+Qwen3-4B,c_acropolis,one-hop,30,0.857,,1, Athens |  Greece |  Greek | 希腊 |  Paris
+Qwen3-4B,c_acropolis,one-hop,31,0.886,,1, Athens |  Greece |  Greek | 希腊 |  Athen
+Qwen3-4B,c_acropolis,one-hop,32,0.914,,1, Athens |  Greece | Ath |  Athen |  Greek
+Qwen3-4B,c_acropolis,one-hop,33,0.943,,1, Athens | Ath |  Athen |  Greece |  Ath
+Qwen3-4B,c_acropolis,one-hop,34,0.971,,1, Athens | Ath |  Greece |  Athen |  ath
+Qwen3-4B,c_bigben,one-hop,0,0.0,,19388, ： |  \\\n |  \\ | s | ：\n\n
+Qwen3-4B,c_bigben,one-hop,1,0.029,,22339, '' |  `` |  ''\n\n |  \\\n |  *\n\n
+Qwen3-4B,c_bigben,one-hop,2,0.057,,51846,…\n |  … |  …\n\n |  [… |  \n
+Qwen3-4B,c_bigben,one-hop,3,0.086,,37437,”\n | …\n | ’ | …” | *\n
+Qwen3-4B,c_bigben,one-hop,4,0.114,,40812,++;\n | /////////////////////////////////////////////////////////////////////////////\n | >.\n | .;\n | ').\n
+Qwen3-4B,c_bigben,one-hop,5,0.143,,13462, ： | （ |  （ |  ， | ：
+Qwen3-4B,c_bigben,one-hop,6,0.171,,2149,， | ； | ？ | ？\n\n | ）
+Qwen3-4B,c_bigben,one-hop,7,0.2,,4792,； | ， | ）， | 、 | 。\n\n
+Qwen3-4B,c_bigben,one-hop,8,0.229,,230,； | 澳大利亚 | ） | ， |  Australian
+Qwen3-4B,c_bigben,one-hop,9,0.257,,8,英国 | ； | 澳大利亚 | 英格兰 | 新西兰
+Qwen3-4B,c_bigben,one-hop,10,0.286,,1,英镑 | ...\n\n | 英国 | ...\n\n\n | 英格兰
+Qwen3-4B,c_bigben,one-hop,11,0.314,,1,英镑 |  currency | 货币 | 人民币 | 欧元
+Qwen3-4B,c_bigben,one-hop,12,0.343,,1,英镑 |  currency |  Currency | 英国 | 欧元
+Qwen3-4B,c_bigben,one-hop,13,0.371,,1,英镑 | 英国 | 欧元 | 人民币 |  currency
+Qwen3-4B,c_bigben,one-hop,14,0.4,,1,"英镑 | 英国 | ."", | ； | 人民币"
+Qwen3-4B,c_bigben,one-hop,15,0.429,,1,英镑 | 英国 | 人民币 |  authorised | 欧元
+Qwen3-4B,c_bigben,one-hop,16,0.457,,1,英镑 | 英国 | 人民币 |  authorised | 英格兰
+Qwen3-4B,c_bigben,one-hop,17,0.486,,1,"英镑 | 英国 | 人民币 | ..."";\n | 英格兰"
+Qwen3-4B,c_bigben,one-hop,18,0.514,,1,英镑 | 英国 | 英格兰 | 人民币 | ？\n
+Qwen3-4B,c_bigben,one-hop,19,0.543,,2,")?\n | 英镑 | ____ | )__ | ).\n"
+Qwen3-4B,c_bigben,one-hop,20,0.571,,3,")?\n | )__ | 英镑 | ____ | :"");\n"
+Qwen3-4B,c_bigben,one-hop,21,0.6,,2,":"");\n | 英镑 | ____ | )__ | )?\n"
+Qwen3-4B,c_bigben,one-hop,22,0.629,,1,英镑 | 人民币 | __; | 标准 | )__
+Qwen3-4B,c_bigben,one-hop,23,0.657,,1,英镑 | 人民币 | 英国 | 欧元 | 英格兰
+Qwen3-4B,c_bigben,one-hop,24,0.686,,1,英镑 | 英国 | 英格兰 | 伦敦 |  British
+Qwen3-4B,c_bigben,one-hop,25,0.714,,1,英镑 | 英国 | 英格兰 | 伦敦 | 人民币
+Qwen3-4B,c_bigben,one-hop,26,0.743,,1,英镑 | 英国 | 英格兰 |  British |  Britain
+Qwen3-4B,c_bigben,one-hop,27,0.771,,1,英镑 | 人民币 | 英国 | 英格兰 | 欧元
+Qwen3-4B,c_bigben,one-hop,28,0.8,,1,英镑 | 英国 | 英格兰 |  British |  GBP
+Qwen3-4B,c_bigben,one-hop,29,0.829,,1,英镑 | 英国 |  GBP |  British | 英格兰
+Qwen3-4B,c_bigben,one-hop,30,0.857,,1,英镑 | 英国 |  British |  GBP |  UK
+Qwen3-4B,c_bigben,one-hop,31,0.886,,1,英镑 |  pound |  pounds | -pound |  GBP
+Qwen3-4B,c_bigben,one-hop,32,0.914,,1,英镑 |  pound |  British |  GBP | -pound
+Qwen3-4B,c_bigben,one-hop,33,0.943,,1, pound | 英镑 |  Pound |  British | -pound
+Qwen3-4B,c_bigben,one-hop,34,0.971,,1, pound |  Pound |  British | 英镑 | -pound
+Qwen3-4B,c_sushi,one-hop,0,0.0,,28388, – |  …\n\n |  .\n\n | ”.\n\n |  ….
+Qwen3-4B,c_sushi,one-hop,1,0.029,,63245, …\n\n |  *\n\n |  $\n\n |  ''\n\n |  ”\n\n
+Qwen3-4B,c_sushi,one-hop,2,0.057,,61782,…\n |  …\n\n |  … | *\n | ”\n
+Qwen3-4B,c_sushi,one-hop,3,0.086,,101686,”\n | .”\n | ”， | ”.\n\n | ”\n\n
+Qwen3-4B,c_sushi,one-hop,4,0.114,,119546,”.\n\n | ’.\n\n | ”。\n\n | ”， | .”\n\n
+Qwen3-4B,c_sushi,one-hop,5,0.143,,98654,”。\n\n | ”， | ”.\n\n | ”\n\n | ”的
+Qwen3-4B,c_sushi,one-hop,6,0.171,,89901,， | ”， | `.\n\n | ”。\n\n |  （
+Qwen3-4B,c_sushi,one-hop,7,0.2,,50887, （ | ， |  -- | ”， |  $\
+Qwen3-4B,c_sushi,one-hop,8,0.229,,19065, -- |  （ |  Britain |  \` |  $\
+Qwen3-4B,c_sushi,one-hop,9,0.257,,7837, \` |  Britain |  recognised |  honour |  ${
+Qwen3-4B,c_sushi,one-hop,10,0.286,,1571, \` |  Britain |  \$ |  recognised |  recognise
+Qwen3-4B,c_sushi,one-hop,11,0.314,,1015, Britain |  parliament |  recognised |  France |  Ethiopia
+Qwen3-4B,c_sushi,one-hop,12,0.343,,782,""".\n | .""\n | .\n | `.\n | .”\n"
+Qwen3-4B,c_sushi,one-hop,13,0.371,,651,".""\n | "".\n | .""));\n | .”\n | .`,\n"
+Qwen3-4B,c_sushi,one-hop,14,0.4,,1386,"， | ”， | "".\n | .""\n | ."","
+Qwen3-4B,c_sushi,one-hop,15,0.429,,358,"!” | !’ | !"" | ?"", | !""\n"
+Qwen3-4B,c_sushi,one-hop,16,0.457,,560,"?” | ?’ | !’ | ?"", | !”"
+Qwen3-4B,c_sushi,one-hop,17,0.486,,529,"!’ |  cities |  city | ?’ | ?"","
+Qwen3-4B,c_sushi,one-hop,18,0.514,,766,"?""\n | ?"", | ?"")\n | )?\n | ?”"
+Qwen3-4B,c_sushi,one-hop,19,0.543,,382,"?""\n | ?” | )?\n | ?"")\n | ?’"
+Qwen3-4B,c_sushi,one-hop,20,0.571,,168,"?” | !"");\n | )?\n | !"")\n | ?’"
+Qwen3-4B,c_sushi,one-hop,21,0.6,,1650,":"");\n | )?\n | !"")\n | ?"")\n | :"");\n"
+Qwen3-4B,c_sushi,one-hop,22,0.629,,1299,"位于 | ."")\n | .""));\n | located |  Located"
+Qwen3-4B,c_sushi,one-hop,23,0.657,,125,"位于 | located |  Located | 城市的 | :"");\n"
+Qwen3-4B,c_sushi,one-hop,24,0.686,,1, Tokyo |  Japan | 东京 |  Seoul |  Kyoto
+Qwen3-4B,c_sushi,one-hop,25,0.714,,1, Tokyo |  Japan |  Seoul | 东京 |  Beijing
+Qwen3-4B,c_sushi,one-hop,26,0.743,,1, Tokyo | 东京 |  Japan |  Kyoto |  Seoul
+Qwen3-4B,c_sushi,one-hop,27,0.771,,1, Tokyo | 东京 |  Seoul |  Kyoto |  Beijing
+Qwen3-4B,c_sushi,one-hop,28,0.8,,1, Tokyo |  Beijing |  Seoul | 东京 |  Kyoto
+Qwen3-4B,c_sushi,one-hop,29,0.829,,1, Tokyo | 东京 |  Kyoto |  Japan |  Osaka
+Qwen3-4B,c_sushi,one-hop,30,0.857,,1, Tokyo | 东京 |  Kyoto | 京都 |  Osaka
+Qwen3-4B,c_sushi,one-hop,31,0.886,,1, Tokyo | 东京 |  Kyoto | 京都 |  Osaka
+Qwen3-4B,c_sushi,one-hop,32,0.914,,1, Tokyo | 东京 |  Kyoto | Tok |  Osaka
+Qwen3-4B,c_sushi,one-hop,33,0.943,,1, Tokyo | 东京 |  Kyoto | Tok | 京都
+Qwen3-4B,c_sushi,one-hop,34,0.971,,1, Tokyo | 东京 | Tok |  Kyoto |  Osaka
+Qwen3-4B,c_rio,one-hop,0,0.0,,36919, – |  …\n\n | ”.\n\n |  …. |  .\n\n
+Qwen3-4B,c_rio,one-hop,1,0.029,,41326, $\n\n |  *\n\n |  ”\n\n |  ''\n\n |  …\n\n
+Qwen3-4B,c_rio,one-hop,2,0.057,,92229,…\n | *\n | ”\n | ”， |  …\n\n
+Qwen3-4B,c_rio,one-hop,3,0.086,,125848,”\n | .”\n | ”， | ”的 | ”
+Qwen3-4B,c_rio,one-hop,4,0.114,,94567,”.\n\n | ”。\n\n | `.\n\n | ’.\n\n | ”，
+Qwen3-4B,c_rio,one-hop,5,0.143,,53592,”。\n\n | ”， | ”.\n\n | `.\n\n | ”。
+Qwen3-4B,c_rio,one-hop,6,0.171,,1085,”， | ”。 | ”。\n\n | ”的 | 》，
+Qwen3-4B,c_rio,one-hop,7,0.2,,893,”， | ”。 | ”的 | 》， | ，
+Qwen3-4B,c_rio,one-hop,8,0.229,,292,”， | 》， | ”。 |  （ | （
+Qwen3-4B,c_rio,one-hop,9,0.257,,105,”， | ”。 | ：“ | （ | ”的
+Qwen3-4B,c_rio,one-hop,10,0.286,,1,葡萄牙 |  Portuguese | 巴西 |  spanish | ”，
+Qwen3-4B,c_rio,one-hop,11,0.314,,1,葡萄牙 |  Portuguese | ”。 | ”， | 巴西
+Qwen3-4B,c_rio,one-hop,12,0.343,,5,"”。 | ”， | ”. | ”, | ”;"
+Qwen3-4B,c_rio,one-hop,13,0.371,,25,"”。 | ”， | ”. | ”, | ”;"
+Qwen3-4B,c_rio,one-hop,14,0.4,,72,"”。 | ”. | ”, | ”， | ”;"
+Qwen3-4B,c_rio,one-hop,15,0.429,,21,"”。 | ”， | :** | **: | ""?"
+Qwen3-4B,c_rio,one-hop,16,0.457,,42,":** | **: | **, | )** | ”。"
+Qwen3-4B,c_rio,one-hop,17,0.486,,11,"""? |  multicultural | :** | 普通话 | ”。"
+Qwen3-4B,c_rio,one-hop,18,0.514,,8," multicultural |  ethnic |  indigenous | ？\n | ""?"
+Qwen3-4B,c_rio,one-hop,19,0.543,,7," multicultural | )?\n | ""? |  indigenous |  ____"
+Qwen3-4B,c_rio,one-hop,20,0.571,,2, mainly |  Portuguese |  predominantly |  indigenous |  traditionally
+Qwen3-4B,c_rio,one-hop,21,0.6,,123,")?\n | ”? | ?"");\n | ？\n | :"");\n"
+Qwen3-4B,c_rio,one-hop,22,0.629,,18,"普通话 | )?\n | :"");\n | :"");\n | 最常见的"
+Qwen3-4B,c_rio,one-hop,23,0.657,,6,":"");\n | :"");\n | ?"");\n | :"") | ?"","
+Qwen3-4B,c_rio,one-hop,24,0.686,,1, Portuguese |  Brazilian | 葡萄牙 |  Brazil | 巴西
+Qwen3-4B,c_rio,one-hop,25,0.714,,1, Portuguese |  Brazilian |  Brazil | 葡萄牙 | 巴西
+Qwen3-4B,c_rio,one-hop,26,0.743,,1, Portuguese |  Brazilian |  Brazil | 葡萄牙 | 巴西
+Qwen3-4B,c_rio,one-hop,27,0.771,,1, Portuguese | 语言 | 普通话 |  Brazilian | 的语言
+Qwen3-4B,c_rio,one-hop,28,0.8,,2,英语 |  Portuguese |  English | 汉语 | 普通话
+Qwen3-4B,c_rio,one-hop,29,0.829,,1, Portuguese | 英语 |  English | 普通话 | 汉语
+Qwen3-4B,c_rio,one-hop,30,0.857,,1, Portuguese |  Brazilian | 葡萄牙 |  Brazil | 巴西
+Qwen3-4B,c_rio,one-hop,31,0.886,,1, Portuguese |  Brazilian | 葡萄牙 |  Brazil | Brazil
+Qwen3-4B,c_rio,one-hop,32,0.914,,1, Portuguese |  Brazilian | 葡萄牙 |  Portug | Brazil
+Qwen3-4B,c_rio,one-hop,33,0.943,,1, Portuguese | 葡萄牙 |  Brazilian |  Portug |  Spanish
+Qwen3-4B,c_rio,one-hop,34,0.971,,1, Portuguese |  port | 葡萄牙 |  Portug |  Port
+Qwen3-4B,c_alamo,one-hop,0,0.0,,37062, …\n\n |  – |  .\n\n | ”.\n\n |  ….
+Qwen3-4B,c_alamo,one-hop,1,0.029,,63275, $\n\n |  *\n\n |  …\n\n |  ''\n\n |  ”\n\n
+Qwen3-4B,c_alamo,one-hop,2,0.057,,25790,…\n |  …\n\n |  … | ”\n | *\n
+Qwen3-4B,c_alamo,one-hop,3,0.086,,77293,”\n | .”\n | ”.\n\n | ”\n\n | ”，
+Qwen3-4B,c_alamo,one-hop,4,0.114,,72090,”.\n\n | ’.\n\n | ”。\n\n | ”， | ”\n\n
+Qwen3-4B,c_alamo,one-hop,5,0.143,,71557,”， | ”。\n\n | ”.\n\n | ”\n\n |  ”\n\n
+Qwen3-4B,c_alamo,one-hop,6,0.171,,57593, -- |  \` | `.\n\n |  （ |  $\
+Qwen3-4B,c_alamo,one-hop,7,0.2,,44834, -- |  （ |  $\ | ， |  ---
+Qwen3-4B,c_alamo,one-hop,8,0.229,,24567, （ |  -- | ， |  $\ | （
+Qwen3-4B,c_alamo,one-hop,9,0.257,,30337, -- |  $\ |  ${ |  （ |  Britain
+Qwen3-4B,c_alamo,one-hop,10,0.286,,2620, -- |  $\ |  \$ |  \` |  Baton
+Qwen3-4B,c_alamo,one-hop,11,0.314,,942, -- |  Louisiana |  Texas |  Alabama |  \`
+Qwen3-4B,c_alamo,one-hop,12,0.343,,812, Louisiana | .� |  Texas |  Alabama | .\n
+Qwen3-4B,c_alamo,one-hop,13,0.371,,598, Louisiana |  -- |  Alabama |  Texas |  $\
+Qwen3-4B,c_alamo,one-hop,14,0.4,,1288,".� |  Louisiana | .\n | ""-- |  city"
+Qwen3-4B,c_alamo,one-hop,15,0.429,,1497, Louisiana |  Alabama |  city | .� |  Oklahoma
+Qwen3-4B,c_alamo,one-hop,16,0.457,,643, city |  cityName |  Louisiana |  Alabama |  cities
+Qwen3-4B,c_alamo,one-hop,17,0.486,,1190, city |  cities |  cityName | -city | (city
+Qwen3-4B,c_alamo,one-hop,18,0.514,,1409, city |  cityName |  cities | 市长 |  Oklahoma
+Qwen3-4B,c_alamo,one-hop,19,0.543,,1077,")?\n | 吗 | ?""\n |  city | ?”"
+Qwen3-4B,c_alamo,one-hop,20,0.571,,700, cityName |  city | 市长 | 吗 |  Alabama
+Qwen3-4B,c_alamo,one-hop,21,0.6,,1551,"!"");\n | )?\n | !"")\n | !</ | :"");\n"
+Qwen3-4B,c_alamo,one-hop,22,0.629,,5760, cityName | located | 城市的 | 位于 | 城市
+Qwen3-4B,c_alamo,one-hop,23,0.657,,333,城市的 |  cityName | 位于 | located |  Located
+Qwen3-4B,c_alamo,one-hop,24,0.686,,91, Texas |  Alabama |  Oklahoma |  Houston | Texas
+Qwen3-4B,c_alamo,one-hop,25,0.714,,104, Texas | 城市的 |  Oklahoma |  Houston |  Atlanta
+Qwen3-4B,c_alamo,one-hop,26,0.743,,39, Texas | 城市的 |  city |  Houston |  cities
+Qwen3-4B,c_alamo,one-hop,27,0.771,,12, Houston |  Texas |  Dallas |  Atlanta |  cities
+Qwen3-4B,c_alamo,one-hop,28,0.8,,12, Texas |  Atlanta |  Houston |  Kansas |  Washington
+Qwen3-4B,c_alamo,one-hop,29,0.829,,5, Texas | Texas |  Dallas |  Houston |  Austin
+Qwen3-4B,c_alamo,one-hop,30,0.857,,4, Texas |  Dallas |  Houston |  Austin | Texas
+Qwen3-4B,c_alamo,one-hop,31,0.886,,4, Houston |  Texas |  Dallas |  Austin |  TX
+Qwen3-4B,c_alamo,one-hop,32,0.914,,1, Austin |  Houston |  Texas |  Dallas | Austin
+Qwen3-4B,c_alamo,one-hop,33,0.943,,1, Austin | Austin |  Houston |  Dallas |  Texas
+Qwen3-4B,c_alamo,one-hop,34,0.971,,1, Austin | Austin |  Houston |  Dallas |  Olympia
+Qwen3-4B,c_magicflute,one-hop,0,0.0,,2067, \n |   |    |    |         
+Qwen3-4B,c_magicflute,one-hop,1,0.029,,18396, \n |          |    |      |  
+Qwen3-4B,c_magicflute,one-hop,2,0.057,,8118, \n |   |    |          |     
+Qwen3-4B,c_magicflute,one-hop,3,0.086,,5710, \n |   |    | ”\n | .”\n
+Qwen3-4B,c_magicflute,one-hop,4,0.114,,1928, \n |   |    |          |   
+Qwen3-4B,c_magicflute,one-hop,5,0.143,,2037,  |  \n |    |          |   
+Qwen3-4B,c_magicflute,one-hop,6,0.171,,706,  |    |  \n |          |   
+Qwen3-4B,c_magicflute,one-hop,7,0.2,,114,  |          |      |    |  \n
+Qwen3-4B,c_magicflute,one-hop,8,0.229,,242,  | ﻿ |  \n |          |   
+Qwen3-4B,c_magicflute,one-hop,9,0.257,,511,  | ﻿ |  \n | ...\n |  honor
+Qwen3-4B,c_magicflute,one-hop,10,0.286,,103,  |  \n | ﻿ |          | ...\n
+Qwen3-4B,c_magicflute,one-hop,11,0.314,,23,  |  \n | ﻿ | ､ | ．
+Qwen3-4B,c_magicflute,one-hop,12,0.343,,67,"  |  \n | ． | ,...\n | ...\n"
+Qwen3-4B,c_magicflute,one-hop,13,0.371,,35,  |  \n | ． | ﻿ | ！
+Qwen3-4B,c_magicflute,one-hop,14,0.4,,25,  |  \n |  countries |  Belgium |  France
+Qwen3-4B,c_magicflute,one-hop,15,0.429,,51,  |  france |  america |  africa |  europe
+Qwen3-4B,c_magicflute,one-hop,16,0.457,,34,  | 国籍 |  africa |  countries |  france
+Qwen3-4B,c_magicflute,one-hop,17,0.486,,64, africa | 两国 | 国籍 |  france |  homeland
+Qwen3-4B,c_magicflute,one-hop,18,0.514,,35,  | ？” |  france | 国籍 | 两国
+Qwen3-4B,c_magicflute,one-hop,19,0.543,,67,？” | ？\n | ？ | ?” | 国籍
+Qwen3-4B,c_magicflute,one-hop,20,0.571,,31,"？” | ？\n | ？ | 国籍 | ?"")\n"
+Qwen3-4B,c_magicflute,one-hop,21,0.6,,86,国籍 | ？\n | (country | 两国 | 祖国
+Qwen3-4B,c_magicflute,one-hop,22,0.629,,19,两国 | 法国 | 国籍 | (country | France
+Qwen3-4B,c_magicflute,one-hop,23,0.657,,7,"？” | 法国 | ？\n | ?"")\n | 国籍"
+Qwen3-4B,c_magicflute,one-hop,24,0.686,,1, Austria | 奥地利 |  Austrian |  Österreich |  Hungary
+Qwen3-4B,c_magicflute,one-hop,25,0.714,,1, Austria | 奥地利 |  Austrian |  Österreich |  Switzerland
+Qwen3-4B,c_magicflute,one-hop,26,0.743,,1, Austria | 奥地利 |  Hungary |  Austrian |  France
+Qwen3-4B,c_magicflute,one-hop,27,0.771,,1, Austria | 奥地利 |  Hungary |  Belgium |  France
+Qwen3-4B,c_magicflute,one-hop,28,0.8,,1, Austria |  Germany | 奥地利 | Germany |  Switzerland
+Qwen3-4B,c_magicflute,one-hop,29,0.829,,1, Austria | 奥地利 |  Austrian |  Hungary |  Germany
+Qwen3-4B,c_magicflute,one-hop,30,0.857,,1, Austria |  Germany | 奥地利 |  Hungary |  Slovakia
+Qwen3-4B,c_magicflute,one-hop,31,0.886,,1, Austria |  Slovakia |  Hungary | 奥地利 |  Slovenia
+Qwen3-4B,c_magicflute,one-hop,32,0.914,,1, Austria |  Hungary |  Slovakia |  Slovenia |  Germany
+Qwen3-4B,c_magicflute,one-hop,33,0.943,,1, Austria |  Hungary |  Germany |  Slovakia |  Slovenia
+Qwen3-4B,c_magicflute,one-hop,34,0.971,,1, Austria |  Germany |  Hungary |  Sal |  Slovakia
+Qwen3-4B,c_rust,one-hop,0,0.0,,8933, …\n\n |  – | ”.\n\n | ’.\n\n |  ….
+Qwen3-4B,c_rust,one-hop,1,0.029,,39419, …\n\n |  $\n\n |  ”\n\n |  ''\n\n |  *\n\n
+Qwen3-4B,c_rust,one-hop,2,0.057,,15093,…\n | *\n |  …\n\n | …” | ……
+Qwen3-4B,c_rust,one-hop,3,0.086,,15921,”\n | .”\n | ”， | …” | ”.
+Qwen3-4B,c_rust,one-hop,4,0.114,,80405,”.\n\n | ’.\n\n | ”， | ”. |  –
+Qwen3-4B,c_rust,one-hop,5,0.143,,25028,”， | ”.\n\n | ”. | ”。\n\n | ，
+Qwen3-4B,c_rust,one-hop,6,0.171,,54694,， | ”， | ）， | ”。 | ”.
+Qwen3-4B,c_rust,one-hop,7,0.2,,58804,， | ”， |  （ | ： | 》，
+Qwen3-4B,c_rust,one-hop,8,0.229,,32761,， | ）， | 》， |  （ | ：
+Qwen3-4B,c_rust,one-hop,9,0.257,,24542, （ | ；\n | ； | ： |  recognised
+Qwen3-4B,c_rust,one-hop,10,0.286,,44182,）， | ''. | ､ | ； | ，
+Qwen3-4B,c_rust,one-hop,11,0.314,,27898,）， | ， | ''. | 》， | ；
+Qwen3-4B,c_rust,one-hop,12,0.343,,24894,.\n | ， | ）， | }.\n | |.\n
+Qwen3-4B,c_rust,one-hop,13,0.371,,9152,".\n | ，“ | ， | “ | ,"
+Qwen3-4B,c_rust,one-hop,14,0.4,,19213,".\n | ， | ，“ | ）， | ,"
+Qwen3-4B,c_rust,one-hop,15,0.429,,24816,，“ | “. | ：“ | 名称 |  ____
+Qwen3-4B,c_rust,one-hop,16,0.457,,35064, ____ | 名称 | ____ | :** | ，“
+Qwen3-4B,c_rust,one-hop,17,0.486,,48696, name | 名称 | 这个名字 |  symbol | 姓
+Qwen3-4B,c_rust,one-hop,18,0.514,,57453,名称 |  name | ____ | 这个名字 | /name
+Qwen3-4B,c_rust,one-hop,19,0.543,,62533,____ | 名称 |  ____ | ).\n | )?\n
+Qwen3-4B,c_rust,one-hop,20,0.571,,40408, name | 名称 | ____ | /name | ．
+Qwen3-4B,c_rust,one-hop,21,0.6,,82197,名称 | |.\n | 符号 | }.\n | ．
+Qwen3-4B,c_rust,one-hop,22,0.629,,88244,名称 | 符号 | |.\n | 编号 | ().\n
+Qwen3-4B,c_rust,one-hop,23,0.657,,48969,符号 | 字母 |  symbol |  символ | 编号
+Qwen3-4B,c_rust,one-hop,24,0.686,,12926,符号 |  abbreviation |  symbol | 字母 |  символ
+Qwen3-4B,c_rust,one-hop,25,0.714,,2984,符号 |  ____ | ____ |  abbreviation |  symbol
+Qwen3-4B,c_rust,one-hop,26,0.743,,81,钢铁 | 金属 |  Iron |  metallic | 符号
+Qwen3-4B,c_rust,one-hop,27,0.771,,48,钢铁 | 铁 | 金属 |  Iron |  metallic
+Qwen3-4B,c_rust,one-hop,28,0.8,,19,钢铁 | 原子 | 铁 |  metallic | 金属
+Qwen3-4B,c_rust,one-hop,29,0.829,,5,铁 |  iron |  Iron | 钢铁 |  Fe
+Qwen3-4B,c_rust,one-hop,30,0.857,,4,铁 |  iron |  Iron |  Fe | 鐵
+Qwen3-4B,c_rust,one-hop,31,0.886,,2, iron |  Fe |  Iron | 铁 | Fe
+Qwen3-4B,c_rust,one-hop,32,0.914,,1, Fe | Fe |  Ni | _fe |  Mn
+Qwen3-4B,c_rust,one-hop,33,0.943,,1, Fe | Fe |  fe | _fe |  FE
+Qwen3-4B,c_rust,one-hop,34,0.971,,1, Fe | Fe |  fe |  FE | _fe
+Qwen3-4B,c_christmas,one-hop,0,0.0,,3232, …\n\n |  .\n\n |  ”\n\n |  – |  *\n\n
+Qwen3-4B,c_christmas,one-hop,1,0.029,,8396, $\n\n |  ''\n\n |  ”\n\n |  *\n\n |  */\n\n
+Qwen3-4B,c_christmas,one-hop,2,0.057,,11251, …\n\n | …\n |  … |  *\n | *\n
+Qwen3-4B,c_christmas,one-hop,3,0.086,,10609,”\n | .”\n | ”， | ”。\n\n | ”.\n\n
+Qwen3-4B,c_christmas,one-hop,4,0.114,,51545,’.\n\n | ”。\n\n | ”.\n\n | `.\n\n | ”，
+Qwen3-4B,c_christmas,one-hop,5,0.143,,32654,”， | ”。\n\n | ， | `.\n\n | ”.\n\n
+Qwen3-4B,c_christmas,one-hop,6,0.171,,62414,， | ”， | ”。\n\n | `.\n\n | 。\n\n
+Qwen3-4B,c_christmas,one-hop,7,0.2,,28750,， | ”， |  （ |  ， | （
+Qwen3-4B,c_christmas,one-hop,8,0.229,,5802,， | 。\n |  （ | ”， | （
+Qwen3-4B,c_christmas,one-hop,9,0.257,,3753,。\n | 也是 |  （ | rael | ：\n
+Qwen3-4B,c_christmas,one-hop,10,0.286,,425, （ |  ， | 。\n | ：\n |  .\n
+Qwen3-4B,c_christmas,one-hop,11,0.314,,1016, （ | ：\n | 。\n | （ | ，
+Qwen3-4B,c_christmas,one-hop,12,0.343,,579,.\n | 。\n | ， | ？\n | ．
+Qwen3-4B,c_christmas,one-hop,13,0.371,,131,".\n | ， | 。\n | ”， | "".\n"
+Qwen3-4B,c_christmas,one-hop,14,0.4,,600,".\n | ， | 。\n | ？\n | "".\n"
+Qwen3-4B,c_christmas,one-hop,15,0.429,,1529,"""? | ?""\n | ？” | ？\n | ？"
+Qwen3-4B,c_christmas,one-hop,16,0.457,,1575,"""? | ?” | ？” | ”? | :**"
+Qwen3-4B,c_christmas,one-hop,17,0.486,,3373,"？\n | )?\n | 吗 | ?""\n | ?"");\n"
+Qwen3-4B,c_christmas,one-hop,18,0.514,,1030,"？\n | ?""\n | 吗 | )?\n | ?\n"
+Qwen3-4B,c_christmas,one-hop,19,0.543,,3500,"？\n | )?\n | ____ | ?""\n | 吗"
+Qwen3-4B,c_christmas,one-hop,20,0.571,,3469,"？\n | )?\n | 吗 | ____ | ?""\n"
+Qwen3-4B,c_christmas,one-hop,21,0.6,,24461,____ | ？\n | )?\n | |.\n | 吗
+Qwen3-4B,c_christmas,one-hop,22,0.629,,1456,____ | 重复 | 循环 | ？\n | |.\n
+Qwen3-4B,c_christmas,one-hop,23,0.657,,10,新年 | 元旦 | 春节 | 不存在 | ____
+Qwen3-4B,c_christmas,one-hop,24,0.686,,3,元旦 | 新年 |  January | 春节 | 第一季度
+Qwen3-4B,c_christmas,one-hop,25,0.714,,11,____ |  ____ | __: | .__ | __.
+Qwen3-4B,c_christmas,one-hop,26,0.743,,1, January | ____ |  December | 新年 | 元旦
+Qwen3-4B,c_christmas,one-hop,27,0.771,,1, January |  February |  December | January | 新年
+Qwen3-4B,c_christmas,one-hop,28,0.8,,1, January | January |  February |  December | 新年
+Qwen3-4B,c_christmas,one-hop,29,0.829,,1, January | January |  February |  December | December
+Qwen3-4B,c_christmas,one-hop,30,0.857,,1, January | January |  February |  December | December
+Qwen3-4B,c_christmas,one-hop,31,0.886,,1, January | January |  December |  February | 新年
+Qwen3-4B,c_christmas,one-hop,32,0.914,,1, January | January |  December |  February | December
+Qwen3-4B,c_christmas,one-hop,33,0.943,,1, January | January |  December |  February | ____
+Qwen3-4B,c_christmas,one-hop,34,0.971,,1, January | January |  December |  jan |  Jan

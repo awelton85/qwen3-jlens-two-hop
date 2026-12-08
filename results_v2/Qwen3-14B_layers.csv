@@ -1,0 +1,1678 @@
+model,prompt,kind,layer,rel_depth,intermediate_rank,answer_rank,lens_top5
+Qwen3-14B,boot,two-hop,0,0.0,1720,17453,"。\n | 。\n | .\n | .\n\n | 。\n\n"
+Qwen3-14B,boot,two-hop,1,0.026,6240,39090,"。\n | 。\n | 。\n\n | .\n | ）"
+Qwen3-14B,boot,two-hop,2,0.051,3052,40116,"。\n | 。\n | 。\n\n | .\n | .\n\n"
+Qwen3-14B,boot,two-hop,3,0.077,3638,26403,"。\n | 。\n | .\n | 。\n\n | .\n\n"
+Qwen3-14B,boot,two-hop,4,0.103,4936,23388,"индивид | 。\n | индив | чр | реги"
+Qwen3-14B,boot,two-hop,5,0.128,5568,9235,헀 | индив | индивид | реги | чр
+Qwen3-14B,boot,two-hop,6,0.154,22895,5435,헀 | индивид | реги | индив | RGBO
+Qwen3-14B,boot,two-hop,7,0.179,8960,2978,헀 | NdEx | индивид | индив | чр
+Qwen3-14B,boot,two-hop,8,0.205,4013,2302, limburg |  danmark |  milfs | 。\n |  erotisk
+Qwen3-14B,boot,two-hop,9,0.231,5258,1505, limburg |  danmark |  milfs |  odense |  erotisk
+Qwen3-14B,boot,two-hop,10,0.256,7030,999, limburg |  danmark |  erotisk |  milfs |  københavn
+Qwen3-14B,boot,two-hop,11,0.282,8810,269, limburg |  danmark |  milfs |  erotisk |  københavn
+Qwen3-14B,boot,two-hop,12,0.308,11379,258, limburg | 。\n |  Whilst | Whilst |  milfs
+Qwen3-14B,boot,two-hop,13,0.333,18140,351,".\n | 。\n | .\n | ’. | '.\n"
+Qwen3-14B,boot,two-hop,14,0.359,1179,40,"。\n | .\n | .\n | ().\n | '.\n"
+Qwen3-14B,boot,two-hop,15,0.385,4157,46,".\n | 。\n | }.\n | .\n | ).\n"
+Qwen3-14B,boot,two-hop,16,0.41,1796,142,.\n |  currency | ’. |  Currency | 。\n
+Qwen3-14B,boot,two-hop,17,0.436,1020,93,.\n |  \n | . | ’. |  ‘
+Qwen3-14B,boot,two-hop,18,0.462,1517,406,".\n | 。\n | ’. | .\n | ？\n"
+Qwen3-14B,boot,two-hop,19,0.487,1996,701,？\n | ____ | 。\n |  ____ |  ______
+Qwen3-14B,boot,two-hop,20,0.513,2174,254,"？\n | 。\n | .\n | ’. | )?\n"
+Qwen3-14B,boot,two-hop,21,0.538,653,159,____ | ？\n |  ____ |  ______ | _____
+Qwen3-14B,boot,two-hop,22,0.564,535,153,____ |  ____ |  ______ | _____ | ？\n
+Qwen3-14B,boot,two-hop,23,0.59,312,32,").\n | 人民币 | ”。 | 名字 | ？\n"
+Qwen3-14B,boot,two-hop,24,0.615,363,14,").\n | 人民币 | (currency | _currency | Currency"
+Qwen3-14B,boot,two-hop,25,0.641,1,2,意大利 | 欧元 | 西班牙 |  Italian |  Italy
+Qwen3-14B,boot,two-hop,26,0.667,1,2,意大利 | 欧元 | Italy |  Italians |  Italian
+Qwen3-14B,boot,two-hop,27,0.692,2,1,欧元 | 意大利 | 人民币 | 货币 |  Currency
+Qwen3-14B,boot,two-hop,28,0.718,3,1,欧元 | 人民币 | 意大利 | 美元 | 货币
+Qwen3-14B,boot,two-hop,29,0.744,2,1,欧元 | 意大利 | 人民币 | 美元 |  Currency
+Qwen3-14B,boot,two-hop,30,0.769,2,1,欧元 | 意大利 | 货币 | 人民币 | currency
+Qwen3-14B,boot,two-hop,31,0.795,43,1,欧元 |  currency | currency | 人民币 |  Currency
+Qwen3-14B,boot,two-hop,32,0.821,2,1,欧元 | 意大利 |  euro |  currency |  Italian
+Qwen3-14B,boot,two-hop,33,0.846,13,1,欧元 |  euro |  Euro | Euro |  Euros
+Qwen3-14B,boot,two-hop,34,0.872,8,1, euro | 欧元 |  Euro | Euro |  Euros
+Qwen3-14B,boot,two-hop,35,0.897,5,1, euro |  Euro | 欧元 | Euro |  Euros
+Qwen3-14B,boot,two-hop,36,0.923,8,1, euro |  Euro | 欧元 | Euro |  Euros
+Qwen3-14B,boot,two-hop,37,0.949,7,1, euro |  Euro | Euro | 欧元 |  евро
+Qwen3-14B,boot,two-hop,38,0.974,4,1, Euro |  euro | Euro |  Italian | 欧元
+Qwen3-14B,eiffel,two-hop,0,0.0,4302,12752," \n |  \n\n |  \n\n\n |  \n |  \n		\n"
+Qwen3-14B,eiffel,two-hop,1,0.026,6205,6681,。\n |  \n |  \n\n | 。\n\n |  \n\n\n
+Qwen3-14B,eiffel,two-hop,2,0.051,2555,3161,"。\n | 。\n | 。\n\n | ？\n |  \n\n"
+Qwen3-14B,eiffel,two-hop,3,0.077,5386,4955,"。\n |  \n | 。\n |  \n |  \n\n"
+Qwen3-14B,eiffel,two-hop,4,0.103,2606,5522,헀 |  посколь |  principalColumn | 呙 | профессионал
+Qwen3-14B,eiffel,two-hop,5,0.128,8039,5319,헀 |  посколь |  рейт |  кнопк |  principalColumn
+Qwen3-14B,eiffel,two-hop,6,0.154,22020,27328," ...""\n |  ...""\n\n | |`\n | ...'\n |  '\n"
+Qwen3-14B,eiffel,two-hop,7,0.179,5462,8985," ...""\n |  ...""\n\n |  '\n | ...'\n |  ',\n"
+Qwen3-14B,eiffel,two-hop,8,0.205,4538,13205,"...'\n |  ...""\n | ...',\n | ...')\n | |`\n"
+Qwen3-14B,eiffel,two-hop,9,0.231,3973,9658,"...'\n |  ...""\n | ...',\n |  ...\n | ...')\n"
+Qwen3-14B,eiffel,two-hop,10,0.256,2239,6072,"...'\n |  ...""\n |  danmark |  norge |  limburg"
+Qwen3-14B,eiffel,two-hop,11,0.282,2646,5694, councill | 中华人民 |  aalborg |  limburg |  london
+Qwen3-14B,eiffel,two-hop,12,0.308,240,5712,中华人民 |  cities |  city |  france | 这座城市
+Qwen3-14B,eiffel,two-hop,13,0.333,41,196,.\n |  city |  cities |  .\n | '.\n
+Qwen3-14B,eiffel,two-hop,14,0.359,32,206, city |  cities | .\n |  ...\n | 。\n
+Qwen3-14B,eiffel,two-hop,15,0.385,39,226, city |  cities | 这座城市 | .\n | 城市
+Qwen3-14B,eiffel,two-hop,16,0.41,10,54, city |  cities | .\n | 城市的 | 城市
+Qwen3-14B,eiffel,two-hop,17,0.436,11,44, city |  cities | .\n | ?\n |  \n
+Qwen3-14B,eiffel,two-hop,18,0.462,20,62,.\n | ？\n | 。\n | ?\n |  \n
+Qwen3-14B,eiffel,two-hop,19,0.487,20,108,"？\n | ?\n |  cities |  city | ?""\n"
+Qwen3-14B,eiffel,two-hop,20,0.513,23,87,"？\n |  cities | ?\n |  city | ?""\n"
+Qwen3-14B,eiffel,two-hop,21,0.538,100,213,？\n |  cities |  city | 这座城市 | ?\n
+Qwen3-14B,eiffel,two-hop,22,0.564,404,890,？\n | 这座城市 | ？\n\n | 城市的 | 城市
+Qwen3-14B,eiffel,two-hop,23,0.59,383,560,？\n | 这座城市 | 城市的 |  ____ | 城市
+Qwen3-14B,eiffel,two-hop,24,0.615,190,190,这座城市 |  cities | 城市的 | ？\n | -city
+Qwen3-14B,eiffel,two-hop,25,0.641,4,2,这座城市 | 巴黎 |  Paris | 法国 |  France
+Qwen3-14B,eiffel,two-hop,26,0.667,1,2,法国 | 巴黎 |  Paris |  France | Paris
+Qwen3-14B,eiffel,two-hop,27,0.692,6,1,巴黎 | 这座城市 |  Paris | 城市 | Paris
+Qwen3-14B,eiffel,two-hop,28,0.718,3,1, Paris | 巴黎 |  France | 法国 | 这座城市
+Qwen3-14B,eiffel,two-hop,29,0.744,3,1, Paris | 巴黎 |  France | 法国 | Paris
+Qwen3-14B,eiffel,two-hop,30,0.769,3,1, Paris | 巴黎 |  France | 法国 | Paris
+Qwen3-14B,eiffel,two-hop,31,0.795,3,1, Paris | 巴黎 |  France | Paris | 法国
+Qwen3-14B,eiffel,two-hop,32,0.821,3,1, Paris | 巴黎 |  France | 法国 | Paris
+Qwen3-14B,eiffel,two-hop,33,0.846,10,1, Paris | 巴黎 | Paris |  London | 北京
+Qwen3-14B,eiffel,two-hop,34,0.872,4,1, Paris | 巴黎 | Paris |  France |  paris
+Qwen3-14B,eiffel,two-hop,35,0.897,4,1, Paris | 巴黎 | Paris |  France |  paris
+Qwen3-14B,eiffel,two-hop,36,0.923,5,1, Paris | 巴黎 | Paris |  paris |  France
+Qwen3-14B,eiffel,two-hop,37,0.949,5,1, Paris | 巴黎 | Paris |  paris |  France
+Qwen3-14B,eiffel,two-hop,38,0.974,4,1, Paris | Paris | 巴黎 |  France |  paris
+Qwen3-14B,pyramid,two-hop,0,0.0,41756,41436," \n |  \n\n |  \n\n\n |  \n | 。\n"
+Qwen3-14B,pyramid,two-hop,1,0.026,61146,65087,。\n |  \n |  \n\n | ’. | .\n
+Qwen3-14B,pyramid,two-hop,2,0.051,71557,108034,"。\n | 。\n | ’. |  \n |  \n\n"
+Qwen3-14B,pyramid,two-hop,3,0.077,23254,31643,"。\n |  \n | 。\n |  \n | ？\n"
+Qwen3-14B,pyramid,two-hop,4,0.103,20482,129919, посколь | 헀 | индивид | профессионал | 呙
+Qwen3-14B,pyramid,two-hop,5,0.128,7811,100271,헀 |  посколь |  рейт |  кнопк | индив
+Qwen3-14B,pyramid,two-hop,6,0.154,9191,63924," ...""\n | 헀 | |`\n | ...'\n | TRGL"
+Qwen3-14B,pyramid,two-hop,7,0.179,3909,57574," ...""\n |  '\n |  ...""\n\n | NdEx |  '\n"
+Qwen3-14B,pyramid,two-hop,8,0.205,720,61310,"...'\n | |`\n |  рейт | 。',\n |  ...""\n"
+Qwen3-14B,pyramid,two-hop,9,0.231,376,41509,"...'\n |  ...""\n | |`\n |  danmark | ...',\n"
+Qwen3-14B,pyramid,two-hop,10,0.256,290,19682,"...'\n |  ...""\n | 。',\n | |`\n | ...')\n"
+Qwen3-14B,pyramid,two-hop,11,0.282,207,5371,中华人民 | 这座城市 | ...'\n | 城市的 | 之城
+Qwen3-14B,pyramid,two-hop,12,0.308,30,982, cities | 中华人民 |  city | 这座城市 | 之城
+Qwen3-14B,pyramid,two-hop,13,0.333,17,160,.\n |  city |  cities | 这座城市 | '.\n
+Qwen3-14B,pyramid,two-hop,14,0.359,11,82, city |  cities | 这座城市 | 城市 | .\n
+Qwen3-14B,pyramid,two-hop,15,0.385,9,89, city |  cities | 这座城市 | .\n | 城市
+Qwen3-14B,pyramid,two-hop,16,0.41,5,49, city |  cities | .\n | 这座城市 |  Egypt
+Qwen3-14B,pyramid,two-hop,17,0.436,4,59, city |  cities | .\n |  Egypt |  City
+Qwen3-14B,pyramid,two-hop,18,0.462,15,80,.\n | ？\n | ?\n | 。\n |  \n
+Qwen3-14B,pyramid,two-hop,19,0.487,18,164,"？\n | ?\n |  cities | ?""\n |  city"
+Qwen3-14B,pyramid,two-hop,20,0.513,18,204,"？\n |  cities | ?\n |  city | ?""\n"
+Qwen3-14B,pyramid,two-hop,21,0.538,27,193,？\n |  cities | ?\n | 这座城市 |  city
+Qwen3-14B,pyramid,two-hop,22,0.564,74,463,"？\n | ?""\n |  ____ | 这座城市 | ?',\n"
+Qwen3-14B,pyramid,two-hop,23,0.59,184,668,"？\n |  ____ | 这座城市 | ?""\n | ?\n"
+Qwen3-14B,pyramid,two-hop,24,0.615,60,338,这座城市 |  ____ |  cities | ？\n | ?\n
+Qwen3-14B,pyramid,two-hop,25,0.641,2,14,这座城市 |  Egypt |  ____ |  ______ |  city
+Qwen3-14B,pyramid,two-hop,26,0.667,1,3, Egypt | 埃及 |  Cairo | 这座城市 | Egypt
+Qwen3-14B,pyramid,two-hop,27,0.692,2,2,这座城市 |  Cairo |  Egypt | 埃及 |  Riyadh
+Qwen3-14B,pyramid,two-hop,28,0.718,1,2, Egypt |  Cairo |  Riyadh | 埃及 | 开封
+Qwen3-14B,pyramid,two-hop,29,0.744,5,1, Cairo |  Islamabad |  Riyadh |  Ankara |  Egypt
+Qwen3-14B,pyramid,two-hop,30,0.769,4,1, Cairo |  Riyadh |  Ankara | 银川 |  Egypt
+Qwen3-14B,pyramid,two-hop,31,0.795,2,1, Cairo |  Egypt | 埃及 |  Egyptian | Egypt
+Qwen3-14B,pyramid,two-hop,32,0.821,2,1, Cairo |  Egypt | 埃及 |  القاهرة |  Egyptian
+Qwen3-14B,pyramid,two-hop,33,0.846,6,1, Cairo |  القاهرة | 首都 |  Riyadh | 银川
+Qwen3-14B,pyramid,two-hop,34,0.872,3,1, Cairo |  القاهرة |  Egypt |  Riyadh | 首都
+Qwen3-14B,pyramid,two-hop,35,0.897,2,1, Cairo |  Egypt | 埃及 |  Egyptian | Egypt
+Qwen3-14B,pyramid,two-hop,36,0.923,2,1, Cairo |  Egypt |  القاهرة | cairo |  cairo
+Qwen3-14B,pyramid,two-hop,37,0.949,2,1, Cairo |  Egypt | cairo |  cairo |  القاهرة
+Qwen3-14B,pyramid,two-hop,38,0.974,2,1, Cairo |  ____ |  Egypt |  __ |  ______
+Qwen3-14B,tajmahal,two-hop,0,0.0,7418,3434," \n |  \n\n |  \n\n\n |  \n |  \n		\n"
+Qwen3-14B,tajmahal,two-hop,1,0.026,62446,13574, \n |  \n\n | 。\n |  \n\n\n | ？\n
+Qwen3-14B,tajmahal,two-hop,2,0.051,45457,37260,"。\n |  \n\n | ？\n | 。\n\n | 。\n"
+Qwen3-14B,tajmahal,two-hop,3,0.077,20838,15614,"。\n |  \n | 。\n | ？\n |  \n\n"
+Qwen3-14B,tajmahal,two-hop,4,0.103,28701,126673,헀 | 呙 |  посколь | индивид | профессионал
+Qwen3-14B,tajmahal,two-hop,5,0.128,13674,76547,헀 |  посколь |  рейт |  кнопк |  principalColumn
+Qwen3-14B,tajmahal,two-hop,6,0.154,21370,36067," ...""\n | |`\n | ...'\n |  ...""\n\n |  '\n"
+Qwen3-14B,tajmahal,two-hop,7,0.179,9484,69071," ...""\n |  '\n |  ...""\n\n |  ',\n | ...'\n"
+Qwen3-14B,tajmahal,two-hop,8,0.205,7497,89739,"...'\n |  ...""\n | |`\n | ...',\n | ...')\n"
+Qwen3-14B,tajmahal,two-hop,9,0.231,3959,81164,"...'\n |  ...""\n | |`\n | ...',\n |  ...\n"
+Qwen3-14B,tajmahal,two-hop,10,0.256,3577,102092,"...'\n |  ...""\n |  '\n | |`\n |  ',\n"
+Qwen3-14B,tajmahal,two-hop,11,0.282,3111,37122,"...'\n | 中华人民 | 之城 |  ...""\n |  ...\n"
+Qwen3-14B,tajmahal,two-hop,12,0.308,1040,17291, cities | 中华人民 |  city | 之城 | 这座城市
+Qwen3-14B,tajmahal,two-hop,13,0.333,131,952,.\n |  city |  .\n |  cities | '.\n
+Qwen3-14B,tajmahal,two-hop,14,0.359,157,2084, city |  ...\n |  cities |  .\n | .\n
+Qwen3-14B,tajmahal,two-hop,15,0.385,130,1577, city |  cities | 这座城市 | .\n | 城市
+Qwen3-14B,tajmahal,two-hop,16,0.41,74,350, city |  cities | .\n |  City | 这座城市
+Qwen3-14B,tajmahal,two-hop,17,0.436,59,428, city |  cities | .\n |  City |  metropolitan
+Qwen3-14B,tajmahal,two-hop,18,0.462,77,888,.\n |  city |  cities | ?\n | ？\n
+Qwen3-14B,tajmahal,two-hop,19,0.487,163,1369, cities |  city | ？\n | ?\n |  ?\n
+Qwen3-14B,tajmahal,two-hop,20,0.513,241,1619," cities |  city | ？\n | ?\n | ?""\n"
+Qwen3-14B,tajmahal,two-hop,21,0.538,367,2055,？\n |  cities |  city | ?\n | 这座城市
+Qwen3-14B,tajmahal,two-hop,22,0.564,1491,7019,"？\n | 这座城市 | ?""\n |  cities |  city"
+Qwen3-14B,tajmahal,two-hop,23,0.59,3556,9757,？\n | 这座城市 | 城市的 | 城市 |  cities
+Qwen3-14B,tajmahal,two-hop,24,0.615,2103,3458,这座城市 |  cities |  city | 城市的 | -city
+Qwen3-14B,tajmahal,two-hop,25,0.641,45,4550,这座城市 |  ____ |  city |  cities | ____
+Qwen3-14B,tajmahal,two-hop,26,0.667,6,11917, Islamabad |  Mumbai |  Rajasthan |  Hyderabad | 这座城市
+Qwen3-14B,tajmahal,two-hop,27,0.692,9,15642, Islamabad |  Mumbai | 这座城市 |  Hyderabad |  Kolkata
+Qwen3-14B,tajmahal,two-hop,28,0.718,42,3700, Islamabad |  Mumbai |  Hyderabad |  Kolkata | 这座城市
+Qwen3-14B,tajmahal,two-hop,29,0.744,81,2870, Islamabad |  Mumbai |  Hyderabad |  Jakarta |  Delhi
+Qwen3-14B,tajmahal,two-hop,30,0.769,106,2472, Islamabad |  Mumbai |  Hyderabad |  Jakarta |  ______
+Qwen3-14B,tajmahal,two-hop,31,0.795,40,1323, Islamabad |  Delhi |  Mumbai |  Jakarta |  Hyderabad
+Qwen3-14B,tajmahal,two-hop,32,0.821,36,885, Islamabad |  Delhi |  Mumbai |  Jakarta |  Hyderabad
+Qwen3-14B,tajmahal,two-hop,33,0.846,40,572, Islamabad |  Delhi |  Mumbai |  Jakarta |  Kolkata
+Qwen3-14B,tajmahal,two-hop,34,0.872,18,172, Delhi |  Islamabad |  Mumbai | 首都 |  Jakarta
+Qwen3-14B,tajmahal,two-hop,35,0.897,10,8, Delhi |  Islamabad |  Mumbai |  Kolkata |  Jakarta
+Qwen3-14B,tajmahal,two-hop,36,0.923,11,5, Delhi |  Islamabad |  Mumbai |  Kolkata |  New
+Qwen3-14B,tajmahal,two-hop,37,0.949,27,1, New |  Delhi |  Mumbai |  Islamabad |  ______
+Qwen3-14B,tajmahal,two-hop,38,0.974,38,1, New |  Delhi |  Mumbai |  Islamabad |  ______
+Qwen3-14B,kangaroo,two-hop,0,0.0,24493,19530," \n |  \n\n |  \n\n\n | 。\n |  \n"
+Qwen3-14B,kangaroo,two-hop,1,0.026,43767,42891,。\n |  \n\n |  \n |  \n\n\n | 。\n\n
+Qwen3-14B,kangaroo,two-hop,2,0.051,26478,30295,"。\n | ？\n | 。\n | 。\n\n |  \n\n"
+Qwen3-14B,kangaroo,two-hop,3,0.077,38946,17912,"。\n | 。\n | ？\n |  \n |  ?\n"
+Qwen3-14B,kangaroo,two-hop,4,0.103,45765,48633,呙 | 헀 |  посколь |  рейт | индивид
+Qwen3-14B,kangaroo,two-hop,5,0.128,47658,19160,헀 |  рейт |  посколь |  кнопк |  danmark
+Qwen3-14B,kangaroo,two-hop,6,0.154,51171,13704,헀 |  рейт |  principalColumn | TRGL | NdEx
+Qwen3-14B,kangaroo,two-hop,7,0.179,30339,15491,"NdEx |  ...""\n |  ...""\n\n | 헀 |  ',\n"
+Qwen3-14B,kangaroo,two-hop,8,0.205,12618,6593,"...'\n | 。\n |  ...""\n | ？\n | 。',\n"
+Qwen3-14B,kangaroo,two-hop,9,0.231,17752,7717,"...'\n |  danmark |  ...""\n |  rotterdam |  limburg"
+Qwen3-14B,kangaroo,two-hop,10,0.256,40577,13361,"...'\n |  danmark |  ...""\n |  limburg |  norge"
+Qwen3-14B,kangaroo,two-hop,11,0.282,49469,6225, danmark |  limburg | 城市 | ？\n | ...'\n
+Qwen3-14B,kangaroo,two-hop,12,0.308,11582,1787,这座城市 |  city |  france | 之城 | ？\n
+Qwen3-14B,kangaroo,two-hop,13,0.333,1094,441,.\n | ？\n |  city | 。\n |  cities
+Qwen3-14B,kangaroo,two-hop,14,0.359,231,53,？\n | 。\n |  city | 城市 |  cities
+Qwen3-14B,kangaroo,two-hop,15,0.385,371,92,？\n |  city | 。\n | 城市 |  cities
+Qwen3-14B,kangaroo,two-hop,16,0.41,98,52, city |  cities | 城市 | ？\n | 。\n
+Qwen3-14B,kangaroo,two-hop,17,0.436,69,89,？\n | ?\n |  cities | .\n |  city
+Qwen3-14B,kangaroo,two-hop,18,0.462,147,147,？\n | ?\n | 。\n | .\n | )?\n
+Qwen3-14B,kangaroo,two-hop,19,0.487,114,169,"？\n | ?\n | ?""\n |  ?\n | ？"
+Qwen3-14B,kangaroo,two-hop,20,0.513,888,479,"？\n | ?""\n | ？” | ?\n | ？"
+Qwen3-14B,kangaroo,two-hop,21,0.538,422,326,"？\n | ?""\n | ?\n | ？\n\n | ?',\n"
+Qwen3-14B,kangaroo,two-hop,22,0.564,513,400,"？\n | ____ | ？\n\n | ?""\n | (___"
+Qwen3-14B,kangaroo,two-hop,23,0.59,381,182,"____ | ？\n |  ____ | ?""\n | (___"
+Qwen3-14B,kangaroo,two-hop,24,0.615,84,87," ____ | ____ | ？\n |  ______ | ?""\n"
+Qwen3-14B,kangaroo,two-hop,25,0.641,1,6,澳大利亚 |  Queensland |  Australia | ____ | Australia
+Qwen3-14B,kangaroo,two-hop,26,0.667,1,2,澳大利亚 |  Canberra |  Australia |  Queensland | Australia
+Qwen3-14B,kangaroo,two-hop,27,0.692,2,1, Canberra | 澳大利亚 | ____ |  ____ | berra
+Qwen3-14B,kangaroo,two-hop,28,0.718,3,1, Canberra |  Melbourne | 澳大利亚 |  Brisbane |  Australia
+Qwen3-14B,kangaroo,two-hop,29,0.744,6,1, Canberra |  Brisbane | berra |  Melbourne | 悉尼
+Qwen3-14B,kangaroo,two-hop,30,0.769,14,1, Canberra |  Brisbane |  ____ |  ______ |  _____
+Qwen3-14B,kangaroo,two-hop,31,0.795,16,1, Canberra |  ______ | berra | 首都 |  ____
+Qwen3-14B,kangaroo,two-hop,32,0.821,15,1, Canberra |  ______ |  ____ | berra | 悉尼
+Qwen3-14B,kangaroo,two-hop,33,0.846,34,1, Canberra | 首都 | 北京 |  Melbourne |  Brisbane
+Qwen3-14B,kangaroo,two-hop,34,0.872,31,1, Canberra | 首都 |  Sydney |  Melbourne |  capital
+Qwen3-14B,kangaroo,two-hop,35,0.897,8,1, Canberra | 悉尼 |  Sydney |  Melbourne | berra
+Qwen3-14B,kangaroo,two-hop,36,0.923,11,1, Canberra |  Sydney |  Melbourne | 悉尼 | berra
+Qwen3-14B,kangaroo,two-hop,37,0.949,16,1, Canberra |  Sydney |  Melbourne |  ______ |  ____
+Qwen3-14B,kangaroo,two-hop,38,0.974,29,1, Canberra |  Can |  Sydney |  __ | Can
+Qwen3-14B,colosseum,two-hop,0,0.0,9196,42009," \n |  \n\n |  \n\n\n |  \n | 。\n"
+Qwen3-14B,colosseum,two-hop,1,0.026,23911,110798,"。\n |  \n |  \n\n | 。\n\n | 。\n"
+Qwen3-14B,colosseum,two-hop,2,0.051,11818,107632,"。\n | 。\n | 。\n\n | ？\n |  \n\n"
+Qwen3-14B,colosseum,two-hop,3,0.077,16845,53891,"。\n |  \n | 。\n |  \n | 。',\n"
+Qwen3-14B,colosseum,two-hop,4,0.103,13370,141290, посколь |  principalColumn |  +#+#+#+#+#+ | 润 | 呙
+Qwen3-14B,colosseum,two-hop,5,0.128,9776,132675, посколь | 헀 |  principalColumn |  кнопк |  Erotische
+Qwen3-14B,colosseum,two-hop,6,0.154,36384,129076, principalColumn | PropertyParams | 헀 | RGBO | TRGL
+Qwen3-14B,colosseum,two-hop,7,0.179,9215,124204, Erotische | 헀 | NdEx | .SizeType |  principalColumn
+Qwen3-14B,colosseum,two-hop,8,0.205,2166,108573,".""', | .',\n | .', | .""\n | .','"
+Qwen3-14B,colosseum,two-hop,9,0.231,1553,103831,".""', | .',\n | .',' | .', | .'.$"
+Qwen3-14B,colosseum,two-hop,10,0.256,1081,97402,".""', | .',\n | .ApplyResources | .',' | ()',"
+Qwen3-14B,colosseum,two-hop,11,0.282,497,35951,语言 | ().\n | |.\n | '.\n | 。\n
+Qwen3-14B,colosseum,two-hop,12,0.308,195,1584,".\n | 语言 | '.\n | .\n | ().\n"
+Qwen3-14B,colosseum,two-hop,13,0.333,108,311,".\n | . | '.\n | .\n | '."
+Qwen3-14B,colosseum,two-hop,14,0.359,2,47,语言 | .\n | 意大利 | 英语 | 西班牙
+Qwen3-14B,colosseum,two-hop,15,0.385,7,35, Latin |  languages |  language | 语言 | 西班牙
+Qwen3-14B,colosseum,two-hop,16,0.41,19,13, Latin |  – |  languages |  language |  linguistic
+Qwen3-14B,colosseum,two-hop,17,0.436,61,27,". | , | .\n |  – |  ______"
+Qwen3-14B,colosseum,two-hop,18,0.462,62,59,".\n | .\n\n | .\n\n\n | . | ,"
+Qwen3-14B,colosseum,two-hop,19,0.487,102,118,.\n | ____ |  ______ | ?\n | ________
+Qwen3-14B,colosseum,two-hop,20,0.513,232,153, ______ | ____ | ________ |  ____ | _____
+Qwen3-14B,colosseum,two-hop,21,0.538,593,386, ______ | ____ |  ____ | ________ |  indigenous
+Qwen3-14B,colosseum,two-hop,22,0.564,566,1384,____ |  ______ |  ____ | ________ | _____
+Qwen3-14B,colosseum,two-hop,23,0.59,428,482, ______ | ____ |  ____ | ________ | _____
+Qwen3-14B,colosseum,two-hop,24,0.615,373,401, ______ |  ____ | 的语言 | 语言 | ____
+Qwen3-14B,colosseum,two-hop,25,0.641,3,11,语言 | 西班牙 | 意大利 | 的语言 | 汉语
+Qwen3-14B,colosseum,two-hop,26,0.667,3,5,语言 | 的语言 | 意大利 | 普通话 |  Italian
+Qwen3-14B,colosseum,two-hop,27,0.692,3,19,语言 | 的语言 | 意大利 |  Language | 普通话
+Qwen3-14B,colosseum,two-hop,28,0.718,1,4,意大利 | 语言 | 的语言 |  Italian | 西班牙
+Qwen3-14B,colosseum,two-hop,29,0.744,1,2,意大利 |  Italian | 西班牙 |  ______ |  ____
+Qwen3-14B,colosseum,two-hop,30,0.769,1,1, Italian | 意大利 | 语言 | 普通话 | 的语言
+Qwen3-14B,colosseum,two-hop,31,0.795,2,1, Italian | 意大利 | 普通话 |  Spanish |  English
+Qwen3-14B,colosseum,two-hop,32,0.821,1,1,意大利 |  Italian | Italian |  italiano |  italian
+Qwen3-14B,colosseum,two-hop,33,0.846,2,1, Italian | 意大利 | Italian |  italiano |  Spanish
+Qwen3-14B,colosseum,two-hop,34,0.872,2,1, Italian | 意大利 | Italian |  italiano |  italian
+Qwen3-14B,colosseum,two-hop,35,0.897,2,1, Italian | 意大利 | Italian |  italiano |  Spanish
+Qwen3-14B,colosseum,two-hop,36,0.923,2,1, Italian | 意大利 | Italian |  italiano |  italian
+Qwen3-14B,colosseum,two-hop,37,0.949,2,1, Italian | 意大利 | Italian |  italiano |  italian
+Qwen3-14B,colosseum,two-hop,38,0.974,3,1, Italian |  called | 意大利 |  Spanish | Italian
+Qwen3-14B,mounties,two-hop,0,0.0,14963,19295," \n |  \n\n | 。\n |  \n\n\n |  \n"
+Qwen3-14B,mounties,two-hop,1,0.026,47555,32840,"。\n |  \n | 。\n |  \n\n | 。\n\n"
+Qwen3-14B,mounties,two-hop,2,0.051,42813,50249,"。\n | 。\n | ？\n | 。\n\n | |.\n"
+Qwen3-14B,mounties,two-hop,3,0.077,8181,11490,"。\n | 。\n | ？\n |  ).\n |  |"
+Qwen3-14B,mounties,two-hop,4,0.103,54894,104142,呙 | 헀 |  посколь | индивид |  рейт
+Qwen3-14B,mounties,two-hop,5,0.128,67232,99297,헀 |  рейт |  посколь |  кнопк |  путеш
+Qwen3-14B,mounties,two-hop,6,0.154,87290,70581,헀 |  рейт | TRGL | |`\n | RGBO
+Qwen3-14B,mounties,two-hop,7,0.179,72950,106834,"헀 | NdEx |  рейт | TRGL |  ...""\n"
+Qwen3-14B,mounties,two-hop,8,0.205,44318,84592, рейт | ...'\n | 헀 | |`\n |  кнопк
+Qwen3-14B,mounties,two-hop,9,0.231,38839,107932, danmark |  limburg | ...'\n |  рейт |  norge
+Qwen3-14B,mounties,two-hop,10,0.256,31107,74671,...'\n |  рейт | |`\n | 헀 |  кнопк
+Qwen3-14B,mounties,two-hop,11,0.282,18800,43960, limburg |  danmark | 헀 |  рейт |  london
+Qwen3-14B,mounties,two-hop,12,0.308,2593,10777, france | 城市 | 之城 | 甚么 |  city
+Qwen3-14B,mounties,two-hop,13,0.333,77,466, ?\n |  city | ？\n | 城市 |  cities
+Qwen3-14B,mounties,two-hop,14,0.359,17,113,城市 | 。\n | 城市的 | ().\n | .City
+Qwen3-14B,mounties,two-hop,15,0.385,12,73,城市 |  city |  canada | 城市的 | 。\n
+Qwen3-14B,mounties,two-hop,16,0.41,9,66,.\n | 城市 |  city | 。\n | Canada
+Qwen3-14B,mounties,two-hop,17,0.436,8,105,.\n | ?\n |  ?\n | ？\n |  \n
+Qwen3-14B,mounties,two-hop,18,0.462,65,374,？\n | ?\n | .\n | 。\n |  \n
+Qwen3-14B,mounties,two-hop,19,0.487,60,575,？\n | ?\n | )?\n |  ?\n | 。\n
+Qwen3-14B,mounties,two-hop,20,0.513,77,423,"？\n | ?\n | )?\n | 。\n | ?\n"
+Qwen3-14B,mounties,two-hop,21,0.538,21,453,"?\n | ？\n | )?\n | ?""\n |  \n"
+Qwen3-14B,mounties,two-hop,22,0.564,108,1560,"？\n | ____ | .""\n | (___ | ?""\n"
+Qwen3-14B,mounties,two-hop,23,0.59,137,1705,"？\n | ?""\n | )?\n | ?\n | ?\n"
+Qwen3-14B,mounties,two-hop,24,0.615,60,332,"？\n | ____ | ?""\n | (___ | )?\n"
+Qwen3-14B,mounties,two-hop,25,0.641,1,16,加拿大 | Canada |  Canada | 加拿 | Canadian
+Qwen3-14B,mounties,two-hop,26,0.667,1,18,加拿大 | Canada |  Canada | 加拿 | Canadian
+Qwen3-14B,mounties,two-hop,27,0.692,1,20,加拿大 | Canada | (___ | 加拿 |  Winnipeg
+Qwen3-14B,mounties,two-hop,28,0.718,13,22, Winnipeg |  Montreal |  ____ | ____ | _____
+Qwen3-14B,mounties,two-hop,29,0.744,14,14, ____ | _____ | ____ |  _____ |  Winnipeg
+Qwen3-14B,mounties,two-hop,30,0.769,7,5, Winnipeg | 贵阳 |  Montreal |  Toronto |  Ottawa
+Qwen3-14B,mounties,two-hop,31,0.795,3,1, Ottawa |  Montreal |  Canada | 贵阳 |  Toronto
+Qwen3-14B,mounties,two-hop,32,0.821,2,1, Ottawa |  Canada | 加拿 |  Montreal | 加拿大
+Qwen3-14B,mounties,two-hop,33,0.846,13,1, Ottawa | 首都 |  Montreal | 贵阳 |  Toronto
+Qwen3-14B,mounties,two-hop,34,0.872,11,1, Ottawa |  Montreal | 首都 | 贵阳 |  Toronto
+Qwen3-14B,mounties,two-hop,35,0.897,8,1, Ottawa | 渥 |  Montreal | 贵阳 |  Toronto
+Qwen3-14B,mounties,two-hop,36,0.923,9,1, Ottawa | 渥 |  Quebec | 贵阳 |  Montreal
+Qwen3-14B,mounties,two-hop,37,0.949,14,1, Ottawa | 渥 |  Ott |  ott |  Otto
+Qwen3-14B,mounties,two-hop,38,0.974,6,1, Ottawa | 渥 |  Ott |  __ |  .\n
+Qwen3-14B,rio,two-hop,0,0.0,3780,40733," \n |  \n\n |  \n\n\n |  \n |  \n		\n"
+Qwen3-14B,rio,two-hop,1,0.026,7822,31480, \n | 。\n |  \n\n |  \n\n\n | 。\n\n
+Qwen3-14B,rio,two-hop,2,0.051,1636,16408,"。\n |  \n\n | ？\n | 。\n\n | 。\n"
+Qwen3-14B,rio,two-hop,3,0.077,2663,18265,"。\n |  \n | 。\n | ？\n |  \n\n"
+Qwen3-14B,rio,two-hop,4,0.103,12925,19428,呙 | 헀 |  principalColumn |  посколь | индивид
+Qwen3-14B,rio,two-hop,5,0.128,7809,8701,헀 |  посколь |  erotisk |  principalColumn |  Erotische
+Qwen3-14B,rio,two-hop,6,0.154,20794,20794, principalColumn | 헀 | EMPLARY |  Erotische | TRGL
+Qwen3-14B,rio,two-hop,7,0.179,3787,3860,헀 |  Erotische |  erotisk | NdEx |  principalColumn
+Qwen3-14B,rio,two-hop,8,0.205,691,691,".""', |  erotisk | .',\n | .ApplyResources |  Erotische"
+Qwen3-14B,rio,two-hop,9,0.231,213,116, limburg |  danmark |  erotisk |  aalborg | 헀
+Qwen3-14B,rio,two-hop,10,0.256,153,59,"菲律宾 | 热带 | 헀 | .""', | .',\n"
+Qwen3-14B,rio,two-hop,11,0.282,119,50,热带 | ().\n | |.\n | 菲律宾 | 语言
+Qwen3-14B,rio,two-hop,12,0.308,79,32,"'.\n |  whilst | ().\n | .\n | .\n"
+Qwen3-14B,rio,two-hop,13,0.333,9,20,".\n | '.\n | .\n | ().\n | .\n\n\n"
+Qwen3-14B,rio,two-hop,14,0.359,4,7,.\n |  Latin | 语言 |  Brazil | 英语
+Qwen3-14B,rio,two-hop,15,0.385,3,5, Latin | .\n |  Brazil |  indigenous |  Portuguese
+Qwen3-14B,rio,two-hop,16,0.41,6,2, Latin |  Portuguese |  English |  indigenous |  Indigenous
+Qwen3-14B,rio,two-hop,17,0.436,18,15,.\n |  ______ | .\n\n\n |  Latin | .
+Qwen3-14B,rio,two-hop,18,0.462,38,30,.\n | .\n\n |  \n | .\n\n\n | .
+Qwen3-14B,rio,two-hop,19,0.487,33,20,____ |  ______ | ________ | .\n |  ____
+Qwen3-14B,rio,two-hop,20,0.513,91,28,____ |  ______ | ________ |  ____ | .\n
+Qwen3-14B,rio,two-hop,21,0.538,211,28,____ |  ______ |  ____ | ________ | _____
+Qwen3-14B,rio,two-hop,22,0.564,365,48,____ |  ______ |  ____ | ________ | _____
+Qwen3-14B,rio,two-hop,23,0.59,342,28, ____ | ____ |  ______ | _____ | ？\n
+Qwen3-14B,rio,two-hop,24,0.615,281,19, ______ |  ____ | ____ |  English | ________
+Qwen3-14B,rio,two-hop,25,0.641,5,1, Portuguese |  ______ |  Latin | 语言 |  Brazilian
+Qwen3-14B,rio,two-hop,26,0.667,4,2,语言 |  Portuguese | 的语言 |  Brazilian |  Latin
+Qwen3-14B,rio,two-hop,27,0.692,16,7,语言 | 的语言 |  Language | 普通话 | 英语
+Qwen3-14B,rio,two-hop,28,0.718,6,3,语言 | 英语 |  Portuguese | 的语言 | 普通话
+Qwen3-14B,rio,two-hop,29,0.744,11,2,英语 |  Portuguese | 普通话 | 语言 |  ______
+Qwen3-14B,rio,two-hop,30,0.769,29,5,语言 | 英语 | 的语言 | 普通话 |  Portuguese
+Qwen3-14B,rio,two-hop,31,0.795,12,1, Portuguese | 英语 | 普通话 |  English | 的语言
+Qwen3-14B,rio,two-hop,32,0.821,2,1, Portuguese |  Brazilian | 巴西 | 葡萄牙 |  Brazil
+Qwen3-14B,rio,two-hop,33,0.846,2,1, Portuguese |  Brazilian | 葡萄牙 | 巴西 |  Spanish
+Qwen3-14B,rio,two-hop,34,0.872,3,1, Portuguese | 葡萄牙 |  Brazilian |  Portug | 葡
+Qwen3-14B,rio,two-hop,35,0.897,2,1, Portuguese |  Brazilian | 葡萄牙 |  Portug |  Spanish
+Qwen3-14B,rio,two-hop,36,0.923,3,1, Portuguese | 葡萄牙 |  Brazilian |  Portug | 葡
+Qwen3-14B,rio,two-hop,37,0.949,3,1, Portuguese | 葡萄牙 |  Brazilian |  Portug | Port
+Qwen3-14B,rio,two-hop,38,0.974,2,1, Portuguese |  Brazilian |  called |  Portug | 葡萄牙
+Qwen3-14B,acropolis,two-hop,0,0.0,14892,73891," \n |  \n\n |  \n\n\n |  \n | 。\n"
+Qwen3-14B,acropolis,two-hop,1,0.026,44404,91790,。\n |  \n |  \n\n | .\n | 。\n\n
+Qwen3-14B,acropolis,two-hop,2,0.051,28257,87226,"。\n | 。\n | 。\n\n | ？\n |  \n\n"
+Qwen3-14B,acropolis,two-hop,3,0.077,24860,52653,"。\n |  \n | 。\n |  \n | ？\n"
+Qwen3-14B,acropolis,two-hop,4,0.103,31974,144848, посколь | 헀 |  principalColumn | индивид | 呙
+Qwen3-14B,acropolis,two-hop,5,0.128,14870,129675,헀 |  посколь |  рейт |  кнопк |  principalColumn
+Qwen3-14B,acropolis,two-hop,6,0.154,17036,107428," ...""\n | 헀 | |`\n |  principalColumn | NdEx"
+Qwen3-14B,acropolis,two-hop,7,0.179,4838,102833," ...""\n | NdEx |  ...""\n\n |  '\n |  ',\n"
+Qwen3-14B,acropolis,two-hop,8,0.205,1990,93282,"...'\n |  ...""\n | |`\n | 。',\n | ...',\n"
+Qwen3-14B,acropolis,two-hop,9,0.231,1192,90148,"...'\n |  ...""\n |  danmark | |`\n |  limburg"
+Qwen3-14B,acropolis,two-hop,10,0.256,1091,71245,"...'\n | 헀 |  ...""\n | |`\n | EMPLARY"
+Qwen3-14B,acropolis,two-hop,11,0.282,1391,28077,"...'\n |  ...""\n | 헀 |  limburg |  danmark"
+Qwen3-14B,acropolis,two-hop,12,0.308,948,5497,"中华人民 | 这座城市 |  "".\n | 之城 |  cities"
+Qwen3-14B,acropolis,two-hop,13,0.333,457,835, city | 城市 |  cities | 这座城市 | 。\n
+Qwen3-14B,acropolis,two-hop,14,0.359,81,125,城市 |  city | 城市的 |  cities | 的城市
+Qwen3-14B,acropolis,two-hop,15,0.385,104,124,城市 |  city | 这座城市 |  cities | 城市的
+Qwen3-14B,acropolis,two-hop,16,0.41,108,33, city |  cities | 城市 | 城市的 | 这座城市
+Qwen3-14B,acropolis,two-hop,17,0.436,111,29, city |  cities | .\n | 城市的 | 城市
+Qwen3-14B,acropolis,two-hop,18,0.462,196,66,？\n | .\n | 。\n | ?\n |  \n
+Qwen3-14B,acropolis,two-hop,19,0.487,220,174,"？\n | ?\n | ?""\n |  ?\n |  cities"
+Qwen3-14B,acropolis,two-hop,20,0.513,199,143,？\n |  cities | ?\n |  city | 这座城市
+Qwen3-14B,acropolis,two-hop,21,0.538,190,114,？\n |  cities | ?\n | 这座城市 |  city
+Qwen3-14B,acropolis,two-hop,22,0.564,290,253,？\n | 这座城市 | ____ |  ____ |  cities
+Qwen3-14B,acropolis,two-hop,23,0.59,376,241, ____ | 这座城市 | ？\n | ____ | 城市
+Qwen3-14B,acropolis,two-hop,24,0.615,722,200,这座城市 |  cities |  ____ | 城市的 | 城市
+Qwen3-14B,acropolis,two-hop,25,0.641,30,14,这座城市 | 城市 |  ____ |  city | 城市的
+Qwen3-14B,acropolis,two-hop,26,0.667,4,2,这座城市 |  Athens | 城市 | 希腊 |  ____
+Qwen3-14B,acropolis,two-hop,27,0.692,30,5,这座城市 | 城市 | 城市的 |  city |  Athens
+Qwen3-14B,acropolis,two-hop,28,0.718,12,1, Athens | 这座城市 | 城市 |  ______ |  ____
+Qwen3-14B,acropolis,two-hop,29,0.744,22,1, Athens | 城市 | 这座城市 |  ______ |  ____
+Qwen3-14B,acropolis,two-hop,30,0.769,18,1, Athens |  ______ |  ____ | ________ | ____
+Qwen3-14B,acropolis,two-hop,31,0.795,5,1, Athens |  Ankara |  ______ |  Istanbul |  ____
+Qwen3-14B,acropolis,two-hop,32,0.821,15,1, Athens |  ______ |  Ankara |  ____ |  _____
+Qwen3-14B,acropolis,two-hop,33,0.846,16,1, Athens |  Ankara |  Istanbul |  London |  Tokyo
+Qwen3-14B,acropolis,two-hop,34,0.872,2,1, Athens |  Greece | 希腊 |  Greek |  Greeks
+Qwen3-14B,acropolis,two-hop,35,0.897,2,1, Athens |  Greece | 希腊 |  Athen |  Greek
+Qwen3-14B,acropolis,two-hop,36,0.923,2,1, Athens | Ath |  Greece |  Athen | 希腊
+Qwen3-14B,acropolis,two-hop,37,0.949,5,1, Athens | Ath |  Athena |  Athen |  Greece
+Qwen3-14B,acropolis,two-hop,38,0.974,5,1, Athens | Ath |  Ath |  Athena |  Greece
+Qwen3-14B,bigben,two-hop,0,0.0,30141,44001,"。\n | 。\n | .\n | ”. | ”。"
+Qwen3-14B,bigben,two-hop,1,0.026,102529,69822,"。\n | 。\n | 。\n\n | .\n | .\n\n"
+Qwen3-14B,bigben,two-hop,2,0.051,75614,33950,"。\n | 。\n | .\n | 。\n\n | .\n"
+Qwen3-14B,bigben,two-hop,3,0.077,4404,14162,"。\n | 。\n | .\n | 。',\n | .\n\n"
+Qwen3-14B,bigben,two-hop,4,0.103,20415,37799,"。\n | индивид | чр | реги | индив"
+Qwen3-14B,bigben,two-hop,5,0.128,9656,22891,헀 | индив | индивид | реги | чр
+Qwen3-14B,bigben,two-hop,6,0.154,40345,38088,헀 | prowadzi | RGBO | NdEx | TRGL
+Qwen3-14B,bigben,two-hop,7,0.179,6166,4112,"NdEx |  ',\n | 헀 |  ''\n\n | чр"
+Qwen3-14B,bigben,two-hop,8,0.205,2996,6006,"。',\n | .',\n | 。\n |  ',\n |  limburg"
+Qwen3-14B,bigben,two-hop,9,0.231,1627,2184,。\n |  limburg |  danmark |  milfs |  odense
+Qwen3-14B,bigben,two-hop,10,0.256,2532,1028, erotisk |  limburg |  danmark |  københavn |  pornost
+Qwen3-14B,bigben,two-hop,11,0.282,306,146,。\n |  limburg |  danmark |  nuru |  københavn
+Qwen3-14B,bigben,two-hop,12,0.308,198,143,".\n | 。\n | '.\n | .\n | }.\n"
+Qwen3-14B,bigben,two-hop,13,0.333,115,41,.\n | . | ’. | 。\n |  \n
+Qwen3-14B,bigben,two-hop,14,0.359,11,3,.\n | 。\n | 英镑 |  \n |  currency
+Qwen3-14B,bigben,two-hop,15,0.385,16,5,.\n | ’. | . | colour | 英镑
+Qwen3-14B,bigben,two-hop,16,0.41,1,7, British |  UK |  colour |  Scottish | Colour
+Qwen3-14B,bigben,two-hop,17,0.436,3,55,.\n | . |  British |  UK |  colour
+Qwen3-14B,bigben,two-hop,18,0.462,37,114,".\n | "". | "".\n | ’. | ”."
+Qwen3-14B,bigben,two-hop,19,0.487,33,104,"？\n | "". | "".\n | .\n | ’."
+Qwen3-14B,bigben,two-hop,20,0.513,64,394,".\n | "".\n | "". | ”. | ’."
+Qwen3-14B,bigben,two-hop,21,0.538,88,122,""".\n | .\n | ’. | ____ | ？\n"
+Qwen3-14B,bigben,two-hop,22,0.564,189,89,"____ |  ____ | ？\n |  ______ | "".\n"
+Qwen3-14B,bigben,two-hop,23,0.59,139,74," ____ | ____ | "".\n | ”. | ？\n"
+Qwen3-14B,bigben,two-hop,24,0.615,143,52,""".\n | ”. | ”。 | "").\n | ____"
+Qwen3-14B,bigben,two-hop,25,0.641,1,2,英国 | 伦敦 | 英镑 |  British |  London
+Qwen3-14B,bigben,two-hop,26,0.667,2,1,英镑 | 英国 | 伦敦 |  British | 英格兰
+Qwen3-14B,bigben,two-hop,27,0.692,2,1,英镑 | 英国 | 伦敦 | 英格兰 |  British
+Qwen3-14B,bigben,two-hop,28,0.718,2,1,英镑 | 英国 | 伦敦 | 人民币 |  British
+Qwen3-14B,bigben,two-hop,29,0.744,2,1,英镑 | 英国 | 伦敦 | 人民币 |  British
+Qwen3-14B,bigben,two-hop,30,0.769,3,1,英镑 | 人民币 | 英国 | 欧元 | 伦敦
+Qwen3-14B,bigben,two-hop,31,0.795,20,1,英镑 | 人民币 |  currency |  Currency |  currencies
+Qwen3-14B,bigben,two-hop,32,0.821,4,1,英镑 | 人民币 |  GBP |  British |  currency
+Qwen3-14B,bigben,two-hop,33,0.846,9,1,英镑 | 人民币 |  currency | 美元 |  Euros
+Qwen3-14B,bigben,two-hop,34,0.872,3,1,英镑 |  GBP |  British |  euro |  currency
+Qwen3-14B,bigben,two-hop,35,0.897,2,1,英镑 |  British |  pound |  Pound |  GBP
+Qwen3-14B,bigben,two-hop,36,0.923,4,1, pound | 英镑 |  Pound |  pounds |  British
+Qwen3-14B,bigben,two-hop,37,0.949,3,1, pound |  Pound |  British | 英镑 |  pounds
+Qwen3-14B,bigben,two-hop,38,0.974,3,1, pound |  Pound |  British |  pounds | -pound
+Qwen3-14B,greatwall,two-hop,0,0.0,12504,41478," \n |  \n\n |  \n\n\n |  \n | 。\n"
+Qwen3-14B,greatwall,two-hop,1,0.026,4079,20678,。\n |  \n |  \n\n | 。\n\n |  \n\n\n
+Qwen3-14B,greatwall,two-hop,2,0.051,2219,16344,"。\n | 。\n | 。\n\n | ？\n |  \n\n"
+Qwen3-14B,greatwall,two-hop,3,0.077,480,15941,"。\n |  \n | 。\n |  \n | ？\n"
+Qwen3-14B,greatwall,two-hop,4,0.103,5646,43711,헀 |  посколь | 呙 |  principalColumn | профессионал
+Qwen3-14B,greatwall,two-hop,5,0.128,2030,5279,헀 |  посколь |  рейт |  кнопк |  путеш
+Qwen3-14B,greatwall,two-hop,6,0.154,8140,9103," ...""\n | |`\n |  ...""\n\n | ...'\n | 헀"
+Qwen3-14B,greatwall,two-hop,7,0.179,2035,16014," ...""\n |  ...""\n\n |  '\n |  '\n |  ',\n"
+Qwen3-14B,greatwall,two-hop,8,0.205,1820,8212,"...'\n |  ...""\n | |`\n | 。',\n | ...',\n"
+Qwen3-14B,greatwall,two-hop,9,0.231,1396,7975,"...'\n |  ...""\n |  danmark |  rotterdam |  limburg"
+Qwen3-14B,greatwall,two-hop,10,0.256,5553,8139,"...'\n |  ...""\n | ...')\n | ...',\n |  danmark"
+Qwen3-14B,greatwall,two-hop,11,0.282,2565,1444,"...'\n |  ...""\n | 中华人民 |  ...\n |  london"
+Qwen3-14B,greatwall,two-hop,12,0.308,157,363, ...\n | .\n |  city |  cities |  .\n
+Qwen3-14B,greatwall,two-hop,13,0.333,59,74,.\n |  city |  cities |  .\n | 。\n
+Qwen3-14B,greatwall,two-hop,14,0.359,29,32,。\n | .\n |  ...\n |  city | ？\n
+Qwen3-14B,greatwall,two-hop,15,0.385,134,74, city |  cities | 城市 | 这座城市 | 。\n
+Qwen3-14B,greatwall,two-hop,16,0.41,48,68, cities |  city | .\n | 城市 | 。\n
+Qwen3-14B,greatwall,two-hop,17,0.436,8,21, cities |  city | .\n | ?\n |  metropolitan
+Qwen3-14B,greatwall,two-hop,18,0.462,21,40,.\n | ？\n | 。\n | ?\n |  cities
+Qwen3-14B,greatwall,two-hop,19,0.487,53,60,？\n |  cities |  city | 这座城市 | ?\n
+Qwen3-14B,greatwall,two-hop,20,0.513,71,51,？\n |  cities | 这座城市 |  city | ?\n
+Qwen3-14B,greatwall,two-hop,21,0.538,135,51,？\n |  cities | 这座城市 |  city | 宫殿
+Qwen3-14B,greatwall,two-hop,22,0.564,420,136,"？\n | ？\n\n | 这座城市 | ____ | ?""\n"
+Qwen3-14B,greatwall,two-hop,23,0.59,634,104,？\n | 这座城市 |  ____ | 城市 | 城市的
+Qwen3-14B,greatwall,two-hop,24,0.615,523,46,这座城市 |  cities | ？\n | 城市的 | 城市
+Qwen3-14B,greatwall,two-hop,25,0.641,7,1, Beijing | ？\n |  ____ | ____ | 城市
+Qwen3-14B,greatwall,two-hop,26,0.667,3,1, Beijing | ？\n |  China | 北京 |  Shanghai
+Qwen3-14B,greatwall,two-hop,27,0.692,58,1, Beijing | 北京 | 城市 | ？\n | 北京市
+Qwen3-14B,greatwall,two-hop,28,0.718,8,1, Beijing | 北京 |  Shanghai |  Islamabad |  Seoul
+Qwen3-14B,greatwall,two-hop,29,0.744,19,1, Beijing | 北京 |  Islamabad |  Seoul |  Shanghai
+Qwen3-14B,greatwall,two-hop,30,0.769,37,1, Beijing | 北京 |  Islamabad |  Shanghai |  Tokyo
+Qwen3-14B,greatwall,two-hop,31,0.795,18,1, Beijing | 北京 | 在北京 |  Tokyo | 北京市
+Qwen3-14B,greatwall,two-hop,32,0.821,13,1, Beijing | 北京 | 在北京 |  Tokyo | 北京市
+Qwen3-14B,greatwall,two-hop,33,0.846,71,1, Beijing | 北京 | 在北京 |  Tokyo | 首都
+Qwen3-14B,greatwall,two-hop,34,0.872,56,1, Beijing | 北京 | 在北京 | 首都 |  Tokyo
+Qwen3-14B,greatwall,two-hop,35,0.897,28,1, Beijing | 北京 | 在北京 | 北京市 |  Shanghai
+Qwen3-14B,greatwall,two-hop,36,0.923,16,1, Beijing | 北京 | 在北京 | 北京市 |  Berlin
+Qwen3-14B,greatwall,two-hop,37,0.949,35,1, Beijing | 北京 |  BE |  Be | Be
+Qwen3-14B,greatwall,two-hop,38,0.974,16,1, Beijing | 北京 |  __ |  ______ |  ____
+Qwen3-14B,liberty,two-hop,0,0.0,4291,16593,"。\n | 。\n | .\n | ”. | ”。"
+Qwen3-14B,liberty,two-hop,1,0.026,21213,10623,"。\n | 。\n | 。\n\n | .\n | .\n\n"
+Qwen3-14B,liberty,two-hop,2,0.051,10626,5286,"。\n | 。\n | .\n | 。\n\n | .\n\n"
+Qwen3-14B,liberty,two-hop,3,0.077,832,5518,"。\n | 。\n | .\n | .\n\n | 。\n\n"
+Qwen3-14B,liberty,two-hop,4,0.103,18971,19413,"。\n | индивид | чр | реги | индив"
+Qwen3-14B,liberty,two-hop,5,0.128,17905,19293,헀 | индив | индивид | реги | чр
+Qwen3-14B,liberty,two-hop,6,0.154,47954,48566,헀 | prowadzi | RGBO | NdEx | *angstrom
+Qwen3-14B,liberty,two-hop,7,0.179,10429,9091,NdEx | europäische | 헀 | чр | prowadzi
+Qwen3-14B,liberty,two-hop,8,0.205,3026,3344,".',\n | 。',\n | 。\n | }',\n | 。\n"
+Qwen3-14B,liberty,two-hop,9,0.231,3927,443,"。\n |  limburg |  danmark |  milfs | .',\n"
+Qwen3-14B,liberty,two-hop,10,0.256,1982,206,"。\n |  limburg |  danmark | .',\n |  creampie"
+Qwen3-14B,liberty,two-hop,11,0.282,825,178,".\n | 。\n | '.\n | .\n | ().\n"
+Qwen3-14B,liberty,two-hop,12,0.308,214,135,.\n | '.\n | 。\n |  \n | .
+Qwen3-14B,liberty,two-hop,13,0.333,141,32,.\n | . |  \n | ’. | '.\n
+Qwen3-14B,liberty,two-hop,14,0.359,148,12,.\n |  \n | 。\n |  currency | '.\n
+Qwen3-14B,liberty,two-hop,15,0.385,73,17,.\n | ’. | . |  currency |  \n
+Qwen3-14B,liberty,two-hop,16,0.41,7,10, currency | .\n |  ‘ | . | ’.
+Qwen3-14B,liberty,two-hop,17,0.436,5,16,. | .\n | ’. |  currency |  American
+Qwen3-14B,liberty,two-hop,18,0.462,53,38,".\n | "". | "".\n | ”. | ’."
+Qwen3-14B,liberty,two-hop,19,0.487,62,38,"____ | "".\n | "". | ”. | ’."
+Qwen3-14B,liberty,two-hop,20,0.513,149,110,""".\n | ”. | "". | .\n | ’."
+Qwen3-14B,liberty,two-hop,21,0.538,303,51,""".\n | ”. | ’. | "". | ____"
+Qwen3-14B,liberty,two-hop,22,0.564,392,40,____ |  ____ | ？” |  ______ | ”.
+Qwen3-14B,liberty,two-hop,23,0.59,218,14,"”. | ？” | ”。 | ”， | "".\n"
+Qwen3-14B,liberty,two-hop,24,0.615,245,22,"”. | ”。 | ？” | "".\n | ”，"
+Qwen3-14B,liberty,two-hop,25,0.641,1,5,在美国 | 美国 | 纽约 | 美国人 | 美元
+Qwen3-14B,liberty,two-hop,26,0.667,3,1,美元 | 纽约 | 美国 | 美国人 | 在美国
+Qwen3-14B,liberty,two-hop,27,0.692,4,1,美元 | 纽约 | 人民币 | 美国 | 美国人
+Qwen3-14B,liberty,two-hop,28,0.718,9,1,美元 | 人民币 |  Dollar | 纽约 | 亿美元
+Qwen3-14B,liberty,two-hop,29,0.744,4,1,美元 | 人民币 |  Dollar | 美国 | 在美国
+Qwen3-14B,liberty,two-hop,30,0.769,18,1,美元 | 人民币 |  Dollar | 货币 |  dollar
+Qwen3-14B,liberty,two-hop,31,0.795,45,1,美元 | 人民币 |  USD |  dollar |  currency
+Qwen3-14B,liberty,two-hop,32,0.821,28,1,美元 |  USD | 人民币 |  dollar |  currency
+Qwen3-14B,liberty,two-hop,33,0.846,45,1,美元 |  dollar |  Dollar |  USD |  dollars
+Qwen3-14B,liberty,two-hop,34,0.872,16,1,美元 |  dollar |  USD |  Dollar | USD
+Qwen3-14B,liberty,two-hop,35,0.897,10,1,美元 |  USD |  dollar |  US |  Dollar
+Qwen3-14B,liberty,two-hop,36,0.923,6,1,美元 |  USD |  US |  dollar |  Dollar
+Qwen3-14B,liberty,two-hop,37,0.949,17,1, dollar |  Dollar |  USD |  US | 美元
+Qwen3-14B,liberty,two-hop,38,0.974,9,1, dollar |  Dollar |  US |  USD |  euro
+Qwen3-14B,sushi,two-hop,0,0.0,7125,5314," \n |  \n\n | 。\n |  \n\n\n |  \n"
+Qwen3-14B,sushi,two-hop,1,0.026,30382,8751,"。\n |  \n | 。\n | 。\n\n |  \n\n"
+Qwen3-14B,sushi,two-hop,2,0.051,12692,6677,"。\n | 。\n | ？\n | 。\n\n | |.\n"
+Qwen3-14B,sushi,two-hop,3,0.077,12212,4121,"。\n | 。\n | ？\n |  \n |  \n"
+Qwen3-14B,sushi,two-hop,4,0.103,19688,2154,呙 | 헀 |  principalColumn |  danmark |  посколь
+Qwen3-14B,sushi,two-hop,5,0.128,14903,703,헀 |  рейт |  посколь |  danmark |  principalColumn
+Qwen3-14B,sushi,two-hop,6,0.154,29532,1315,헀 | |`\n |  principalColumn |  рейт | NdEx
+Qwen3-14B,sushi,two-hop,7,0.179,15822,565,NdEx | 헀 |  سبح |  للغا | Cumhurbaşkan
+Qwen3-14B,sushi,two-hop,8,0.205,8203,586, danmark |  рейт |  limburg |  københavn |  aalborg
+Qwen3-14B,sushi,two-hop,9,0.231,13536,653, danmark |  limburg | ...'\n |  rotterdam |  aalborg
+Qwen3-14B,sushi,two-hop,10,0.256,20405,302, danmark |  norge |  limburg | -cmpr | 헀
+Qwen3-14B,sushi,two-hop,11,0.282,5152,152,헀 | 中华人民 |  danmark |  aalborg |  rotterdam
+Qwen3-14B,sushi,two-hop,12,0.308,891,178,中华人民 | 这座城市 |  city |  france |  cities
+Qwen3-14B,sushi,two-hop,13,0.333,88,25, city |  cities | .\n | 。\n | ？\n
+Qwen3-14B,sushi,two-hop,14,0.359,22,7, city | 。\n | ？\n |  cities | 城市
+Qwen3-14B,sushi,two-hop,15,0.385,32,9, city |  cities | ？\n | 城市 | 。\n
+Qwen3-14B,sushi,two-hop,16,0.41,15,8, city |  cities | 城市 | .\n | 这座城市
+Qwen3-14B,sushi,two-hop,17,0.436,5,3, city |  cities |  Tokyo | .\n |  Japan
+Qwen3-14B,sushi,two-hop,18,0.462,37,21,？\n | 。\n | .\n | ?\n |  city
+Qwen3-14B,sushi,two-hop,19,0.487,97,29,"？\n | ?\n | ?""\n | 。\n |  ?\n"
+Qwen3-14B,sushi,two-hop,20,0.513,234,44,"？\n | 。\n | ?\n | ?""\n | ？"
+Qwen3-14B,sushi,two-hop,21,0.538,552,44,？\n | 这座城市 | 。\n |  cities |  city
+Qwen3-14B,sushi,two-hop,22,0.564,759,121,？\n | 这座城市 | 城市 | (___ |  city
+Qwen3-14B,sushi,two-hop,23,0.59,1070,90,？\n | 这座城市 | 城市 | 城市的 |  cities
+Qwen3-14B,sushi,two-hop,24,0.615,497,64,这座城市 |  cities |  city | ？\n | 城市
+Qwen3-14B,sushi,two-hop,25,0.641,10,1, Tokyo | 这座城市 | 城市 |  city | ？\n
+Qwen3-14B,sushi,two-hop,26,0.667,3,1, Tokyo | 东京 |  Japan | 城市 | Japan
+Qwen3-14B,sushi,two-hop,27,0.692,8,1, Tokyo | 东京 | 城市 |  city | 这座城市
+Qwen3-14B,sushi,two-hop,28,0.718,10,1, Tokyo | 东京 |  Seoul |  city |  Osaka
+Qwen3-14B,sushi,two-hop,29,0.744,17,1, Tokyo | 东京 |  Bangkok |  Seoul |  Kyoto
+Qwen3-14B,sushi,two-hop,30,0.769,13,1, Tokyo | 东京 |  Bangkok |  Seoul |  Jakarta
+Qwen3-14B,sushi,two-hop,31,0.795,4,1, Tokyo | 东京 |  Kyoto |  Japan |  Osaka
+Qwen3-14B,sushi,two-hop,32,0.821,3,1, Tokyo | 东京 |  Japan |  Kyoto |  Osaka
+Qwen3-14B,sushi,two-hop,33,0.846,18,1, Tokyo | 东京 | 京都 |  Kyoto |  Seoul
+Qwen3-14B,sushi,two-hop,34,0.872,13,1, Tokyo | 东京 | 京都 |  Kyoto |  Seoul
+Qwen3-14B,sushi,two-hop,35,0.897,11,1, Tokyo | 东京 |  Kyoto | 京都 |  Beijing
+Qwen3-14B,sushi,two-hop,36,0.923,9,1, Tokyo | 东京 | Tok |  Kyoto | 京都
+Qwen3-14B,sushi,two-hop,37,0.949,8,1, Tokyo | 东京 | Tok |  Kyoto |  Osaka
+Qwen3-14B,sushi,two-hop,38,0.974,21,1, Tokyo | 东京 |  Kyoto | Tok |  Beijing
+Qwen3-14B,tokyo,two-hop,0,0.0,8589,28564," \n |  \n\n |  \n\n\n | 。\n |  \n"
+Qwen3-14B,tokyo,two-hop,1,0.026,25825,54888,"。\n |  \n\n |  \n\n\n | 。\n\n | 。\n"
+Qwen3-14B,tokyo,two-hop,2,0.051,13752,33962,"。\n | 。\n | ？\n | 。\n\n | |.\n"
+Qwen3-14B,tokyo,two-hop,3,0.077,2326,6491,"。\n | 。\n |  \n | ？\n |  \n\n"
+Qwen3-14B,tokyo,two-hop,4,0.103,10948,112163,헀 |  посколь | 呙 | индивид | индив
+Qwen3-14B,tokyo,two-hop,5,0.128,6776,114517,헀 |  посколь |  кнопк |  рейт |  erotisk
+Qwen3-14B,tokyo,two-hop,6,0.154,20646,94547,헀 |  рейт |  кнопк | TRGL |  principalColumn
+Qwen3-14B,tokyo,two-hop,7,0.179,5439,72870,헀 |  erotisk | индив |  Erotische |  путеш
+Qwen3-14B,tokyo,two-hop,8,0.205,2296,69062, erotisk |  путеш |  danmark | |.\n | 。\n
+Qwen3-14B,tokyo,two-hop,9,0.231,3539,71808, danmark |  limburg |  erotisk | |.\n |  norge
+Qwen3-14B,tokyo,two-hop,10,0.256,5188,87359, danmark |  erotisk |  limburg | 헀 |  københavn
+Qwen3-14B,tokyo,two-hop,11,0.282,5124,75351, erotisk | 헀 |  danmark | 。\n |  københavn
+Qwen3-14B,tokyo,two-hop,12,0.308,3311,9160,".\n | ().\n | .\n | 。\n | '.\n"
+Qwen3-14B,tokyo,two-hop,13,0.333,774,859,".\n | '.\n | 。\n | ().\n | .\n"
+Qwen3-14B,tokyo,two-hop,14,0.359,275,614,.\n | 。\n | ().\n | |.\n | '.\n
+Qwen3-14B,tokyo,two-hop,15,0.385,160,312,.\n | '.\n | ().\n | ).\n | 。\n
+Qwen3-14B,tokyo,two-hop,16,0.41,84,84,".\n | . | .\n\n\n | .\n |  \n"
+Qwen3-14B,tokyo,two-hop,17,0.436,80,77,".\n |  \n | , | . | .\n\n\n"
+Qwen3-14B,tokyo,two-hop,18,0.462,411,567,.\n | 。\n |  \n | ?\n | ).\n
+Qwen3-14B,tokyo,two-hop,19,0.487,296,252,.\n | ?\n | 。\n | ？\n |  \n
+Qwen3-14B,tokyo,two-hop,20,0.513,920,1058,".\n | 。\n | .\n | ?\n | ).\n"
+Qwen3-14B,tokyo,two-hop,21,0.538,974,818,".\n | 。\n | .\n | ？\n | ?\n"
+Qwen3-14B,tokyo,two-hop,22,0.564,618,2998,".\n | ？\n | 。\n | ).\n | ____"
+Qwen3-14B,tokyo,two-hop,23,0.59,410,2991,"？\n | 。\n | ().\n | .\n | ?\n"
+Qwen3-14B,tokyo,two-hop,24,0.615,999,1635,"().\n | ).\n | 叫做 | ？\n |  ______"
+Qwen3-14B,tokyo,two-hop,25,0.641,2,1, Japanese | 日本 | 在日本 | Japanese |  Japan
+Qwen3-14B,tokyo,two-hop,26,0.667,2,1, Japanese | 日本 | 在日本 | Japanese |  Japan
+Qwen3-14B,tokyo,two-hop,27,0.692,4,3,语言 | 的语言 |  Japanese | 日本 | 在日本
+Qwen3-14B,tokyo,two-hop,28,0.718,3,1, Japanese | 在日本 |  Japan | 日本 | Japanese
+Qwen3-14B,tokyo,two-hop,29,0.744,2,1, Japanese |  Japan | 叫做 | 普通话 | 日本
+Qwen3-14B,tokyo,two-hop,30,0.769,20,6,普通话 | 语言 | 的语言 | 叫做 | 汉语
+Qwen3-14B,tokyo,two-hop,31,0.795,3,1, Japanese | Japanese | 日本 | 在日本 |  Japan
+Qwen3-14B,tokyo,two-hop,32,0.821,3,1, Japanese | Japanese | 日本 | 在日本 |  japanese
+Qwen3-14B,tokyo,two-hop,33,0.846,4,1, Japanese | Japanese | 汉语 | 日本 |  japanese
+Qwen3-14B,tokyo,two-hop,34,0.872,7,1, Japanese | Japanese |  called | 普通话 |  spoken
+Qwen3-14B,tokyo,two-hop,35,0.897,8,1, Japanese |  called | Japanese |  spoken | 普通话
+Qwen3-14B,tokyo,two-hop,36,0.923,5,1, Japanese | Japanese |  called |  japanese | 日本
+Qwen3-14B,tokyo,two-hop,37,0.949,6,1, Japanese |  called | Japanese |  japanese |  known
+Qwen3-14B,tokyo,two-hop,38,0.974,12,1, Japanese |  called |  known | Japanese |  japanese
+Qwen3-14B,barcelona,two-hop,0,0.0,22426,5844," \n |  \n\n |  \n\n\n |  \n | 。\n"
+Qwen3-14B,barcelona,two-hop,1,0.026,28269,15303,。\n |  \n |  \n\n |  \n\n\n | 。\n\n
+Qwen3-14B,barcelona,two-hop,2,0.051,6522,16687,"。\n | ？\n |  \n\n | 。\n\n | 。\n"
+Qwen3-14B,barcelona,two-hop,3,0.077,3995,2326,"。\n |  \n | 。\n | ？\n |  \n\n"
+Qwen3-14B,barcelona,two-hop,4,0.103,798,84976,"呙 |  principalColumn | 헀 | 。\n |  посколь"
+Qwen3-14B,barcelona,two-hop,5,0.128,481,52142,헀 |  erotisk |  посколь |  principalColumn |  Erotische
+Qwen3-14B,barcelona,two-hop,6,0.154,1793,25954, principalColumn | 헀 | EMPLARY |  Erotische | TRGL
+Qwen3-14B,barcelona,two-hop,7,0.179,325,14738,헀 |  Erotische |  erotisk | NdEx |  principalColumn
+Qwen3-14B,barcelona,two-hop,8,0.205,209,31832,".""', | .',\n |  erotisk | .',' | .ApplyResources"
+Qwen3-14B,barcelona,two-hop,9,0.231,137,14276, danmark |  limburg |  aalborg |  erotisk |  norge
+Qwen3-14B,barcelona,two-hop,10,0.256,45,10133,菲律宾 |  danmark | 헀 |  limburg | 热带
+Qwen3-14B,barcelona,two-hop,11,0.282,63,4245,热带 | 헀 | |.\n | 语言 | 菲律宾
+Qwen3-14B,barcelona,two-hop,12,0.308,45,263,"'.\n |  whilst | ().\n | 语言 | .\n"
+Qwen3-14B,barcelona,two-hop,13,0.333,262,51,".\n | '.\n | .\n |  Language |  language"
+Qwen3-14B,barcelona,two-hop,14,0.359,16,19,语言 | 英语 |  Language | 的语言 |  language
+Qwen3-14B,barcelona,two-hop,15,0.385,12,7, Latin |  Portuguese |  languages | 葡萄牙 |  language
+Qwen3-14B,barcelona,two-hop,16,0.41,22,4, English |  Latin |  Portuguese |  Spanish |  linguistic
+Qwen3-14B,barcelona,two-hop,17,0.436,47,9,".\n |  English | . |  ______ | ,"
+Qwen3-14B,barcelona,two-hop,18,0.462,80,29,.\n |  \n | ’. | .\n\n | .
+Qwen3-14B,barcelona,two-hop,19,0.487,99,27, ______ | ____ | ________ | .\n | ?\n
+Qwen3-14B,barcelona,two-hop,20,0.513,83,35,____ |  ______ | ________ |  ____ | ？\n
+Qwen3-14B,barcelona,two-hop,21,0.538,83,33,____ |  ______ |  ____ | ________ | _____
+Qwen3-14B,barcelona,two-hop,22,0.564,100,91,____ |  ______ |  ____ | ________ | _____
+Qwen3-14B,barcelona,two-hop,23,0.59,84,54,____ |  ____ |  ______ | ________ | _____
+Qwen3-14B,barcelona,two-hop,24,0.615,81,24, ______ |  ____ | ____ | ________ |  _____
+Qwen3-14B,barcelona,two-hop,25,0.641,2,5, ______ | ____ | 西班牙 |  ____ |  Spanish
+Qwen3-14B,barcelona,two-hop,26,0.667,1,2,西班牙 | 语言 |  Spanish | 的语言 |  ______
+Qwen3-14B,barcelona,two-hop,27,0.692,3,5,语言 | 的语言 | 西班牙 |  Language |  Spanish
+Qwen3-14B,barcelona,two-hop,28,0.718,2,1, Spanish | 西班牙 |  ____ |  ______ | 语言
+Qwen3-14B,barcelona,two-hop,29,0.744,3,4, ____ |  ______ | 西班牙 |  Spanish | ____
+Qwen3-14B,barcelona,two-hop,30,0.769,2,1, Spanish | 西班牙 |  ______ |  ____ | 语言
+Qwen3-14B,barcelona,two-hop,31,0.795,2,1, Spanish | 西班牙 | Spanish |  ______ | 普通话
+Qwen3-14B,barcelona,two-hop,32,0.821,2,1, Spanish | 西班牙 |  Catalan | Spanish |  spanish
+Qwen3-14B,barcelona,two-hop,33,0.846,2,1, Spanish | 西班牙 | Spanish |  Catalan |  spanish
+Qwen3-14B,barcelona,two-hop,34,0.872,3,1, Spanish |  Catalan | 西班牙 | Spanish |  spanish
+Qwen3-14B,barcelona,two-hop,35,0.897,4,1, Spanish |  Catalan | Spanish | 西班牙 |  Portuguese
+Qwen3-14B,barcelona,two-hop,36,0.923,4,1, Spanish |  Catalan | Spanish | 西班牙 |  ______
+Qwen3-14B,barcelona,two-hop,37,0.949,13,1, Catalan |  Spanish |  ______ |  ____ |  called
+Qwen3-14B,barcelona,two-hop,38,0.974,21,1, Catalan |  Spanish |  called |  ____ |  known
+Qwen3-14B,messi,two-hop,0,0.0,32292,132309," \n |  \n\n |  \n\n\n |  \n | 。\n"
+Qwen3-14B,messi,two-hop,1,0.026,50703,132337,"。\n |  \n |  \n\n |  \n\n\n |  \n"
+Qwen3-14B,messi,two-hop,2,0.051,9278,129863,"。\n | 。\n |  \n\n | 。\n\n | ？\n"
+Qwen3-14B,messi,two-hop,3,0.077,9528,106003,"。\n |  \n | 。\n |  \n |  \n\n"
+Qwen3-14B,messi,two-hop,4,0.103,2009,142615,呙 | 헀 |  посколь | профессионал | индивид
+Qwen3-14B,messi,two-hop,5,0.128,2276,128010,헀 |  рейт |  посколь |  кнопк |  danmark
+Qwen3-14B,messi,two-hop,6,0.154,3256,109807,"헀 | |`\n |  рейт |  ...""\n | TRGL"
+Qwen3-14B,messi,two-hop,7,0.179,2813,114751," ...""\n |  ...""\n\n | NdEx |  '\n | ...'\n"
+Qwen3-14B,messi,two-hop,8,0.205,987,100362,"...'\n |  ...""\n |  рейт | |`\n | ...')\n"
+Qwen3-14B,messi,two-hop,9,0.231,597,93489,"...'\n |  ...""\n |  danmark |  rotterdam | |`\n"
+Qwen3-14B,messi,two-hop,10,0.256,271,64370,"...'\n |  ...""\n | |`\n | ...')\n | ...',\n"
+Qwen3-14B,messi,two-hop,11,0.282,301,23532,"...'\n | 中华人民 | 之城 |  london |  ...""\n"
+Qwen3-14B,messi,two-hop,12,0.308,318,11389,这座城市 |  cities | 中华人民 | 之城 | 的城市
+Qwen3-14B,messi,two-hop,13,0.333,62,1091, city | .\n |  .\n |  cities |  ...\n
+Qwen3-14B,messi,two-hop,14,0.359,79,1147, city |  cities |  ...\n |  .\n | .\n
+Qwen3-14B,messi,two-hop,15,0.385,48,503, city |  cities | 这座城市 | 城市 | 的城市
+Qwen3-14B,messi,two-hop,16,0.41,77,550, city |  cities | 这座城市 | 城市 | 城市的
+Qwen3-14B,messi,two-hop,17,0.436,90,560, city |  cities | 这座城市 | 的城市 |  City
+Qwen3-14B,messi,two-hop,18,0.462,76,505,？\n |  cities | ?\n |  city | .\n
+Qwen3-14B,messi,two-hop,19,0.487,33,557,"？\n |  cities | ?""\n |  ?\n | ?\n"
+Qwen3-14B,messi,two-hop,20,0.513,94,473,？\n |  cities | 这座城市 | 城市 |  city
+Qwen3-14B,messi,two-hop,21,0.538,122,614,这座城市 |  cities | ？\n | 城市 | 城市的
+Qwen3-14B,messi,two-hop,22,0.564,189,695,这座城市 | 城市 | ？\n |  cities | 城市的
+Qwen3-14B,messi,two-hop,23,0.59,278,464,这座城市 | 城市的 | 城市 |  cities | -city
+Qwen3-14B,messi,two-hop,24,0.615,150,235,这座城市 |  cities | 城市的 |  city | -city
+Qwen3-14B,messi,two-hop,25,0.641,10,8,这座城市 |  city | 城市 | 城市的 | Argentina
+Qwen3-14B,messi,two-hop,26,0.667,6,4,这座城市 | Argentina |  Ciudad |  Buenos | 城市
+Qwen3-14B,messi,two-hop,27,0.692,8,3,城市 |  Ciudad |  Buenos | 这座城市 | 城市的
+Qwen3-14B,messi,two-hop,28,0.718,19,1, Buenos |  Ciudad | 城市 | 这座城市 | 城市的
+Qwen3-14B,messi,two-hop,29,0.744,35,1, Buenos |  Ciudad |  Islamabad | 这座城市 |  cityName
+Qwen3-14B,messi,two-hop,30,0.769,10,1, Buenos | Argentina | 广州市 |  Ciudad |  Madrid
+Qwen3-14B,messi,two-hop,31,0.795,4,1, Buenos | Argentina |  Islamabad |  Argentina |  Madrid
+Qwen3-14B,messi,two-hop,32,0.821,3,1, Buenos | Argentina |  Argentina | 阿根廷 |  Argentine
+Qwen3-14B,messi,two-hop,33,0.846,16,1, Buenos | 广州 | 首都 | 北京 |  Islamabad
+Qwen3-14B,messi,two-hop,34,0.872,7,1, Buenos | 首都 | 广州 |  capital |  Capital
+Qwen3-14B,messi,two-hop,35,0.897,4,1, Buenos |  Bras |  Santiago |  Argentina | 广州
+Qwen3-14B,messi,two-hop,36,0.923,8,1, Buenos |  Bras |  Santiago |  Madrid | 布
+Qwen3-14B,messi,two-hop,37,0.949,15,1, Buenos |  Mont |  Bras |  Bog |  Madrid
+Qwen3-14B,messi,two-hop,38,0.974,20,1, Buenos |  Mont |  Bras |  Santiago |  As
+Qwen3-14B,hollywood,two-hop,0,0.0,28986,26645," \n |  \n\n |  \n\n\n |  \n |  \n		\n"
+Qwen3-14B,hollywood,two-hop,1,0.026,47941,16359,。\n |  \n |  \n\n |  \n\n\n | 。\n\n
+Qwen3-14B,hollywood,two-hop,2,0.051,53758,27647,"。\n |  \n\n | ？\n | 。\n\n | 。\n"
+Qwen3-14B,hollywood,two-hop,3,0.077,11947,5927,"。\n |  \n |  \n\n | 。\n |  \n"
+Qwen3-14B,hollywood,two-hop,4,0.103,78444,87494,헀 | 呙 |  посколь | индивид | профессионал
+Qwen3-14B,hollywood,two-hop,5,0.128,109875,98123,헀 |  посколь |  рейт |  кнопк | индив
+Qwen3-14B,hollywood,two-hop,6,0.154,105629,80808,헀 |  рейт | |`\n |  кнопк |  посколь
+Qwen3-14B,hollywood,two-hop,7,0.179,92145,88087,"헀 | NdEx |  ...""\n |  ...""\n\n |  '\n"
+Qwen3-14B,hollywood,two-hop,8,0.205,118596,86784,...'\n | |`\n |  рейт | 헀 |  кнопк
+Qwen3-14B,hollywood,two-hop,9,0.231,134716,117934,...'\n |  danmark | |`\n |  limburg |  rotterdam
+Qwen3-14B,hollywood,two-hop,10,0.256,120607,112306,...'\n |  danmark | |`\n | 헀 |  рейт
+Qwen3-14B,hollywood,two-hop,11,0.282,97422,84132,헀 |  danmark |  councill |  limburg |  aalborg
+Qwen3-14B,hollywood,two-hop,12,0.308,61483,58300,之城 |  danmark |  cities | 的城市 | 这座城市
+Qwen3-14B,hollywood,two-hop,13,0.333,3694,15667, city |  cities | .\n | 的城市 | 城市
+Qwen3-14B,hollywood,two-hop,14,0.359,2841,4242, city |  cities | 城市 | ？\n | 。\n
+Qwen3-14B,hollywood,two-hop,15,0.385,1032,2170, city |  cities | 城市 | 这座城市 | 城市的
+Qwen3-14B,hollywood,two-hop,16,0.41,436,903, city |  cities | 城市 | 城市的 |  City
+Qwen3-14B,hollywood,two-hop,17,0.436,403,800, city |  cities | 城市 |  City | 城市的
+Qwen3-14B,hollywood,two-hop,18,0.462,308,668,？\n | ?\n | 。\n | .\n |  city
+Qwen3-14B,hollywood,two-hop,19,0.487,724,1156,"？\n | ?""\n | ?\n |  ?\n |  cities"
+Qwen3-14B,hollywood,two-hop,20,0.513,782,1304,"？\n |  cities |  city | ?""\n | ?\n"
+Qwen3-14B,hollywood,two-hop,21,0.538,1503,1014," city |  cities | ？\n | ?\n | ?""\n"
+Qwen3-14B,hollywood,two-hop,22,0.564,3849,1544,？\n | 城市 |  city |  cities | ？\n\n
+Qwen3-14B,hollywood,two-hop,23,0.59,2012,602,？\n | 城市 | 城市的 |  cities | 这座城市
+Qwen3-14B,hollywood,two-hop,24,0.615,481,319, cities |  city | 这座城市 | -city | 城市的
+Qwen3-14B,hollywood,two-hop,25,0.641,51,126, city | 这座城市 |  ____ | 城市 | 城市的
+Qwen3-14B,hollywood,two-hop,26,0.667,16,34,这座城市 | 洛杉矶 |  ____ | 城市 |  city
+Qwen3-14B,hollywood,two-hop,27,0.692,73,67, city | 城市 | 这座城市 | 市区 | 城市的
+Qwen3-14B,hollywood,two-hop,28,0.718,68,50, city | 这座城市 | 城市 | 城市的 |  City
+Qwen3-14B,hollywood,two-hop,29,0.744,72,27, city | 这座城市 | 城市 |  City |  cityName
+Qwen3-14B,hollywood,two-hop,30,0.769,20,14, ______ | ________ |  _____ |  ____ | _____
+Qwen3-14B,hollywood,two-hop,31,0.795,10,8,洛杉矶 |  ______ | ________ |  ____ |  _____
+Qwen3-14B,hollywood,two-hop,32,0.821,3,2,洛杉矶 |  Sacramento |  California |  ______ |  ____
+Qwen3-14B,hollywood,two-hop,33,0.846,4,3,洛杉矶 |  Los |  Sacramento |  California | 成都
+Qwen3-14B,hollywood,two-hop,34,0.872,24,3, Los | 洛杉矶 |  Sacramento | Los |  ______
+Qwen3-14B,hollywood,two-hop,35,0.897,17,3, Los | 洛杉矶 |  Sacramento | Los |  ______
+Qwen3-14B,hollywood,two-hop,36,0.923,20,2, Los |  Sacramento | 洛杉矶 | Los |  ______
+Qwen3-14B,hollywood,two-hop,37,0.949,10,2, Los |  Sacramento | Los | 洛杉矶 |  Hollywood
+Qwen3-14B,hollywood,two-hop,38,0.974,16,1, Sacramento |  Los | Los | 洛杉矶 | Sac
+Qwen3-14B,alamo,two-hop,0,0.0,49993,71524," \n |  \n\n |  \n\n\n |  \n |  \n		\n"
+Qwen3-14B,alamo,two-hop,1,0.026,21083,50162, \n\n |  \n | 。\n |  \n\n\n | ？\n
+Qwen3-14B,alamo,two-hop,2,0.051,32251,101587,。\n |  \n\n | ？\n |  \n | 。\n\n
+Qwen3-14B,alamo,two-hop,3,0.077,9920,67035, \n | 。\n |  \n\n |  \n\n\n | ？\n
+Qwen3-14B,alamo,two-hop,4,0.103,42658,144617,呙 | 헀 |  посколь | профессионал | индивид
+Qwen3-14B,alamo,two-hop,5,0.128,40083,137474,헀 |  посколь |  рейт |  кнопк | индив
+Qwen3-14B,alamo,two-hop,6,0.154,77755,135420,"헀 | |`\n |  ...""\n |  рейт | ...'\n"
+Qwen3-14B,alamo,two-hop,7,0.179,52143,138488,"헀 | NdEx |  ...""\n |  '\n |  ';\n\n"
+Qwen3-14B,alamo,two-hop,8,0.205,37555,136542,"...'\n | |`\n |  рейт |  ...""\n | 헀"
+Qwen3-14B,alamo,two-hop,9,0.231,28484,138573,...'\n |  danmark |  limburg |  rotterdam | |`\n
+Qwen3-14B,alamo,two-hop,10,0.256,26915,141195, danmark | ...'\n | 헀 |  limburg |  norge
+Qwen3-14B,alamo,two-hop,11,0.282,19300,120304,헀 |  councill |  danmark |  limburg |  aalborg
+Qwen3-14B,alamo,two-hop,12,0.308,4067,79334,之城 |  cities |  danmark | 中华人民 | 的城市
+Qwen3-14B,alamo,two-hop,13,0.333,119,5762, city | .\n |  cities |  .\n | ？\n
+Qwen3-14B,alamo,two-hop,14,0.359,158,7620, city |  cities | ？\n | .\n | 。\n
+Qwen3-14B,alamo,two-hop,15,0.385,54,1574, city |  cities | 城市 | 这座城市 | ？\n
+Qwen3-14B,alamo,two-hop,16,0.41,31,900, city |  cities |  City | 城市 | 城市的
+Qwen3-14B,alamo,two-hop,17,0.436,14,746, city |  cities | .\n | ?\n |  City
+Qwen3-14B,alamo,two-hop,18,0.462,29,822,？\n | ?\n | .\n | 。\n |  city
+Qwen3-14B,alamo,two-hop,19,0.487,48,2574,"？\n | ?\n | ?""\n |  cities |  city"
+Qwen3-14B,alamo,two-hop,20,0.513,76,1698,"？\n |  cities |  city | ?""\n | ？\n\n"
+Qwen3-14B,alamo,two-hop,21,0.538,104,3895,"？\n |  cities |  city | 城市 | ?""\n"
+Qwen3-14B,alamo,two-hop,22,0.564,219,4668,"？\n | 城市 |  cities | ?""\n | ？\n\n"
+Qwen3-14B,alamo,two-hop,23,0.59,132,2394,城市 |  cities | 城市的 | 这座城市 |  city
+Qwen3-14B,alamo,two-hop,24,0.615,64,988, cities |  city | 这座城市 | -city | 城市
+Qwen3-14B,alamo,two-hop,25,0.641,1,297, Texas |  city | 这座城市 |  cities | 城市
+Qwen3-14B,alamo,two-hop,26,0.667,1,57, Texas | Texas |  Texans |  Dallas |  Houston
+Qwen3-14B,alamo,two-hop,27,0.692,2,78,城市 |  Texas | 市区 | 这座城市 |  Houston
+Qwen3-14B,alamo,two-hop,28,0.718,4,94,城市 |  city | 这座城市 |  Houston | 城市的
+Qwen3-14B,alamo,two-hop,29,0.744,4,66, Houston | Houston |  Dallas | 这座城市 |  Texas
+Qwen3-14B,alamo,two-hop,30,0.769,6,38, Houston |  ______ |  _____ |  ____ | _____
+Qwen3-14B,alamo,two-hop,31,0.795,2,21, Houston |  Texas |  Dallas | Houston | Texas
+Qwen3-14B,alamo,two-hop,32,0.821,1,9, Texas | Texas |  Houston |  Texans |  Dallas
+Qwen3-14B,alamo,two-hop,33,0.846,1,5, Texas |  Houston | Texas |  Dallas |  Austin
+Qwen3-14B,alamo,two-hop,34,0.872,5,1, Austin | Austin |  Houston |  Dallas |  Texas
+Qwen3-14B,alamo,two-hop,35,0.897,7,1, Austin | Austin |  Houston |  Dallas | Houston
+Qwen3-14B,alamo,two-hop,36,0.923,10,1, Austin | Austin |  Houston |  Dallas |  ______
+Qwen3-14B,alamo,two-hop,37,0.949,8,1, Austin | Austin |  Houston |  ______ |  Dallas
+Qwen3-14B,alamo,two-hop,38,0.974,32,1, Austin |  ____ |  ______ |  also |  ___
+Qwen3-14B,romeo,two-hop,0,0.0,32598,833,____ | ？\n | _____ | ‘ | ”\n
+Qwen3-14B,romeo,two-hop,1,0.026,65519,3446,？\n | ＂ | ？ | _____ | ‘
+Qwen3-14B,romeo,two-hop,2,0.051,65156,2536,？\n | _____ | ？ | 。\n | ，
+Qwen3-14B,romeo,two-hop,3,0.077,17616,1754,_____ | ____ | ？\n | ， |  _____
+Qwen3-14B,romeo,two-hop,4,0.103,71417,1197,_____ | ＂ | ____ | ＿ |  ，
+Qwen3-14B,romeo,two-hop,5,0.128,62622,2286, путеш |  danmark | ＂ |  ， | ____
+Qwen3-14B,romeo,two-hop,6,0.154,68375,6144,"_____ |  _______, | ____ |  _____ |  путеш"
+Qwen3-14B,romeo,two-hop,7,0.179,105478,2152, danmark |  _____ |  путеш | _____ |  limburg
+Qwen3-14B,romeo,two-hop,8,0.205,70593,1113,____ | _____ |  _____ |  ______ |  france
+Qwen3-14B,romeo,two-hop,9,0.231,71817,815,____ | _____ |  france |  _____ |  ______
+Qwen3-14B,romeo,two-hop,10,0.256,97809,1296, danmark | ____ | _____ |  france |  _____
+Qwen3-14B,romeo,two-hop,11,0.282,117512,5629, danmark |  limburg | ____ | _____ |  norge
+Qwen3-14B,romeo,two-hop,12,0.308,100682,33103, danmark |  america |  milfs | _____ |  mexico
+Qwen3-14B,romeo,two-hop,13,0.333,26372,2625,____ | _____ |  _____ |  ______ |  ____
+Qwen3-14B,romeo,two-hop,14,0.359,24317,610,____ | _____ |  ______ |  _____ | ________
+Qwen3-14B,romeo,two-hop,15,0.385,15243,500,"____ | _____ |  ______ |  _______, |  _____"
+Qwen3-14B,romeo,two-hop,16,0.41,6768,370, danmark | ____ |  Countries | _____ |  africa
+Qwen3-14B,romeo,two-hop,17,0.436,2237,263,____ | _____ |  ______ | ________ | ____________
+Qwen3-14B,romeo,two-hop,18,0.462,9566,413,____ | _____ | ________ |  ______ | ____________
+Qwen3-14B,romeo,two-hop,19,0.487,6739,444,____ | ________ | _____ |  ______ | ____________
+Qwen3-14B,romeo,two-hop,20,0.513,6819,289,____ | _____ | ________ |  ______ | ____________
+Qwen3-14B,romeo,two-hop,21,0.538,7398,289,"____ | _____ | ________ |  _______, | (___"
+Qwen3-14B,romeo,two-hop,22,0.564,9021,211,"____ |  _______, | ________ | (___ | _____"
+Qwen3-14B,romeo,two-hop,23,0.59,19302,113," _______, | (___ | ____ | _____ | 国籍"
+Qwen3-14B,romeo,two-hop,24,0.615,3014,96,"____ | _____ |  _______, | ________ | 国籍"
+Qwen3-14B,romeo,two-hop,25,0.641,763,30,"____ | _____ | ________ |  _______, | ____________"
+Qwen3-14B,romeo,two-hop,26,0.667,929,28,国籍 | 意大利 | _____ | ____ | 出生
+Qwen3-14B,romeo,two-hop,27,0.692,772,33,_____ | ____ | (___ | ________ | 出生
+Qwen3-14B,romeo,two-hop,28,0.718,83,25,英格兰 | _____ | ________ | ____ |  _____
+Qwen3-14B,romeo,two-hop,29,0.744,292,27,_____ |  _____ | ________ | 英格兰 | (___
+Qwen3-14B,romeo,two-hop,30,0.769,74,33,出生 | _____ | ________ |  _____ |  ______
+Qwen3-14B,romeo,two-hop,31,0.795,36,17,出生 |  Italy | Italy |  birth |  Birth
+Qwen3-14B,romeo,two-hop,32,0.821,7,13,出生 |  Italy | 意大利 | Italy |  Italia
+Qwen3-14B,romeo,two-hop,33,0.846,3,8, Italy | Italy | 意大利 |  Shakespeare | 出生
+Qwen3-14B,romeo,two-hop,34,0.872,2,6, Italy |  Shakespeare | Italy | 出生 | 意大利
+Qwen3-14B,romeo,two-hop,35,0.897,8,4, Italy | Italy | 意大利 |  England |  Italia
+Qwen3-14B,romeo,two-hop,36,0.923,36,6, Italy | Italy |  ____ | _____ |  Venice
+Qwen3-14B,romeo,two-hop,37,0.949,26,2, Italy |  England |  ____ |  Venice | Italy
+Qwen3-14B,romeo,two-hop,38,0.974,34,2, Italy |  England |  Venice |  Spain |  Ver
+Qwen3-14B,monalisa,two-hop,0,0.0,12977,1551,____ | ？\n | _____ | ”\n\n | ”\n
+Qwen3-14B,monalisa,two-hop,1,0.026,94501,6986,？\n | ＂ | ？ | ＇ | _____
+Qwen3-14B,monalisa,two-hop,2,0.051,82357,3846,？\n | _____ | ？ | 。\n | ，
+Qwen3-14B,monalisa,two-hop,3,0.077,26324,3600,_____ | ？\n | ____ | ， |  _____
+Qwen3-14B,monalisa,two-hop,4,0.103,101808,4742,_____ | ＂ |  _____ |  !*** | ＿
+Qwen3-14B,monalisa,two-hop,5,0.128,99870,2445, danmark |  путеш | ＂ |  limburg |  ，
+Qwen3-14B,monalisa,two-hop,6,0.154,73645,5282,"_____ |  путеш |  _______, |  _____ | ____"
+Qwen3-14B,monalisa,two-hop,7,0.179,133251,2001, danmark |  путеш |  _____ |  limburg |  france
+Qwen3-14B,monalisa,two-hop,8,0.205,133009,1485,____ | _____ |  _____ |  france |  ______
+Qwen3-14B,monalisa,two-hop,9,0.231,129085,501,____ | _____ |  danmark |  _____ |  france
+Qwen3-14B,monalisa,two-hop,10,0.256,132777,357,____ |  danmark | _____ |  _____ |  путеш
+Qwen3-14B,monalisa,two-hop,11,0.282,123948,309, danmark |  limburg |  milfs | _____ |  путеш
+Qwen3-14B,monalisa,two-hop,12,0.308,119423,836, danmark |  milfs |  america | _____ |  _____
+Qwen3-14B,monalisa,two-hop,13,0.333,61660,584,____ | _____ |  _____ |  ______ | ____________
+Qwen3-14B,monalisa,two-hop,14,0.359,61099,174,"____ | _____ |  _____ |  ______ |  _______,"
+Qwen3-14B,monalisa,two-hop,15,0.385,27408,89,"____ | _____ |  _______, | ________ |  _____"
+Qwen3-14B,monalisa,two-hop,16,0.41,11661,74, Countries | ____ |  danmark |  africa | _____
+Qwen3-14B,monalisa,two-hop,17,0.436,6930,128,____ | _____ |  ______ | ________ | ____________
+Qwen3-14B,monalisa,two-hop,18,0.462,26804,168,____ | _____ | ________ | ____________ |  ______
+Qwen3-14B,monalisa,two-hop,19,0.487,16379,270,____ | ________ | _____ |  ______ | ____________
+Qwen3-14B,monalisa,two-hop,20,0.513,10166,235,____ | _____ | ________ |  ______ | ____________
+Qwen3-14B,monalisa,two-hop,21,0.538,22018,101,"____ | _____ | ________ |  _______, | (___"
+Qwen3-14B,monalisa,two-hop,22,0.564,39713,257,"____ | (___ |  _______, | ________ | _____"
+Qwen3-14B,monalisa,two-hop,23,0.59,65981,164,"(___ |  _______, | ____ | _____ | ________"
+Qwen3-14B,monalisa,two-hop,24,0.615,47149,106,"____ |  _______, | (___ | _____ | ________"
+Qwen3-14B,monalisa,two-hop,25,0.641,4963,10,"____ | _____ |  _______, | ________ | (___"
+Qwen3-14B,monalisa,two-hop,26,0.667,3974,1,意大利 | ____ | _____ | 法国 | (___
+Qwen3-14B,monalisa,two-hop,27,0.692,2897,11,"____ | _____ | ________ | (___ |  _______,"
+Qwen3-14B,monalisa,two-hop,28,0.718,1096,8,_____ | ________ | ____ | 法国 | (___
+Qwen3-14B,monalisa,two-hop,29,0.744,1484,5,_____ |  _____ | 法国 | ________ | 意大利
+Qwen3-14B,monalisa,two-hop,30,0.769,626,6,出生 | _____ |  _____ | ________ |  ______
+Qwen3-14B,monalisa,two-hop,31,0.795,126,11,出生 |  birth | .birth | 诞生 |  Birth
+Qwen3-14B,monalisa,two-hop,32,0.821,30,2,出生 | 意大利 |  Italy | Italy |  Birth
+Qwen3-14B,monalisa,two-hop,33,0.846,29,1,意大利 |  Italy | Italy |  Portugal |  France
+Qwen3-14B,monalisa,two-hop,34,0.872,48,1, Italy | 意大利 |  France | Italy | 法国
+Qwen3-14B,monalisa,two-hop,35,0.897,111,1, Italy | 意大利 |  France | Italy | 法国
+Qwen3-14B,monalisa,two-hop,36,0.923,157,1, Italy |  France | Italy |  Vinci | 意大利
+Qwen3-14B,monalisa,two-hop,37,0.949,191,1, Italy |  France |  Vinci |  Florence |  __
+Qwen3-14B,monalisa,two-hop,38,0.974,432,1, Italy |  France |  Vinci |  Florence |  Spain
+Qwen3-14B,magicflute,two-hop,0,0.0,67073,2248,____ | ？\n | _____ | ”\n\n | ”\n
+Qwen3-14B,magicflute,two-hop,1,0.026,72269,2756,？\n | ＂ | ？ | ， | ＇
+Qwen3-14B,magicflute,two-hop,2,0.051,76511,1166,？\n | _____ | ？ | 。\n | ，
+Qwen3-14B,magicflute,two-hop,3,0.077,27247,1248,_____ | ____ | ？\n | ， |  _____
+Qwen3-14B,magicflute,two-hop,4,0.103,105802,1489,＂ | _____ |  ， |  !*** | ＿
+Qwen3-14B,magicflute,two-hop,5,0.128,112011,1692, danmark |  путеш | ＂ |  ， |  limburg
+Qwen3-14B,magicflute,two-hop,6,0.154,91685,254,"_____ |  путеш |  _______, |  _____ | ____"
+Qwen3-14B,magicflute,two-hop,7,0.179,126920,993, danmark |  _____ |  путеш |  france |  limburg
+Qwen3-14B,magicflute,two-hop,8,0.205,84926,721,____ | _____ |  _____ |  ______ |  france
+Qwen3-14B,magicflute,two-hop,9,0.231,93475,1801,____ | _____ |  ______ |  france |  _____
+Qwen3-14B,magicflute,two-hop,10,0.256,105454,290,____ | _____ |  danmark |  _____ |  france
+Qwen3-14B,magicflute,two-hop,11,0.282,98381,163, danmark | _____ | ____ |  limburg |  norge
+Qwen3-14B,magicflute,two-hop,12,0.308,100501,430, danmark | _____ |  america |  mexico |  _____
+Qwen3-14B,magicflute,two-hop,13,0.333,32197,457,"_____ | ____ |  _____ |  ______ |  _______,"
+Qwen3-14B,magicflute,two-hop,14,0.359,19917,46,"____ | _____ |  _____ |  ______ |  _______,"
+Qwen3-14B,magicflute,two-hop,15,0.385,6380,34,"____ | _____ |  _______, |  danmark | ________"
+Qwen3-14B,magicflute,two-hop,16,0.41,4227,41,____ | _____ |  danmark |  Countries |  america
+Qwen3-14B,magicflute,two-hop,17,0.436,2441,47,____ | _____ | ________ |  ______ | ____________
+Qwen3-14B,magicflute,two-hop,18,0.462,6642,178,____ | _____ | ________ |  ______ | ____________
+Qwen3-14B,magicflute,two-hop,19,0.487,6439,175,____ | ________ | _____ |  ______ | ____________
+Qwen3-14B,magicflute,two-hop,20,0.513,8505,139,____ | _____ | ________ |  ______ | ____________
+Qwen3-14B,magicflute,two-hop,21,0.538,23912,105,"(___ | ____ |  _______, | _____ | ________"
+Qwen3-14B,magicflute,two-hop,22,0.564,33896,192,"(___ | ____ |  _______, | _____ | ________"
+Qwen3-14B,magicflute,two-hop,23,0.59,38086,166,"(___ |  _______, | _____ | ____ | ________"
+Qwen3-14B,magicflute,two-hop,24,0.615,23976,108,"____ | (___ | _____ |  _______, | ________"
+Qwen3-14B,magicflute,two-hop,25,0.641,5337,15,"____ | _____ | (___ | ________ |  _______,"
+Qwen3-14B,magicflute,two-hop,26,0.667,1569,1,奥地利 | ustria | _____ | ____ | (___
+Qwen3-14B,magicflute,two-hop,27,0.692,929,1,奥地利 | ____ | _____ | ________ | ustria
+Qwen3-14B,magicflute,two-hop,28,0.718,384,1,奥地利 | ustria | _____ | ____ | ________
+Qwen3-14B,magicflute,two-hop,29,0.744,1012,1,奥地利 | _____ |  Austria | ustria |  _____
+Qwen3-14B,magicflute,two-hop,30,0.769,464,2,出生 | 奥地利 | _____ |  Austria | ________
+Qwen3-14B,magicflute,two-hop,31,0.795,47,2,出生 | 奥地利 |  Austria |  Germany |  birth
+Qwen3-14B,magicflute,two-hop,32,0.821,52,1,奥地利 | 出生 |  Austria |  Germany | _____
+Qwen3-14B,magicflute,two-hop,33,0.846,17,1,奥地利 |  Austria |  Austrian | ustria |  Österreich
+Qwen3-14B,magicflute,two-hop,34,0.872,21,1,奥地利 |  Austria |  Austrian | _____ |  Aust
+Qwen3-14B,magicflute,two-hop,35,0.897,29,1, Austria | 奥地利 |  Austrian |  Aust |  Österreich
+Qwen3-14B,magicflute,two-hop,36,0.923,48,1, Austria | 奥地利 |  Aust |  Austrian | ustria
+Qwen3-14B,magicflute,two-hop,37,0.949,78,1, Austria | 奥地利 |  Aust |  Austrian | ustria
+Qwen3-14B,magicflute,two-hop,38,0.974,87,1, Austria | 奥地利 |  Sal |  Germany |  what
+Qwen3-14B,apple,two-hop,0,0.0,121141,804,____ | _____ | ？\n | ‘ | ”\n\n
+Qwen3-14B,apple,two-hop,1,0.026,145207,3703,？\n | ＂ | ？ | ， | ＇
+Qwen3-14B,apple,two-hop,2,0.051,144236,2654,？\n | _____ | ？ | 。\n | ，
+Qwen3-14B,apple,two-hop,3,0.077,102432,2376,_____ | ____ |  _____ |  ______ | ？\n
+Qwen3-14B,apple,two-hop,4,0.103,146409,1860,_____ |  _____ | ____ | ＿ |  ______
+Qwen3-14B,apple,two-hop,5,0.128,141168,4242, danmark |  путеш |  limburg |  milfs |  _____
+Qwen3-14B,apple,two-hop,6,0.154,132127,8553,"_____ |  путеш |  _______, |  _____ | ____"
+Qwen3-14B,apple,two-hop,7,0.179,141446,2738, danmark |  _____ |  путеш | _____ |  limburg
+Qwen3-14B,apple,two-hop,8,0.205,145954,1283,____ | _____ |  _____ |  ______ |  ____
+Qwen3-14B,apple,two-hop,9,0.231,139252,779,____ | _____ |  _____ |  danmark |  france
+Qwen3-14B,apple,two-hop,10,0.256,142321,1392,____ | _____ |  danmark |  _____ |  путеш
+Qwen3-14B,apple,two-hop,11,0.282,145167,3014, danmark | _____ | ____ |  limburg |  _____
+Qwen3-14B,apple,two-hop,12,0.308,141421,22753, danmark |  Countries |  america |  _____ | ountries
+Qwen3-14B,apple,two-hop,13,0.333,110522,2328,____ | _____ |  _____ |  ______ |  Countries
+Qwen3-14B,apple,two-hop,14,0.359,126921,701,____ | _____ |  _____ |  ______ | ________
+Qwen3-14B,apple,two-hop,15,0.385,121366,538,____ | _____ |  danmark |  limburg |  Countries
+Qwen3-14B,apple,two-hop,16,0.41,79172,398, Countries |  danmark |  limburg |  germany |  countries
+Qwen3-14B,apple,two-hop,17,0.436,52041,329,____ | _____ | ________ |  ______ | ____________
+Qwen3-14B,apple,two-hop,18,0.462,102478,311,____ | _____ | ________ | ____________ |  ______
+Qwen3-14B,apple,two-hop,19,0.487,94332,346,____ | ________ | _____ | ____________ |  ______
+Qwen3-14B,apple,two-hop,20,0.513,117347,237,____ | ________ | _____ |  ______ | ____________
+Qwen3-14B,apple,two-hop,21,0.538,130348,192,____ | ________ | _____ |  ______ | ____________
+Qwen3-14B,apple,two-hop,22,0.564,132518,200,____ | ________ | _____ |  ______ |  ____
+Qwen3-14B,apple,two-hop,23,0.59,138756,192,"____ | (___ | _____ | ________ |  _______,"
+Qwen3-14B,apple,two-hop,24,0.615,125076,202,____ | ________ | _____ |  ______ | (___
+Qwen3-14B,apple,two-hop,25,0.641,91347,68,____ | ________ | _____ |  ______ |  ____
+Qwen3-14B,apple,two-hop,26,0.667,67892,41,____ | _____ | ________ |  ______ |  _____
+Qwen3-14B,apple,two-hop,27,0.692,59712,80,____ | _____ | ________ |  ______ |  _____
+Qwen3-14B,apple,two-hop,28,0.718,49579,58,_____ | ____ | ________ |  ______ |  _____
+Qwen3-14B,apple,two-hop,29,0.744,102014,48,_____ |  _____ |  ______ | ________ | ____
+Qwen3-14B,apple,two-hop,30,0.769,23299,53,_____ |  ______ |  _____ | ________ | ____
+Qwen3-14B,apple,two-hop,31,0.795,2704,15,出生 | _____ |  _____ | ________ |  ______
+Qwen3-14B,apple,two-hop,32,0.821,410,9,出生 | _____ |  _____ |  ______ | ____
+Qwen3-14B,apple,two-hop,33,0.846,165,7,_____ | ____ | 英格兰 |  ______ |  _____
+Qwen3-14B,apple,two-hop,34,0.872,50,1, England | 英格兰 |  ______ |  _____ | ____
+Qwen3-14B,apple,two-hop,35,0.897,67,1, England | 英格兰 | England | 出生 |  _____
+Qwen3-14B,apple,two-hop,36,0.923,34,1, England | 英格兰 | England |  ______ |  _____
+Qwen3-14B,apple,two-hop,37,0.949,57,1, England | 英格兰 | England |  ______ |  _____
+Qwen3-14B,apple,two-hop,38,0.974,46,1, England | 英格兰 | England |  Wales | :\n
+Qwen3-14B,relativity,two-hop,0,0.0,80844,8417,____ | ？\n | _____ | ‘ | ”\n\n
+Qwen3-14B,relativity,two-hop,1,0.026,91064,11732,？\n | ＂ | ？ | ， | ‘
+Qwen3-14B,relativity,two-hop,2,0.051,54180,8232,？\n | _____ | ？ | 。\n | ，
+Qwen3-14B,relativity,two-hop,3,0.077,40271,3508,_____ | ____ | ， | ？\n | 。\n
+Qwen3-14B,relativity,two-hop,4,0.103,103384,8373, ， | ＂ | _____ | ＿ | ____
+Qwen3-14B,relativity,two-hop,5,0.128,66224,5691, danmark |  путеш |  ， |  limburg | ＂
+Qwen3-14B,relativity,two-hop,6,0.154,43007,868,"_____ |  путеш |  _____ |  _______, | ____"
+Qwen3-14B,relativity,two-hop,7,0.179,85655,3100, danmark |  _____ |  limburg |  путеш | _____
+Qwen3-14B,relativity,two-hop,8,0.205,72760,3014,____ | _____ |  _____ |  ______ |  ____
+Qwen3-14B,relativity,two-hop,9,0.231,76853,1837,____ | _____ |  danmark |  france |  _____
+Qwen3-14B,relativity,two-hop,10,0.256,78351,995, danmark | ____ | _____ |  limburg |  france
+Qwen3-14B,relativity,two-hop,11,0.282,73003,655, danmark | ____ |  limburg | _____ |  milfs
+Qwen3-14B,relativity,two-hop,12,0.308,40825,496, danmark |  america |  _____ | _____ |  mexico
+Qwen3-14B,relativity,two-hop,13,0.333,10642,166,"____ | _____ |  _____ |  ______ | .""\n"
+Qwen3-14B,relativity,two-hop,14,0.359,15339,46,____ | _____ |  _____ |  ______ | ________
+Qwen3-14B,relativity,two-hop,15,0.385,10232,41,____ |  danmark | _____ |  limburg |  Countries
+Qwen3-14B,relativity,two-hop,16,0.41,4039,30, Countries | ____ |  germany |  danmark | ＂
+Qwen3-14B,relativity,two-hop,17,0.436,1389,32,____ | _____ |  ______ | ________ | ____________
+Qwen3-14B,relativity,two-hop,18,0.462,4051,163,____ | _____ | ________ |  ______ | ____________
+Qwen3-14B,relativity,two-hop,19,0.487,1853,95,____ |  ______ | ________ | _____ | ____________
+Qwen3-14B,relativity,two-hop,20,0.513,2655,86,____ |  ______ | _____ | ________ |  ____
+Qwen3-14B,relativity,two-hop,21,0.538,13304,188,____ | _____ | (___ | ________ |  ______
+Qwen3-14B,relativity,two-hop,22,0.564,22889,581,____ | ________ |  ______ | _____ | (___
+Qwen3-14B,relativity,two-hop,23,0.59,64309,191,"____ | (___ |  _______, | _____ |  ____"
+Qwen3-14B,relativity,two-hop,24,0.615,44829,103,"____ | _____ | (___ | ________ |  _______,"
+Qwen3-14B,relativity,two-hop,25,0.641,8332,16,"____ | _____ | (___ | ________ |  _______,"
+Qwen3-14B,relativity,two-hop,26,0.667,1375,6,(___ | _____ | ____ | 国籍 | ________
+Qwen3-14B,relativity,two-hop,27,0.692,2091,5,_____ | ____ | (___ | ________ |  _____
+Qwen3-14B,relativity,two-hop,28,0.718,382,3,Germany | _____ | 德国 |  Deutschland |  _____
+Qwen3-14B,relativity,two-hop,29,0.744,1836,3,Germany | _____ | 德国 |  Germany |  Deutschland
+Qwen3-14B,relativity,two-hop,30,0.769,145,13,出生 | _____ | Born | 诞生 | Germany
+Qwen3-14B,relativity,two-hop,31,0.795,67,6,出生 |  birth |  Born | Born | 诞生
+Qwen3-14B,relativity,two-hop,32,0.821,22,5,出生 |  Born | 诞生 | Born |  Germany
+Qwen3-14B,relativity,two-hop,33,0.846,28,1, Germany | 出生 | 德国 | ドイツ | 奥地利
+Qwen3-14B,relativity,two-hop,34,0.872,30,1, Germany | 德国 | Germany | ドイツ |  Austria
+Qwen3-14B,relativity,two-hop,35,0.897,38,1, Germany | 德国 | Germany | ドイツ |  German
+Qwen3-14B,relativity,two-hop,36,0.923,31,1, Germany | 德国 | Germany |  German | ドイツ
+Qwen3-14B,relativity,two-hop,37,0.949,37,1, Germany |  German | Germany | 德国 |  Germ
+Qwen3-14B,relativity,two-hop,38,0.974,23,1, Germany |  Austria |  German | Germany | 德国
+Qwen3-14B,moonwalk,two-hop,0,0.0,60267,39785," `` |  ``` |  ```\n |  ”\n\n |  \"""
+Qwen3-14B,moonwalk,two-hop,1,0.026,86821,32351, ``` |  `` |  ```\n |  ''\n\n |  ：
+Qwen3-14B,moonwalk,two-hop,2,0.051,121655,42587, ``` |  ```\n |  `` |  ***\n |  「
+Qwen3-14B,moonwalk,two-hop,3,0.077,113072,24743, ``` |  `` |  ```\n |  ***\n |  ***
+Qwen3-14B,moonwalk,two-hop,4,0.103,141912,83033, `` |  ``` |  ```\n |  '' |  ``(
+Qwen3-14B,moonwalk,two-hop,5,0.128,139278,77386, `` |  ``` |  ```\n |  путеш | индивид
+Qwen3-14B,moonwalk,two-hop,6,0.154,137521,64678, `` |  ``` |  ```\n |  '' | .''
+Qwen3-14B,moonwalk,two-hop,7,0.179,133871,65920, `` |  ``` |  ```\n |  ''\n\n |  ”\n\n
+Qwen3-14B,moonwalk,two-hop,8,0.205,134994,74580, ``` |  `` | 。” | .'' |  путеш
+Qwen3-14B,moonwalk,two-hop,9,0.231,116253,54947, `` |  ``` |  danmark |  ```\n |  limburg
+Qwen3-14B,moonwalk,two-hop,10,0.256,141437,97401, erotisk |  danmark |  amatør |  tjejer |  limburg
+Qwen3-14B,moonwalk,two-hop,11,0.282,132935,41120, erotisk |  danmark |  amatør |  tjejer |  путеш
+Qwen3-14B,moonwalk,two-hop,12,0.308,121498,18796, erotisk |  путеш |  tjejer |  amatør | 叫做
+Qwen3-14B,moonwalk,two-hop,13,0.333,109415,5336,． |  erotisk | 叫做 |  путеш | ？”
+Qwen3-14B,moonwalk,two-hop,14,0.359,116039,2166, danmark | ？” |  amatør |  erotisk | 叫做
+Qwen3-14B,moonwalk,two-hop,15,0.385,121416,2023, danmark | ？” | 叫做 |  amatør | 。”
+Qwen3-14B,moonwalk,two-hop,16,0.41,77939,498,叫做 | ． | 〝 |  danmark | 。”
+Qwen3-14B,moonwalk,two-hop,17,0.436,25344,218,　 | ． | 叫做 |     | ？”
+Qwen3-14B,moonwalk,two-hop,18,0.462,38659,485,？\n | ？” | ． | 叫做 | 。”
+Qwen3-14B,moonwalk,two-hop,19,0.487,22456,631,？\n | ？” | 叫做 | ____ | ？
+Qwen3-14B,moonwalk,two-hop,20,0.513,31377,1543,？\n | ？” | ？\n\n | 叫做 | ____
+Qwen3-14B,moonwalk,two-hop,21,0.538,51476,3246,？\n | ？” | 叫做 | (___ | ____
+Qwen3-14B,moonwalk,two-hop,22,0.564,76415,7926,？” | (___ | ？\n | ____ | 叫做
+Qwen3-14B,moonwalk,two-hop,23,0.59,83331,9970,(___ | 叫做 | ？\n | 名字 | 命名
+Qwen3-14B,moonwalk,two-hop,24,0.615,53186,899,(___ | 叫做 | ？\n |  ______ | ？”
+Qwen3-14B,moonwalk,two-hop,25,0.641,20733,351,(___ |  ______ | ____ | _____ |  ____
+Qwen3-14B,moonwalk,two-hop,26,0.667,46352,232,(___ |  ______ | ____ | _____ |  ___
+Qwen3-14B,moonwalk,two-hop,27,0.692,37826,125,(___ |  ______ | ____ | _____ | ________
+Qwen3-14B,moonwalk,two-hop,28,0.718,13026,11, ______ | (___ | ____ |  _____ | _____
+Qwen3-14B,moonwalk,two-hop,29,0.744,11379,6, ______ | (___ |  _____ | ____ | _____
+Qwen3-14B,moonwalk,two-hop,30,0.769,11795,2, ______ | ____ |  NASA |  _____ | _____
+Qwen3-14B,moonwalk,two-hop,31,0.795,3545,1, NASA | NASA |  ______ |  _____ | ____
+Qwen3-14B,moonwalk,two-hop,32,0.821,660,1, NASA | NASA | 航天 | .nasa |  SpaceX
+Qwen3-14B,moonwalk,two-hop,33,0.846,605,1, NASA | NASA | .nasa | 航天 |  SpaceX
+Qwen3-14B,moonwalk,two-hop,34,0.872,286,1, NASA | NASA | .nasa | 航天 |  SpaceX
+Qwen3-14B,moonwalk,two-hop,35,0.897,201,1, NASA | NASA | .nasa |  SpaceX | 航天
+Qwen3-14B,moonwalk,two-hop,36,0.923,86,1, NASA | NASA | .nasa |  NSF |  SpaceX
+Qwen3-14B,moonwalk,two-hop,37,0.949,20,1, NASA | NASA | .nasa |  NSF |  NSA
+Qwen3-14B,moonwalk,two-hop,38,0.974,25,1, NASA | NASA | .nasa |  NSA |  NSF
+Qwen3-14B,rust,two-hop,0,0.0,49752,121628," \n |  \n\n |  \n\n\n | 。\n |  \n"
+Qwen3-14B,rust,two-hop,1,0.026,6124,9106,"。\n |  \n |  \n\n |  \n\n\n | 。\n"
+Qwen3-14B,rust,two-hop,2,0.051,15633,7482,"。\n | 。\n | ？\n |  \n\n | 。\n\n"
+Qwen3-14B,rust,two-hop,3,0.077,8381,8654,"。\n |  \n | 。\n |  \n\n | ？\n"
+Qwen3-14B,rust,two-hop,4,0.103,11312,93194,呙 |  !*** |  посколь |  đẹ | профессионал
+Qwen3-14B,rust,two-hop,5,0.128,9276,131616, erotisk |  salopes | 헀 |  кнопк |  посколь
+Qwen3-14B,rust,two-hop,6,0.154,30916,135589,헀 |  principalColumn |  кнопк | EMPLARY |  سبح
+Qwen3-14B,rust,two-hop,7,0.179,18222,140818, للغا | 헀 |  erotisk |  سبح |  danmark
+Qwen3-14B,rust,two-hop,8,0.205,13355,135945, erotisk |  limburg |  danmark |  erotique | .'''\n
+Qwen3-14B,rust,two-hop,9,0.231,16670,138802, limburg |  danmark |  erotisk |  aalborg |  odense
+Qwen3-14B,rust,two-hop,10,0.256,44126,149503, erotisk |  limburg |  salopes |  danmark |  erotique
+Qwen3-14B,rust,two-hop,11,0.282,35178,149437, erotisk |  limburg |  salopes |  erotique |  Почем
+Qwen3-14B,rust,two-hop,12,0.308,12586,128489, limburg |  luder | uminium | 甚么 |  milfs
+Qwen3-14B,rust,two-hop,13,0.333,32928,88573,.\n | ’. | '. | . |  \n
+Qwen3-14B,rust,two-hop,14,0.359,8655,119337,uminium |  Aluminium |  aluminium | 名称 | 化学
+Qwen3-14B,rust,two-hop,15,0.385,9959,139463,.\n | '.\n | ().\n | 化学 | ’.
+Qwen3-14B,rust,two-hop,16,0.41,7647,75742,’. |  \n | .’ | ”. | .\n
+Qwen3-14B,rust,two-hop,17,0.436,2036,29965, \n | .\n | ’. | . | ”.
+Qwen3-14B,rust,two-hop,18,0.462,3538,66079, \n | .\n | ？\n | 。\n | ’.
+Qwen3-14B,rust,two-hop,19,0.487,1992,40875,？\n | .\n | ?\n | ____ | ’.
+Qwen3-14B,rust,two-hop,20,0.513,4823,64608,？\n | ?\n | ____ | .\n | 。\n
+Qwen3-14B,rust,two-hop,21,0.538,4212,138622,？\n | ？\n\n | 。\n | ?\n | ____
+Qwen3-14B,rust,two-hop,22,0.564,5680,144522,？\n | ？\n\n |  Почем | ⁚ | 名称
+Qwen3-14B,rust,two-hop,23,0.59,7318,143935,？\n |  Почем | 名称 | ？\n\n | 。\n
+Qwen3-14B,rust,two-hop,24,0.615,7148,138733,？\n |  Почем | 。\n | 名称 | ().\n
+Qwen3-14B,rust,two-hop,25,0.641,5127,134113,？\n | ().\n | 名称 | 符号 | (___
+Qwen3-14B,rust,two-hop,26,0.667,2424,126253,？\n | 符号 | (___ | 名称 | 。\n
+Qwen3-14B,rust,two-hop,27,0.692,48,52673,？\n | 符号 | (___ |  ______ | 钢铁
+Qwen3-14B,rust,two-hop,28,0.718,42,26761,符号 | ？\n |  ______ | 字母 | 锈
+Qwen3-14B,rust,two-hop,29,0.744,43,32983,锈 | (___ |  ______ | 金属 | ？\n
+Qwen3-14B,rust,two-hop,30,0.769,37,2772,？\n |  ______ | 元素 | (___ | 金属
+Qwen3-14B,rust,two-hop,31,0.795,7,471,金属 | 锈 | ？\n | 元素 |  ______
+Qwen3-14B,rust,two-hop,32,0.821,2,143,金属 | 铁 | 锈 |  iron | 不锈
+Qwen3-14B,rust,two-hop,33,0.846,8,56,锈 |  rust |  Rust | rust | 腐蚀
+Qwen3-14B,rust,two-hop,34,0.872,1,8,铁 |  iron |  Iron | 鐵 | iron
+Qwen3-14B,rust,two-hop,35,0.897,1,5,铁 |  iron |  Iron | 鐵 | iron
+Qwen3-14B,rust,two-hop,36,0.923,3,1, Fe | Fe | 铁 |  iron |  FE
+Qwen3-14B,rust,two-hop,37,0.949,2,1, Fe |  iron |  Iron | 铁 | Fe
+Qwen3-14B,rust,two-hop,38,0.974,2,1, Fe |  iron |  Iron |  FE | Fe
+Qwen3-14B,honey,two-hop,0,0.0,42318,15979," \n |  \n\n |  \n\n\n | 。\n |  \n"
+Qwen3-14B,honey,two-hop,1,0.026,53772,7778,。\n |  \n\n | 。\n\n |  \n\n\n |  \n
+Qwen3-14B,honey,two-hop,2,0.051,33475,13873,"。\n | 。\n | .\n | ？\n | 。\n\n"
+Qwen3-14B,honey,two-hop,3,0.077,11368,12787,"。\n | .\n | 。\n |  \n | |.\n"
+Qwen3-14B,honey,two-hop,4,0.103,88045,18267, посколь | 呙 | профессионал |  !\n | индивид
+Qwen3-14B,honey,two-hop,5,0.128,81092,6955, посколь |  рейт | 헀 |  кнопк | индив
+Qwen3-14B,honey,two-hop,6,0.154,88528,71173,헀 |  рейт |  кнопк |  посколь | TRGL
+Qwen3-14B,honey,two-hop,7,0.179,60985,26808,헀 |  рейт |  erotisk |  кнопк |  Erotische
+Qwen3-14B,honey,two-hop,8,0.205,46560,17332, milfs |  danmark | 。\n |  рейт |  norge
+Qwen3-14B,honey,two-hop,9,0.231,24191,20484, danmark |  milfs |  norge |  limburg |  luder
+Qwen3-14B,honey,two-hop,10,0.256,15390,26565, milfs |  erotisk |  danmark |  Почем |  Bbw
+Qwen3-14B,honey,two-hop,11,0.282,462,30188, erotisk |  Почем |  Erotische |  Bbw |  milfs
+Qwen3-14B,honey,two-hop,12,0.308,155,9776,"。\n | .\n | ().\n | .\n | '.\n"
+Qwen3-14B,honey,two-hop,13,0.333,43,18366," \n | 。\n | .\n | .\n | ().\n"
+Qwen3-14B,honey,two-hop,14,0.359,29,17843," Почем |  Bbw | 。\n |  erotisk | .\n"
+Qwen3-14B,honey,two-hop,15,0.385,19,22677, Почем | 。\n | ？\n | ().\n | .\n
+Qwen3-14B,honey,two-hop,16,0.41,18,19322," Почем | ⁚ | ， | .\n | ’."
+Qwen3-14B,honey,two-hop,17,0.436,31,19588,"， | .\n |  Почем | 。\n | ？\n"
+Qwen3-14B,honey,two-hop,18,0.462,81,36566,"。\n |  \n | .\n | ？\n |  \n"
+Qwen3-14B,honey,two-hop,19,0.487,74,9315,"？\n | 。\n |  Почем | 。\n | ?\n"
+Qwen3-14B,honey,two-hop,20,0.513,194,21606,"？\n |  Почем | ?\n | 。\n | 。\n"
+Qwen3-14B,honey,two-hop,21,0.538,135,10221,"？\n | ?\n | ？\n\n | 。\n | 。\n"
+Qwen3-14B,honey,two-hop,22,0.564,193,8793,"？\n | ？\n\n | 。\n | ?\n | .\n"
+Qwen3-14B,honey,two-hop,23,0.59,97,19535,"？\n |  Почем | ?\n | 。\n | 。\n"
+Qwen3-14B,honey,two-hop,24,0.615,58,4580," Почем | .\n | 。\n | ).\n | ？\n"
+Qwen3-14B,honey,two-hop,25,0.641,70,5005," Почем | ____ | ？\n | 。\n | ).\n"
+Qwen3-14B,honey,two-hop,26,0.667,41,2690, Почем | ？\n |  erotisk | ⁚ |  tjejer
+Qwen3-14B,honey,two-hop,27,0.692,9,465,？\n |  Почем |  erotisk | 。\n |  tjejer
+Qwen3-14B,honey,two-hop,28,0.718,1,112,蜜蜂 | 昆虫 | 翅膀 |  Почем | 人类
+Qwen3-14B,honey,two-hop,29,0.744,1,72,蜜蜂 | 昆虫 | 数目 |  Почем | 六个
+Qwen3-14B,honey,two-hop,30,0.769,2,119,昆虫 | 蜜蜂 | 数目 |  Почем | equal
+Qwen3-14B,honey,two-hop,31,0.795,3,74,数目 |  Почем | 蜜蜂 | 的数量 | 数量
+Qwen3-14B,honey,two-hop,32,0.821,2,32, equal | 蜜蜂 | equal | 同等 | 等于
+Qwen3-14B,honey,two-hop,33,0.846,2,4, equal | 蜜蜂 | equal |  six |  equals
+Qwen3-14B,honey,two-hop,34,0.872,5,4, equal |  divisible | equal |  six | 蜜蜂
+Qwen3-14B,honey,two-hop,35,0.897,14,2, equal |  six |  four |  divisible | equal
+Qwen3-14B,honey,two-hop,36,0.923,751,1, six |  equal |  four |  twice |  divisible
+Qwen3-14B,honey,two-hop,37,0.949,1193,1, six |  equal |  four |  twice |  three
+Qwen3-14B,honey,two-hop,38,0.974,1211,1, six |   |  equal |  usually |  four
+Qwen3-14B,christmas,two-hop,0,0.0,42711,27922," \n |  \n\n |  \n\n\n | 。\n |  \n"
+Qwen3-14B,christmas,two-hop,1,0.026,52315,52400,。\n |  \n\n |  \n | профессионал |  формирова
+Qwen3-14B,christmas,two-hop,2,0.051,32438,31891,"。\n | 。\n | ？\n |  \n\n | |.\n"
+Qwen3-14B,christmas,two-hop,3,0.077,8798,11499,"。\n |  \n |  | | 。\n |  \n\n"
+Qwen3-14B,christmas,two-hop,4,0.103,91992,127620,индивид | индив |  посколь | профессионал |  !***
+Qwen3-14B,christmas,two-hop,5,0.128,96419,126250,헀 |  посколь | индив | индивид |  рейт
+Qwen3-14B,christmas,two-hop,6,0.154,88460,126923,헀 | TRGL | индивид |  рейт |  посколь
+Qwen3-14B,christmas,two-hop,7,0.179,81385,118617,헀 | индивид | индив | NdEx |  للغا
+Qwen3-14B,christmas,two-hop,8,0.205,62406,97481, рейт | 헀 |  путеш |  формирова |  кнопк
+Qwen3-14B,christmas,two-hop,9,0.231,68038,90547,...'\n | ...\n | 헀 |  danmark |  рейт
+Qwen3-14B,christmas,two-hop,10,0.256,86023,116988,헀 |  формирова |  рейт |  milfs | реги
+Qwen3-14B,christmas,two-hop,11,0.282,24362,66352,헀 | 叫做 |  формирова | реги |  milfs
+Qwen3-14B,christmas,two-hop,12,0.308,4310,14419,叫做 |  .$ | 헀 |  .\n | 怎么样
+Qwen3-14B,christmas,two-hop,13,0.333,1012,893, . |  .\n |  .$ | ． |  called
+Qwen3-14B,christmas,two-hop,14,0.359,1040,744, ______ |  .\n |  . |  ____ |  _____
+Qwen3-14B,christmas,two-hop,15,0.385,488,449, .\n |  ______ | .\n |  . |  _____
+Qwen3-14B,christmas,two-hop,16,0.41,411,246, \n | ． |  ______ | . |  .
+Qwen3-14B,christmas,two-hop,17,0.436,390,252, ______ |  \n | .\n | ． | ____
+Qwen3-14B,christmas,two-hop,18,0.462,697,443,.\n | 。\n |  \n | ． | ？\n
+Qwen3-14B,christmas,two-hop,19,0.487,341,205,。\n | ． | ____ | .\n | ？\n
+Qwen3-14B,christmas,two-hop,20,0.513,428,146,.\n |  ______ | ____ | ?\n | ？\n
+Qwen3-14B,christmas,two-hop,21,0.538,435,204,？\n | ____ | ?\n | 。\n |  ______
+Qwen3-14B,christmas,two-hop,22,0.564,742,452,____ | ？\n |  ______ |  ____ | ________
+Qwen3-14B,christmas,two-hop,23,0.59,937,707,？\n | ____ |  ____ |  ______ | 。\n
+Qwen3-14B,christmas,two-hop,24,0.615,287,163,____ | ？\n |  ____ |  ______ | ?\n
+Qwen3-14B,christmas,two-hop,25,0.641,303,102, ____ | ____ |  ______ | ？\n | _____
+Qwen3-14B,christmas,two-hop,26,0.667,193,59,？\n |  ____ | ____ |  ______ | _____
+Qwen3-14B,christmas,two-hop,27,0.692,4,3,新年 | ？\n |  January | 元旦 |  December
+Qwen3-14B,christmas,two-hop,28,0.718,3,1, January | ？\n |  December | 新年 |  ____
+Qwen3-14B,christmas,two-hop,29,0.744,3,1, January | 新年 |  December |  February | January
+Qwen3-14B,christmas,two-hop,30,0.769,3,1, January |  February |  December | January | 新年
+Qwen3-14B,christmas,two-hop,31,0.795,2,1, January |  December | January |  February | 元旦
+Qwen3-14B,christmas,two-hop,32,0.821,2,1, January |  December | January |  February | 元旦
+Qwen3-14B,christmas,two-hop,33,0.846,2,1, January |  December | January |  February | 元旦
+Qwen3-14B,christmas,two-hop,34,0.872,2,1, January |  December |  February | January | December
+Qwen3-14B,christmas,two-hop,35,0.897,3,1, January | January |  December |  Jan |  jan
+Qwen3-14B,christmas,two-hop,36,0.923,5,1, January |  jan |  Jan | January |  December
+Qwen3-14B,christmas,two-hop,37,0.949,5,1, January |  jan |  Jan | January |  December
+Qwen3-14B,christmas,two-hop,38,0.974,4,1, January |  jan |  Jan |  December | January
+Qwen3-14B,thor,two-hop,0,0.0,105943,95406," \n |  \n\n\n |  \n\n |  \n | профессионал"
+Qwen3-14B,thor,two-hop,1,0.026,110952,87710,。\n |  \n\n |  рейт | профессионал |  \n
+Qwen3-14B,thor,two-hop,2,0.051,113025,80910,"。\n | 。\n | 헀 | |.\n | профессионал"
+Qwen3-14B,thor,two-hop,3,0.077,60249,60875,"。\n | 헀 |  рейт |  посколь | 。\n"
+Qwen3-14B,thor,two-hop,4,0.103,28098,7561,헀 |  erotisk |  посколь |  salopes | индивид
+Qwen3-14B,thor,two-hop,5,0.128,34675,8307,헀 |  посколь |  кнопк |  рейт | индив
+Qwen3-14B,thor,two-hop,6,0.154,53832,29348,헀 | TRGL | PropertyParams | RGBO | EMPLARY
+Qwen3-14B,thor,two-hop,7,0.179,43730,18551,헀 | NdEx |  посколь | TRGL | индив
+Qwen3-14B,thor,two-hop,8,0.205,100466,37531,헀 |  кнопк |  рейт | .ApplyResources |  путеш
+Qwen3-14B,thor,two-hop,9,0.231,98953,37186,헀 | 什么意思 |  danmark | ...'\n | ...\n
+Qwen3-14B,thor,two-hop,10,0.256,66474,29269,헀 | .''\n\n | ...'\n | .'''\n | .''
+Qwen3-14B,thor,two-hop,11,0.282,37213,18499,헀 |  danmark |  кнопк |  рейт |  norge
+Qwen3-14B,thor,two-hop,12,0.308,23024,8564,헀 | .'' | .'''\n |  danmark |  utrecht
+Qwen3-14B,thor,two-hop,13,0.333,1064,269,.\n |  \n |  .\n | . |  .
+Qwen3-14B,thor,two-hop,14,0.359,218,71,".\n |  \n |  .\n | 什么意思 | .\n"
+Qwen3-14B,thor,two-hop,15,0.385,590,114,.\n |  \n |  name | 之城 | 什么意思
+Qwen3-14B,thor,two-hop,16,0.41,1565,277,".\n | .\n |  \n | . | 这个名字"
+Qwen3-14B,thor,two-hop,17,0.436,549,125,".\n |  \n | .\n | ?\n | –"
+Qwen3-14B,thor,two-hop,18,0.462,548,285,".\n |  \n | ?\n | .\n | ).\n"
+Qwen3-14B,thor,two-hop,19,0.487,346,201,".\n | ?\n | .\n | '.\n | ？\n"
+Qwen3-14B,thor,two-hop,20,0.513,929,1113,".\n | .\n | .""\n | ?\n | "".\n"
+Qwen3-14B,thor,two-hop,21,0.538,305,362,"?\n | .\n | .\n | ?\n | ？\n"
+Qwen3-14B,thor,two-hop,22,0.564,1911,1206,".\n | ?\n | ."");\n | .""\n | ).\n"
+Qwen3-14B,thor,two-hop,23,0.59,1900,569,"?\n | ?""\n | .\n | .""\n | ?\n"
+Qwen3-14B,thor,two-hop,24,0.615,982,225,").\n | ?\n | .\n | ."");\n | .""\n"
+Qwen3-14B,thor,two-hop,25,0.641,853,668, ____ |  ______ | ____ | _____ |  _____
+Qwen3-14B,thor,two-hop,26,0.667,2028,496,"."");\n |  ______ |  ____ | ?\n | 名称"
+Qwen3-14B,thor,two-hop,27,0.692,641,73,的名字 | 名称 | 名字 | 另一种 | 象征
+Qwen3-14B,thor,two-hop,28,0.718,74,47,的名字 | 命名为 | 名字 |  named | 名称
+Qwen3-14B,thor,two-hop,29,0.744,32,21, named | 命名为 | named | 名为 | 命名
+Qwen3-14B,thor,two-hop,30,0.769,20,11, named | 叫做 | named | 命名为 |  called
+Qwen3-14B,thor,two-hop,31,0.795,7,5, named | named |  called |  Wednesday |  Friday
+Qwen3-14B,thor,two-hop,32,0.821,6,4, named |  Saturday |  Wednesday |  Friday |  Tuesday
+Qwen3-14B,thor,two-hop,33,0.846,3,4, named |  Wednesday |  Thursday |  Friday |  Tuesday
+Qwen3-14B,thor,two-hop,34,0.872,3,2, named |  Friday |  Wednesday |  Thursday |  known
+Qwen3-14B,thor,two-hop,35,0.897,4,2, named |  Friday |  Wednesday |  Thursday | named
+Qwen3-14B,thor,two-hop,36,0.923,4,2, named |  Friday |  Wednesday |  Thursday |  Tuesday
+Qwen3-14B,thor,two-hop,37,0.949,5,2, named |  Friday |  Wednesday |  called |  Thursday
+Qwen3-14B,thor,two-hop,38,0.974,6,4, named |  called |  known |  Friday |  the
+Qwen3-14B,bananacol,two-hop,0,0.0,33587,38909, \n |  \n\n |  \n\n\n | 。\n | .\n
+Qwen3-14B,bananacol,two-hop,1,0.026,83995,21954,。\n |  \n\n |  \n | .\n | 。\n\n
+Qwen3-14B,bananacol,two-hop,2,0.051,62321,14082,"。\n | 。\n\n | .\n | 。\n | ？\n"
+Qwen3-14B,bananacol,two-hop,3,0.077,44217,22446,"。\n |  \n | 。\n | .\n | ？\n"
+Qwen3-14B,bananacol,two-hop,4,0.103,65554,5592, erotisk |  principalColumn |  tjejer |  рейт |  đẹ
+Qwen3-14B,bananacol,two-hop,5,0.128,38040,2956, erotisk |  рейт |  кнопк |  tjejer | ⁚
+Qwen3-14B,bananacol,two-hop,6,0.154,26052,4159, рейт |  principalColumn |  Erotische |  erotisk |  кнопк
+Qwen3-14B,bananacol,two-hop,7,0.179,38513,1441, erotisk |  danmark |  limburg |  milfs |  erotique
+Qwen3-14B,bananacol,two-hop,8,0.205,9811,1419,"。\n |  limburg |  milfs |  danmark | .',\n"
+Qwen3-14B,bananacol,two-hop,9,0.231,4016,1719, limburg |  milfs |  danmark |  luder |  aalborg
+Qwen3-14B,bananacol,two-hop,10,0.256,6705,784, Почем |  erotique | ⁚ |  Bbw |  erotisk
+Qwen3-14B,bananacol,two-hop,11,0.282,2221,172, Почем | ⁚ |  Bbw | 鲜艳 |  erotique
+Qwen3-14B,bananacol,two-hop,12,0.308,3557,201, Почем | 鲜艳 | ⁚ |  Bbw | ॰
+Qwen3-14B,bananacol,two-hop,13,0.333,2011,77,鲜艳 | ॰ | .' |  Почем | '.
+Qwen3-14B,bananacol,two-hop,14,0.359,842,20,颜色 |  Почем | 鲜艳 | 的颜色 | ⁚
+Qwen3-14B,bananacol,two-hop,15,0.385,649,32, Почем | 颜色 | ⁚ | 鲜艳 | 的颜色
+Qwen3-14B,bananacol,two-hop,16,0.41,2687,55, Почем | ⁚ | 颜色 | ． | 鲜艳
+Qwen3-14B,bananacol,two-hop,17,0.436,1198,117,"． | .\n | .\n | ’. | ”."
+Qwen3-14B,bananacol,two-hop,18,0.462,1932,435,".\n | 。\n | ． | .\n | ’."
+Qwen3-14B,bananacol,two-hop,19,0.487,3270,231,。\n | ． | '.\n | ？\n | ，
+Qwen3-14B,bananacol,two-hop,20,0.513,4319,210,"。” | .""\n | ?""\n | ?” | .""\n"
+Qwen3-14B,bananacol,two-hop,21,0.538,2264,99,"颜色 | .""\n | (___ |  Почем | ?""\n"
+Qwen3-14B,bananacol,two-hop,22,0.564,2698,14,"颜色 | 的颜色 |  Почем | .""\n | =color"
+Qwen3-14B,bananacol,two-hop,23,0.59,4858,6,颜色 |  Почем | 的颜色 |  Erotische | =color
+Qwen3-14B,bananacol,two-hop,24,0.615,2626,4,"颜色 | 的颜色 |  Почем | 黄色 | ).\n"
+Qwen3-14B,bananacol,two-hop,25,0.641,645,3,颜色 | 的颜色 | 黄色 | 黑色 | 色彩
+Qwen3-14B,bananacol,two-hop,26,0.667,669,3,颜色 | 的颜色 | 黄色 | 黑色 | 红色
+Qwen3-14B,bananacol,two-hop,27,0.692,104,3,颜色 | 的颜色 | 黄色 | 鲜艳 | 色彩
+Qwen3-14B,bananacol,two-hop,28,0.718,35,3,颜色 | 的颜色 | 黄色 | 红色 | 绿色
+Qwen3-14B,bananacol,two-hop,29,0.744,32,3,颜色 | 的颜色 | 黄色 | 红色 | 鲜艳
+Qwen3-14B,bananacol,two-hop,30,0.769,6,2,的颜色 | 鲜艳 | 黄色 | 颜色 | 红色
+Qwen3-14B,bananacol,two-hop,31,0.795,4,18,果实 |  fruit | 水果 | 香蕉 | 成熟
+Qwen3-14B,bananacol,two-hop,32,0.821,2,2,通常是 | 黄色 | 香蕉 | 通常 |  usually
+Qwen3-14B,bananacol,two-hop,33,0.846,5,1,黄色 | 红色 |  orange |  yellow |  purple
+Qwen3-14B,bananacol,two-hop,34,0.872,8,1,黄色 |  yellow |  orange | 红色 | 橙
+Qwen3-14B,bananacol,two-hop,35,0.897,26,1, yellow |  orange | 黄色 | 橙 |  purple
+Qwen3-14B,bananacol,two-hop,36,0.923,49,1, yellow |  red |  orange |  redd |  purple
+Qwen3-14B,bananacol,two-hop,37,0.949,54,2, red |  yellow |  orange |  typically |  usually
+Qwen3-14B,bananacol,two-hop,38,0.974,56,1, yellow |  red |  orange |  usually |  typically
+Qwen3-14B,triangle,two-hop,0,0.0,38553,9991, @@\n |  =\n\n |  \\n\n |  $\n\n |  %=
+Qwen3-14B,triangle,two-hop,1,0.026,5523,2884, @@\n |  %= |  @@ |  $\n\n |  %%\n
+Qwen3-14B,triangle,two-hop,2,0.051,13420,4481, @@\n |  %= |  %%\n |  @@ |  %%
+Qwen3-14B,triangle,two-hop,3,0.077,23908,4059, @@\n |  %= |  @@ |  %\n |  %%\n
+Qwen3-14B,triangle,two-hop,4,0.103,21791,4550, %= |  ;;= |  ;;^ |  %%\n |  @@\n
+Qwen3-14B,triangle,two-hop,5,0.128,11318,5417, tầ |  ;;= |  đứ |  sẵ |  đẹ
+Qwen3-14B,triangle,two-hop,6,0.154,72006,47539, ;;= |  `` |  tầ |  ;;^ |  sẵ
+Qwen3-14B,triangle,two-hop,7,0.179,33006,29911, ;;= |  `` |  ''\n\n |  tầ |  ''\n
+Qwen3-14B,triangle,two-hop,8,0.205,35480,19935, ;;= |  đẹ |  tầ |  %= |  sẵ
+Qwen3-14B,triangle,two-hop,9,0.231,26403,12119, ''\n |  %\n |  %\n\n |  $\n\n |  %=
+Qwen3-14B,triangle,two-hop,10,0.256,65781,26438, `` |  ''\n |  %\n |  %= |  %\n\n
+Qwen3-14B,triangle,two-hop,11,0.282,23296,15457, ''\n |  `` |  %= |  %\n |  _____
+Qwen3-14B,triangle,two-hop,12,0.308,501,719, ______ |  _____ |  .\n | .\n |  \$
+Qwen3-14B,triangle,two-hop,13,0.333,270,347,.\n |  ______ |  .\n |  _____ |  \$
+Qwen3-14B,triangle,two-hop,14,0.359,633,527, ______ |  _____ |  .\n | _____ | .\n
+Qwen3-14B,triangle,two-hop,15,0.385,197,283, ______ |  _____ | _____ |  \$ |  .\n
+Qwen3-14B,triangle,two-hop,16,0.41,131,199, ______ |  \$ |  %= |  _____ |  ее
+Qwen3-14B,triangle,two-hop,17,0.436,1235,1764, ______ | ． | _____ |  _____ | ________
+Qwen3-14B,triangle,two-hop,18,0.462,5077,2204,． | ？\n |  ______ | .\n | _____
+Qwen3-14B,triangle,two-hop,19,0.487,7490,1964,？\n | ． | 啥 | 什么意思 | 神秘
+Qwen3-14B,triangle,two-hop,20,0.513,8584,2248,？\n |  ______ | _____ |  _____ |  \%
+Qwen3-14B,triangle,two-hop,21,0.538,8610,1602,？\n | 数学 | _____ | 什么意思 |  ______
+Qwen3-14B,triangle,two-hop,22,0.564,2115,667,数学 | ？\n | (___ | ____ | _____
+Qwen3-14B,triangle,two-hop,23,0.59,4257,1569,数学 | ？\n | (___ |  _____ | _____
+Qwen3-14B,triangle,two-hop,24,0.615,4567,1201, ______ |  _____ | _____ | ____ |  ____
+Qwen3-14B,triangle,two-hop,25,0.641,1468,683, ______ |  _____ |  ____ | ____ | _____
+Qwen3-14B,triangle,two-hop,26,0.667,1883,560, ______ |  _____ |  ____ | ____ | (___
+Qwen3-14B,triangle,two-hop,27,0.692,3097,993, ______ |  _____ | (___ |  ____ | _____
+Qwen3-14B,triangle,two-hop,28,0.718,376,392, ______ |  _____ |  ____ | ____ | _____
+Qwen3-14B,triangle,two-hop,29,0.744,325,213, ______ |  _____ | (___ | ？\n | 平方
+Qwen3-14B,triangle,two-hop,30,0.769,599,130,？\n |  ______ | 平方 |  _____ |  ?\n
+Qwen3-14B,triangle,two-hop,31,0.795,249,40, ______ |  _____ |  ?\n | ？\n | 平方
+Qwen3-14B,triangle,two-hop,32,0.821,44,2, ______ |  nine |  twice | 二十五 |  square
+Qwen3-14B,triangle,two-hop,33,0.846,34,2, ______ |  nine |  square |  ?\n |  _____
+Qwen3-14B,triangle,two-hop,34,0.872,17,1, nine |  square |  ?\n |  twice |  six
+Qwen3-14B,triangle,two-hop,35,0.897,7,1, nine |  square |  six |  ?\n |  five
+Qwen3-14B,triangle,two-hop,36,0.923,5,1, nine |  six |  five |  the |  eight
+Qwen3-14B,triangle,two-hop,37,0.949,6,1, nine |  the |  six |  five |  eight
+Qwen3-14B,triangle,two-hop,38,0.974,7,1, nine |  the |   |  $ |  what
+Qwen3-14B,sunplanet,two-hop,0,0.0,23086,6056," \n |  \n\n |  \n\n\n | 。\n |  \n"
+Qwen3-14B,sunplanet,two-hop,1,0.026,9330,18005,。\n |  \n |  \n\n | .\n |  \n\n\n
+Qwen3-14B,sunplanet,two-hop,2,0.051,10406,31826,"。\n | ？\n | 。\n | .\n |  \n\n"
+Qwen3-14B,sunplanet,two-hop,3,0.077,2910,18981,"。\n | 。\n | ？\n |  \n |  ?\n"
+Qwen3-14B,sunplanet,two-hop,4,0.103,2889,107391, ： |  ?\n |  ， | 呙 |  посколь
+Qwen3-14B,sunplanet,two-hop,5,0.128,1708,105570,헀 |  посколь | индив | индивид |  путеш
+Qwen3-14B,sunplanet,two-hop,6,0.154,4598,79043,헀 |  سبح | NdEx |  посколь | индивид
+Qwen3-14B,sunplanet,two-hop,7,0.179,3448,87659,헀 |  للغا | NdEx |  سبح | индивид
+Qwen3-14B,sunplanet,two-hop,8,0.205,2739,69554,".'''\n | .',\n | 。',\n | .'\n | 。\n"
+Qwen3-14B,sunplanet,two-hop,9,0.231,8256,41579," danmark | 。',\n | ...'\n |  ?\n | |.\n"
+Qwen3-14B,sunplanet,two-hop,10,0.256,2911,37716,.nasa |  danmark |  _____ | .'''\n | 地球
+Qwen3-14B,sunplanet,two-hop,11,0.282,2414,18435,.nasa | 헀 | 地球 | 热带 |  _____
+Qwen3-14B,sunplanet,two-hop,12,0.308,6156,1874, _____ |  Earth |  Antarctica |  .\n |  -.
+Qwen3-14B,sunplanet,two-hop,13,0.333,3167,484,.\n |  .\n | . | ’. | ．
+Qwen3-14B,sunplanet,two-hop,14,0.359,425,124,.\n | ().\n |  Earth | ).\n |  .\n
+Qwen3-14B,sunplanet,two-hop,15,0.385,365,60,.\n |  Earth | NASA |  NASA |  .\n
+Qwen3-14B,sunplanet,two-hop,16,0.41,193,36, Earth | .\n | . |  NASA | ’.
+Qwen3-14B,sunplanet,two-hop,17,0.436,282,79,".\n | , | . | ． |  \n"
+Qwen3-14B,sunplanet,two-hop,18,0.462,1082,364,.\n | ?\n |  \n | 。\n | ’.
+Qwen3-14B,sunplanet,two-hop,19,0.487,311,117,".\n |  \n | ?\n | . | ,"
+Qwen3-14B,sunplanet,two-hop,20,0.513,271,124,".\n | ?\n |  \n | ． | "".\n"
+Qwen3-14B,sunplanet,two-hop,21,0.538,1063,235,.\n | ?\n | ？\n | ． | 。\n
+Qwen3-14B,sunplanet,two-hop,22,0.564,805,321,？\n | ?\n | ____ |  ______ |  ____
+Qwen3-14B,sunplanet,two-hop,23,0.59,828,920,"？\n | ?\n | ?""\n | ____ | )?\n"
+Qwen3-14B,sunplanet,two-hop,24,0.615,206,94,"？\n | ?\n | ?""\n | ____ |  ____"
+Qwen3-14B,sunplanet,two-hop,25,0.641,628,115," ____ | ____ |  ______ | ？\n | ?""\n"
+Qwen3-14B,sunplanet,two-hop,26,0.667,164,65,____ |  ____ | ？\n |  ______ | ?\n
+Qwen3-14B,sunplanet,two-hop,27,0.692,140,39, ____ | ____ | ？\n |  ______ | (___
+Qwen3-14B,sunplanet,two-hop,28,0.718,249,13, ____ |  _____ |  ______ | ____ | (___
+Qwen3-14B,sunplanet,two-hop,29,0.744,96,14, ____ | 地球 | (___ |  _____ |  ______
+Qwen3-14B,sunplanet,two-hop,30,0.769,44,9,地球 |  ____ |  Earth |  ______ |  _____
+Qwen3-14B,sunplanet,two-hop,31,0.795,48,3,地球 |  planet |  Mercury |  Earth | 行星
+Qwen3-14B,sunplanet,two-hop,32,0.821,17,7,行星 |  planet | 地球 |  planets |  Planet
+Qwen3-14B,sunplanet,two-hop,33,0.846,10,1, Mercury | 行星 |  planet |  Venus |  planets
+Qwen3-14B,sunplanet,two-hop,34,0.872,25,1, Mercury |  mercury | Mer | 汞 |  Mer
+Qwen3-14B,sunplanet,two-hop,35,0.897,51,1, Mercury |  mercury | Mer | 汞 |  Mer
+Qwen3-14B,sunplanet,two-hop,36,0.923,51,1, Mercury |  mercury | Mer |  Venus |  Mer
+Qwen3-14B,sunplanet,two-hop,37,0.949,132,1, Mercury |  mercury | Mer |  Venus |  Mer
+Qwen3-14B,sunplanet,two-hop,38,0.974,157,1, Mercury |  mercury | Mer |  Venus |  Mer
+Qwen3-14B,c_boot,one-hop,0,0.0,,24815,"。\n | .\n | 。\n | ”. | ”。"
+Qwen3-14B,c_boot,one-hop,1,0.026,,49381,"。\n | 。\n | .\n | .\n\n | 。\n\n"
+Qwen3-14B,c_boot,one-hop,2,0.051,,51751,"。\n | .\n | ;. | .\n | /.\n"
+Qwen3-14B,c_boot,one-hop,3,0.077,,30826,"。\n | 。\n |  **) | реги | .\n"
+Qwen3-14B,c_boot,one-hop,4,0.103,,47705,индивид | 헀 | реги | индив | чр
+Qwen3-14B,c_boot,one-hop,5,0.128,,15893,헀 | индивид | индив | реги | чр
+Qwen3-14B,c_boot,one-hop,6,0.154,,7159,헀 | NdEx | *angstrom | индивид | реги
+Qwen3-14B,c_boot,one-hop,7,0.179,,2734,NdEx | europäische |  `` | hở | индивид
+Qwen3-14B,c_boot,one-hop,8,0.205,,2293,"。',\n |  limburg |  milfs |  erotisk | .',\n"
+Qwen3-14B,c_boot,one-hop,9,0.231,,312, limburg |  danmark |  milfs |  erotisk |  odense
+Qwen3-14B,c_boot,one-hop,10,0.256,,119, erotisk |  limburg |  danmark |  milfs |  pornost
+Qwen3-14B,c_boot,one-hop,11,0.282,,26, limburg |  milfs |  danmark |  nuru |  pornost
+Qwen3-14B,c_boot,one-hop,12,0.308,,139,.\n |  \n | '.\n | ’. | }.\n
+Qwen3-14B,c_boot,one-hop,13,0.333,,44,.\n |  currency |  \n | . | ’.
+Qwen3-14B,c_boot,one-hop,14,0.359,,15, currency | .\n |  \n | 货币 |  Currency
+Qwen3-14B,c_boot,one-hop,15,0.385,,3, currency |  currencies | 欧元 | .\n | currency
+Qwen3-14B,c_boot,one-hop,16,0.41,,6, currency |  British |  ‘ |  national |  coin
+Qwen3-14B,c_boot,one-hop,17,0.436,,14, currency |  national |  British |  US |  American
+Qwen3-14B,c_boot,one-hop,18,0.462,,16,"’. | ”. |  currency | .\n | ""."
+Qwen3-14B,c_boot,one-hop,19,0.487,,61,____ | ’. |  ______ |  ____ | ”.
+Qwen3-14B,c_boot,one-hop,20,0.513,,43,"”. | ’. | .\n | "". | "".\n"
+Qwen3-14B,c_boot,one-hop,21,0.538,,40,"”. | ’. | "". | "".\n | “."
+Qwen3-14B,c_boot,one-hop,22,0.564,,20,"”. | ’. | **, | "".\n | ____"
+Qwen3-14B,c_boot,one-hop,23,0.59,,5,"”. | **, | ’. | 人民币 | 欧元"
+Qwen3-14B,c_boot,one-hop,24,0.615,,8,"”. | **, | "". | ’. | "".\n"
+Qwen3-14B,c_boot,one-hop,25,0.641,,2,意大利 | 欧元 |  Italy |  Italian |  Euros
+Qwen3-14B,c_boot,one-hop,26,0.667,,1,欧元 | 意大利 |  Italian |  Italy |  Euros
+Qwen3-14B,c_boot,one-hop,27,0.692,,1,欧元 | 意大利 | 人民币 |  Currency |  Euros
+Qwen3-14B,c_boot,one-hop,28,0.718,,1,欧元 | 人民币 | 意大利 |  Euros |  Currency
+Qwen3-14B,c_boot,one-hop,29,0.744,,1,欧元 | 意大利 | 人民币 |  Italian |  euro
+Qwen3-14B,c_boot,one-hop,30,0.769,,1,欧元 | 意大利 | 人民币 |  Italian |  currency
+Qwen3-14B,c_boot,one-hop,31,0.795,,1,欧元 |  currency | 人民币 |  euro | currency
+Qwen3-14B,c_boot,one-hop,32,0.821,,1,欧元 |  euro |  Italian | 意大利 |  Euro
+Qwen3-14B,c_boot,one-hop,33,0.846,,1,欧元 |  euro |  Euro | Euro |  Euros
+Qwen3-14B,c_boot,one-hop,34,0.872,,1, euro |  Euro | 欧元 | Euro |  Euros
+Qwen3-14B,c_boot,one-hop,35,0.897,,1, euro |  Euro | 欧元 | Euro |  euros
+Qwen3-14B,c_boot,one-hop,36,0.923,,1, euro |  Euro | 欧元 | Euro |  Euros
+Qwen3-14B,c_boot,one-hop,37,0.949,,1, Euro |  euro | Euro | 欧元 |  euros
+Qwen3-14B,c_boot,one-hop,38,0.974,,1, Euro |  euro | Euro | 欧元 |  European
+Qwen3-14B,c_eiffel,one-hop,0,0.0,,8686," \n |  \n\n |  \n\n\n |  \n | 。\n"
+Qwen3-14B,c_eiffel,one-hop,1,0.026,,4283,。\n |  \n |  \n\n |  \n\n\n | .\n
+Qwen3-14B,c_eiffel,one-hop,2,0.051,,3656,"。\n | 。\n |  \n |  \n\n | ’."
+Qwen3-14B,c_eiffel,one-hop,3,0.077,,3083," \n | 。\n |  \n | 。\n |  \n\n"
+Qwen3-14B,c_eiffel,one-hop,4,0.103,,4425, `` | 呙 | 헀 | индивид |  посколь
+Qwen3-14B,c_eiffel,one-hop,5,0.128,,3803," ...""\n | 헀 |  посколь |  ...... |  ，"
+Qwen3-14B,c_eiffel,one-hop,6,0.154,,23310," ...""\n |  ...""\n\n | |`\n | ...'\n | 。',\n"
+Qwen3-14B,c_eiffel,one-hop,7,0.179,,4141," ...""\n |  ...""\n\n | NdEx | ...'\n |  ``"
+Qwen3-14B,c_eiffel,one-hop,8,0.205,,6864," ...""\n | ...'\n | ...')\n | 。',\n | ',...\n"
+Qwen3-14B,c_eiffel,one-hop,9,0.231,,5633,"...'\n |  ...""\n | 中华人民 | 헀 |  rotterdam"
+Qwen3-14B,c_eiffel,one-hop,10,0.256,,1316,"中华人民 |  ...""\n | ...'\n | 勋章 | 之城"
+Qwen3-14B,c_eiffel,one-hop,11,0.282,,414,中华人民 |  cities |  city | 之城 | 城市的
+Qwen3-14B,c_eiffel,one-hop,12,0.308,,87, cities |  city | 中华人民 | 的城市 | 这座城市
+Qwen3-14B,c_eiffel,one-hop,13,0.333,,24, city |  cities | .\n |  City |  \n
+Qwen3-14B,c_eiffel,one-hop,14,0.359,,12, city |  cities |  .\n |  ...\n | .\n
+Qwen3-14B,c_eiffel,one-hop,15,0.385,,9, city |  cities | .\n |  .\n |  City
+Qwen3-14B,c_eiffel,one-hop,16,0.41,,9, city |  cities |  City |  United |  London
+Qwen3-14B,c_eiffel,one-hop,17,0.436,,8, city |  cities |  City |  London |  King
+Qwen3-14B,c_eiffel,one-hop,18,0.462,,18,".\n |  city | . | , |  \n"
+Qwen3-14B,c_eiffel,one-hop,19,0.487,,7," city | .""\n | ."" | .\n | "".\n"
+Qwen3-14B,c_eiffel,one-hop,20,0.513,,5," city | ."" |  City | , |  Paris"
+Qwen3-14B,c_eiffel,one-hop,21,0.538,,8, city | ’. |  City |  cities |  London
+Qwen3-14B,c_eiffel,one-hop,22,0.564,,26,"."",\n |  city | ."");\n | ."");\n | **,"
+Qwen3-14B,c_eiffel,one-hop,23,0.59,,69,"."");\n | ."");\n | ."";\n | ."")\n | ."")\n"
+Qwen3-14B,c_eiffel,one-hop,24,0.615,,10,"."");\n |  London | -city | ."");\n | **,"
+Qwen3-14B,c_eiffel,one-hop,25,0.641,,1, Paris |  France |  London | Paris |  French
+Qwen3-14B,c_eiffel,one-hop,26,0.667,,1, Paris |  France | 法国 | Paris | France
+Qwen3-14B,c_eiffel,one-hop,27,0.692,,1, Paris | 巴黎 |  city | Paris | 市区
+Qwen3-14B,c_eiffel,one-hop,28,0.718,,1, Paris | 巴黎 |  city | Paris |  cities
+Qwen3-14B,c_eiffel,one-hop,29,0.744,,1, Paris | 巴黎 | Paris |  France |  London
+Qwen3-14B,c_eiffel,one-hop,30,0.769,,1, Paris | 巴黎 | Paris |  France |  London
+Qwen3-14B,c_eiffel,one-hop,31,0.795,,1, Paris | 巴黎 | Paris |  France |  Brussels
+Qwen3-14B,c_eiffel,one-hop,32,0.821,,1, Paris | 巴黎 | Paris |  France | 法国
+Qwen3-14B,c_eiffel,one-hop,33,0.846,,1, Paris | 巴黎 | Paris |  London |  Berlin
+Qwen3-14B,c_eiffel,one-hop,34,0.872,,1, Paris | 巴黎 | Paris |  paris |  France
+Qwen3-14B,c_eiffel,one-hop,35,0.897,,1, Paris | 巴黎 | Paris |  paris |  London
+Qwen3-14B,c_eiffel,one-hop,36,0.923,,1, Paris | 巴黎 | Paris |  paris |  Berlin
+Qwen3-14B,c_eiffel,one-hop,37,0.949,,1, Paris | 巴黎 | Paris |  paris |  Berlin
+Qwen3-14B,c_eiffel,one-hop,38,0.974,,1, Paris | Paris | 巴黎 |  Berlin |  London
+Qwen3-14B,c_pyramid,one-hop,0,0.0,,14619," \n |  \n\n |  \n\n\n | 。\n |  \n"
+Qwen3-14B,c_pyramid,one-hop,1,0.026,,32797,"。\n |  \n | 。\n |  \n\n |  \n"
+Qwen3-14B,c_pyramid,one-hop,2,0.051,,49776,"。\n | 。\n |  \n\n |  \n | .\n"
+Qwen3-14B,c_pyramid,one-hop,3,0.077,,4907," \n | 。\n | 。\n |  \n |  ，"
+Qwen3-14B,c_pyramid,one-hop,4,0.103,,92665, `` | 呙 | 헀 |  посколь | индивид
+Qwen3-14B,c_pyramid,one-hop,5,0.128,,37657,"헀 |  посколь |  ...""\n |  рейт |  ，"
+Qwen3-14B,c_pyramid,one-hop,6,0.154,,12122," ...""\n | |`\n | 헀 |  ...""\n\n | 。',\n"
+Qwen3-14B,c_pyramid,one-hop,7,0.179,,25075," ...""\n | NdEx |  ...""\n\n |  `` | 헀"
+Qwen3-14B,c_pyramid,one-hop,8,0.205,,31971,"...'\n |  ...""\n | 헀 |  рейт | NdEx"
+Qwen3-14B,c_pyramid,one-hop,9,0.231,,20813,"...'\n |  ...""\n | 헀 |  danmark |  rotterdam"
+Qwen3-14B,c_pyramid,one-hop,10,0.256,,6156,"之城 | 中华人民 |  ...""\n | 勋章 |  cities"
+Qwen3-14B,c_pyramid,one-hop,11,0.282,,850," cities |  city | 中华人民 | 之城 |  ...""\n"
+Qwen3-14B,c_pyramid,one-hop,12,0.308,,306, city |  cities | 中华人民 | 这座城市 | 之城
+Qwen3-14B,c_pyramid,one-hop,13,0.333,,43, city |  cities |  City | .\n | 这座城市
+Qwen3-14B,c_pyramid,one-hop,14,0.359,,51, city |  cities |  City |  ...\n |  .\n
+Qwen3-14B,c_pyramid,one-hop,15,0.385,,44, city |  cities |  City |  .\n | .\n
+Qwen3-14B,c_pyramid,one-hop,16,0.41,,66, city |  cities |  City |  Egypt |  Russia
+Qwen3-14B,c_pyramid,one-hop,17,0.436,,102, city |  cities |  City |  King | .\n
+Qwen3-14B,c_pyramid,one-hop,18,0.462,,136,".\n |  city |  cities | "".\n | .""\n"
+Qwen3-14B,c_pyramid,one-hop,19,0.487,,142," city |  cities | .""\n |  City | "".\n"
+Qwen3-14B,c_pyramid,one-hop,20,0.513,,145," city |  cities |  City | ."" | .\n"
+Qwen3-14B,c_pyramid,one-hop,21,0.538,,207, city |  cities |  City |  Cities |  ____
+Qwen3-14B,c_pyramid,one-hop,22,0.564,,413, city |  ____ | ____ | -city |  cities
+Qwen3-14B,c_pyramid,one-hop,23,0.59,,1210, city | -city |  cities | 城市的 | 城市
+Qwen3-14B,c_pyramid,one-hop,24,0.615,,391, city | -city |  cities | 这座城市 | 城市的
+Qwen3-14B,c_pyramid,one-hop,25,0.641,,20, city |  City | 这座城市 | -city |  cities
+Qwen3-14B,c_pyramid,one-hop,26,0.667,,2, Egypt |  Cairo |  city | 这座城市 |  cities
+Qwen3-14B,c_pyramid,one-hop,27,0.692,,7, city | 城市 | 这座城市 |  Cities |  City
+Qwen3-14B,c_pyramid,one-hop,28,0.718,,2, city |  Cairo |  cities |  Cities | 城市
+Qwen3-14B,c_pyramid,one-hop,29,0.744,,1, Cairo |  Ankara |  Islamabad |  city |  Istanbul
+Qwen3-14B,c_pyramid,one-hop,30,0.769,,1, Cairo |  Ankara |  Istanbul | 首都 | 石家庄
+Qwen3-14B,c_pyramid,one-hop,31,0.795,,1, Cairo |  Egypt | 埃及 |  Alexandria |  القاهرة
+Qwen3-14B,c_pyramid,one-hop,32,0.821,,1, Cairo |  Egypt | 埃及 |  Egyptian | Egypt
+Qwen3-14B,c_pyramid,one-hop,33,0.846,,1, Cairo |  Egypt |  القاهرة | 埃及 |  Alexandria
+Qwen3-14B,c_pyramid,one-hop,34,0.872,,1, Cairo |  Egypt |  القاهرة | 埃及 |  Egyptian
+Qwen3-14B,c_pyramid,one-hop,35,0.897,,1, Cairo |  Egypt |  Egyptian | 埃及 | Egypt
+Qwen3-14B,c_pyramid,one-hop,36,0.923,,1, Cairo |  Egypt | cairo |  القاهرة |  cairo
+Qwen3-14B,c_pyramid,one-hop,37,0.949,,1, Cairo | cairo |  cairo |  القاهرة |  Alexandria
+Qwen3-14B,c_pyramid,one-hop,38,0.974,,1, Cairo |  cairo |  Alexandria | cairo |  located
+Qwen3-14B,c_kangaroo,one-hop,0,0.0,,14630," \n |  \n\n |  \n\n\n |  \n | 。\n"
+Qwen3-14B,c_kangaroo,one-hop,1,0.026,,23587,"。\n |  \n |  \n\n | 。\n | ’."
+Qwen3-14B,c_kangaroo,one-hop,2,0.051,,15096,"。\n | 。\n |  \n\n |  \n | ’."
+Qwen3-14B,c_kangaroo,one-hop,3,0.077,,5692," \n | 。\n |  \n | 。\n |  \n\n"
+Qwen3-14B,c_kangaroo,one-hop,4,0.103,,21800, `` | 呙 | 헀 | индивид |  посколь
+Qwen3-14B,c_kangaroo,one-hop,5,0.128,,4467," ...""\n | 헀 |  ...... |  посколь |  ，"
+Qwen3-14B,c_kangaroo,one-hop,6,0.154,,2115," ...""\n | |`\n |  ...""\n\n | ...'\n | 헀"
+Qwen3-14B,c_kangaroo,one-hop,7,0.179,,1779," ...""\n |  ...""\n\n |  `` | NdEx | 헀"
+Qwen3-14B,c_kangaroo,one-hop,8,0.205,,247," ...""\n | ...'\n | 헀 | 中华人民 | 。',\n"
+Qwen3-14B,c_kangaroo,one-hop,9,0.231,,488," ...""\n | ...'\n | 中华人民 | 헀 |  ...\n"
+Qwen3-14B,c_kangaroo,one-hop,10,0.256,,478," ...""\n | ...'\n | 中华人民 | 之城 |  ...)\n"
+Qwen3-14B,c_kangaroo,one-hop,11,0.282,,237, cities | 中华人民 |  city | 之城 | 这座城市
+Qwen3-14B,c_kangaroo,one-hop,12,0.308,,105, cities |  city | 这座城市 |  .\n | 之城
+Qwen3-14B,c_kangaroo,one-hop,13,0.333,,58, city |  cities |  .\n |  City | .\n
+Qwen3-14B,c_kangaroo,one-hop,14,0.359,,37, city |  cities |  .\n |  centre |  City
+Qwen3-14B,c_kangaroo,one-hop,15,0.385,,123, city |  cities |  .\n | .\n |  City
+Qwen3-14B,c_kangaroo,one-hop,16,0.41,,192, city |  cities |  City | .\n |  London
+Qwen3-14B,c_kangaroo,one-hop,17,0.436,,76, city |  cities | .\n |  City |  London
+Qwen3-14B,c_kangaroo,one-hop,18,0.462,,98,".\n | "".\n |  city | .\n | '.\n"
+Qwen3-14B,c_kangaroo,one-hop,19,0.487,,82,""".\n |  city | .""\n | .\n |  cities"
+Qwen3-14B,c_kangaroo,one-hop,20,0.513,,88," city | ."" | "".\n |  City | .""\n"
+Qwen3-14B,c_kangaroo,one-hop,21,0.538,,44," city | ’. | "".\n |  cities |  City"
+Qwen3-14B,c_kangaroo,one-hop,22,0.564,,33,"**, | ."");\n | ."");\n | ."";\n | ."",\n"
+Qwen3-14B,c_kangaroo,one-hop,23,0.59,,31,"."");\n | ."");\n | .""\n | ).\n | ?""\n"
+Qwen3-14B,c_kangaroo,one-hop,24,0.615,,8,"**, | ."");\n | -city | ."");\n | "").\n"
+Qwen3-14B,c_kangaroo,one-hop,25,0.641,,1, Canberra |  Australia |  Melbourne |  London |  Sydney
+Qwen3-14B,c_kangaroo,one-hop,26,0.667,,1, Canberra |  Australia |  Melbourne | 澳大利亚 |  Brisbane
+Qwen3-14B,c_kangaroo,one-hop,27,0.692,,1, Canberra |  Melbourne |  city |  City |  Cities
+Qwen3-14B,c_kangaroo,one-hop,28,0.718,,1, Canberra |  Melbourne |  Brisbane |  Sydney |  Jakarta
+Qwen3-14B,c_kangaroo,one-hop,29,0.744,,1, Canberra |  Melbourne |  Brisbane |  Jakarta |  Sydney
+Qwen3-14B,c_kangaroo,one-hop,30,0.769,,1, Canberra |  Melbourne |  Brisbane |  Sydney |  Jakarta
+Qwen3-14B,c_kangaroo,one-hop,31,0.795,,1, Canberra |  Melbourne |  Brisbane |  Sydney | 首都
+Qwen3-14B,c_kangaroo,one-hop,32,0.821,,1, Canberra |  Sydney |  Brisbane |  Melbourne | berra
+Qwen3-14B,c_kangaroo,one-hop,33,0.846,,1, Canberra |  Melbourne | 首都 |  Sydney | 北京
+Qwen3-14B,c_kangaroo,one-hop,34,0.872,,1, Canberra | 首都 |  Melbourne |  Sydney |  capital
+Qwen3-14B,c_kangaroo,one-hop,35,0.897,,1, Canberra |  Melbourne |  Sydney | 悉尼 | berra
+Qwen3-14B,c_kangaroo,one-hop,36,0.923,,1, Canberra |  Melbourne |  Sydney |  Brisbane |  Perth
+Qwen3-14B,c_kangaroo,one-hop,37,0.949,,1, Canberra |  Sydney |  Melbourne |  Perth |  Brisbane
+Qwen3-14B,c_kangaroo,one-hop,38,0.974,,1, Canberra |  Can |  Sydney |  Melbourne |  not
+Qwen3-14B,c_acropolis,one-hop,0,0.0,,58289," \n |  \n\n |  \n\n\n |  \n | 。\n"
+Qwen3-14B,c_acropolis,one-hop,1,0.026,,84586,"。\n |  \n |  \n\n |  \n\n\n |  \n"
+Qwen3-14B,c_acropolis,one-hop,2,0.051,,55605,"。\n | 。\n |  \n\n |  \n |  \n"
+Qwen3-14B,c_acropolis,one-hop,3,0.077,,22056," \n | 。\n |  \n | 。\n |  \n\n"
+Qwen3-14B,c_acropolis,one-hop,4,0.103,,141082," `` | 呙 | 헀 |  ...""\n |  посколь"
+Qwen3-14B,c_acropolis,one-hop,5,0.128,,105872," ...""\n | 헀 |  ...... |  ， |  посколь"
+Qwen3-14B,c_acropolis,one-hop,6,0.154,,65423," ...""\n |  ...""\n\n | |`\n | 헀 | 。',\n"
+Qwen3-14B,c_acropolis,one-hop,7,0.179,,94760," ...""\n |  ...""\n\n | NdEx |  `` |  ',\n"
+Qwen3-14B,c_acropolis,one-hop,8,0.205,,92186,"...'\n |  ...""\n | NdEx | 헀 | |`\n"
+Qwen3-14B,c_acropolis,one-hop,9,0.231,,74014,"...'\n |  ...""\n | 헀 | 中华人民 |  ',\n"
+Qwen3-14B,c_acropolis,one-hop,10,0.256,,26996," ...""\n | 中华人民 | ...'\n | 헀 | 之城"
+Qwen3-14B,c_acropolis,one-hop,11,0.282,,5577," cities |  ...""\n |  city | 中华人民 | 之城"
+Qwen3-14B,c_acropolis,one-hop,12,0.308,,970, city |  cities | 中华人民 |  .\n | 的城市
+Qwen3-14B,c_acropolis,one-hop,13,0.333,,93, city |  cities | .\n |  .\n |  \n
+Qwen3-14B,c_acropolis,one-hop,14,0.359,,40, city |  cities |  ...\n |  .\n |  City
+Qwen3-14B,c_acropolis,one-hop,15,0.385,,46, city |  cities |  .\n | .\n |  City
+Qwen3-14B,c_acropolis,one-hop,16,0.41,,26, city |  cities |  City | .\n |  Cities
+Qwen3-14B,c_acropolis,one-hop,17,0.436,,18, city |  cities |  City | .\n |  King
+Qwen3-14B,c_acropolis,one-hop,18,0.462,,58,".\n |  city | "".\n |  cities | .""\n"
+Qwen3-14B,c_acropolis,one-hop,19,0.487,,44," city | .""\n |  cities | "".\n |  City"
+Qwen3-14B,c_acropolis,one-hop,20,0.513,,34," city |  City |  cities | .\n | .""\n"
+Qwen3-14B,c_acropolis,one-hop,21,0.538,,39, city |  cities |  City | .\n |  Cities
+Qwen3-14B,c_acropolis,one-hop,22,0.564,,84, city |  ____ | ____ |  City |  cities
+Qwen3-14B,c_acropolis,one-hop,23,0.59,,147, city | -city |  cities | 这座城市 |  City
+Qwen3-14B,c_acropolis,one-hop,24,0.615,,115, city | -city |  cities | 这座城市 |  City
+Qwen3-14B,c_acropolis,one-hop,25,0.641,,4, city | 这座城市 |  City | -city |  Athens
+Qwen3-14B,c_acropolis,one-hop,26,0.667,,1, Athens |  city |  Greece | 这座城市 |  cities
+Qwen3-14B,c_acropolis,one-hop,27,0.692,,2, city |  Athens | 这座城市 |  City |  cities
+Qwen3-14B,c_acropolis,one-hop,28,0.718,,1, Athens |  city |  cities | 这座城市 | 的城市
+Qwen3-14B,c_acropolis,one-hop,29,0.744,,1, Athens |  city | 这座城市 |  Ankara |  cities
+Qwen3-14B,c_acropolis,one-hop,30,0.769,,1, Athens |  Ankara |  Istanbul |  Budapest | 首都
+Qwen3-14B,c_acropolis,one-hop,31,0.795,,1, Athens |  Ankara |  Istanbul |  Budapest |  London
+Qwen3-14B,c_acropolis,one-hop,32,0.821,,1, Athens |  Ankara |  Greece |  Istanbul |  Budapest
+Qwen3-14B,c_acropolis,one-hop,33,0.846,,1, Athens |  Ankara |  Istanbul |  London |  Tokyo
+Qwen3-14B,c_acropolis,one-hop,34,0.872,,1, Athens |  Greece |  Greek | 希腊 |  Athen
+Qwen3-14B,c_acropolis,one-hop,35,0.897,,1, Athens |  Athen |  Greece |  Greek | Ath
+Qwen3-14B,c_acropolis,one-hop,36,0.923,,1, Athens | Ath |  Athen |  Greece |  Athena
+Qwen3-14B,c_acropolis,one-hop,37,0.949,,1, Athens | Ath |  Athen |  Athena |  Ath
+Qwen3-14B,c_acropolis,one-hop,38,0.974,,1, Athens | Ath |  Ath |  ath |  Athena
+Qwen3-14B,c_bigben,one-hop,0,0.0,,67597,"。\n | .\n | 。\n | ”. | ”。"
+Qwen3-14B,c_bigben,one-hop,1,0.026,,76417,"。\n | 。\n | .\n | .\n\n | 。\n\n"
+Qwen3-14B,c_bigben,one-hop,2,0.051,,71665,"。\n | .\n | ;. | .\n | /.\n"
+Qwen3-14B,c_bigben,one-hop,3,0.077,,37846,"。\n | 。\n |  **) | .\n | реги"
+Qwen3-14B,c_bigben,one-hop,4,0.103,,70252,헀 | индивид | индив | реги | чр
+Qwen3-14B,c_bigben,one-hop,5,0.128,,50466,헀 | индив | индивид | реги |  рейт
+Qwen3-14B,c_bigben,one-hop,6,0.154,,41227,헀 | NdEx | *angstrom | индивид | RGBO
+Qwen3-14B,c_bigben,one-hop,7,0.179,,3326,NdEx |  `` | 헀 | europäische | индивид
+Qwen3-14B,c_bigben,one-hop,8,0.205,,4518,".',\n | 。',\n |  limburg | }',\n | 。\n"
+Qwen3-14B,c_bigben,one-hop,9,0.231,,1010, limburg |  danmark |  milfs |  odense |  københavn
+Qwen3-14B,c_bigben,one-hop,10,0.256,,206, limburg |  danmark |  erotisk |  københavn |  milfs
+Qwen3-14B,c_bigben,one-hop,11,0.282,,91,.\n | . | $. | '.\n | 。\n
+Qwen3-14B,c_bigben,one-hop,12,0.308,,326,.\n |  \n | ’. | . | '.\n
+Qwen3-14B,c_bigben,one-hop,13,0.333,,15,.\n | . | ’. |  \n |  currency
+Qwen3-14B,c_bigben,one-hop,14,0.359,,1,英镑 |  currency | .\n |  \n |  Currency
+Qwen3-14B,c_bigben,one-hop,15,0.385,,1,英镑 | Colour | colour |  colour |  currency
+Qwen3-14B,c_bigben,one-hop,16,0.41,,2, British | 英镑 |  colour | Colour |  currency
+Qwen3-14B,c_bigben,one-hop,17,0.436,,18, British |  colour |  UK |  Scottish |  Australian
+Qwen3-14B,c_bigben,one-hop,18,0.462,,13,".\n | ’. | ”. |  British | "".\n"
+Qwen3-14B,c_bigben,one-hop,19,0.487,,32,____ |  ______ | ’. |  ____ |  ___
+Qwen3-14B,c_bigben,one-hop,20,0.513,,241,".\n | ”. | "". | ’. | "".\n"
+Qwen3-14B,c_bigben,one-hop,21,0.538,,56,""". | ”. | ’. | "".\n | .\n"
+Qwen3-14B,c_bigben,one-hop,22,0.564,,13,____ |  ______ | ’. | ”. |  ____
+Qwen3-14B,c_bigben,one-hop,23,0.59,,2,"”. | "".\n | 英镑 | **, | ’."
+Qwen3-14B,c_bigben,one-hop,24,0.615,,6,"”. | "".\n | "". | ’. | **,"
+Qwen3-14B,c_bigben,one-hop,25,0.641,,1,英镑 | 英国 |  British | 英格兰 |  England
+Qwen3-14B,c_bigben,one-hop,26,0.667,,1,英镑 | 英国 | 英格兰 |  British | 伦敦
+Qwen3-14B,c_bigben,one-hop,27,0.692,,1,英镑 | 英国 | 人民币 | 英格兰 | 伦敦
+Qwen3-14B,c_bigben,one-hop,28,0.718,,1,英镑 | 人民币 | 英国 |  British | 美元
+Qwen3-14B,c_bigben,one-hop,29,0.744,,1,英镑 | 英国 |  British | 人民币 | 伦敦
+Qwen3-14B,c_bigben,one-hop,30,0.769,,1,英镑 | 人民币 | 英国 |  currency |  GBP
+Qwen3-14B,c_bigben,one-hop,31,0.795,,1,英镑 |  currency | 人民币 |  Currency | currency
+Qwen3-14B,c_bigben,one-hop,32,0.821,,1,英镑 |  British |  GBP |  currency | 人民币
+Qwen3-14B,c_bigben,one-hop,33,0.846,,1,英镑 |  dollar | 美元 | 人民币 |  currency
+Qwen3-14B,c_bigben,one-hop,34,0.872,,1,英镑 |  British |  dollar |  euro |  GBP
+Qwen3-14B,c_bigben,one-hop,35,0.897,,1,英镑 |  pound |  British |  Pound |  GBP
+Qwen3-14B,c_bigben,one-hop,36,0.923,,1, pound | 英镑 |  Pound |  pounds |  British
+Qwen3-14B,c_bigben,one-hop,37,0.949,,1, pound |  Pound |  British | 英镑 |  pounds
+Qwen3-14B,c_bigben,one-hop,38,0.974,,1, pound |  Pound |  British |  pounds | 英镑
+Qwen3-14B,c_sushi,one-hop,0,0.0,,5272," \n |  \n\n |  \n\n\n |  \n | 。\n"
+Qwen3-14B,c_sushi,one-hop,1,0.026,,6233,"。\n |  \n |  \n\n |  \n |  \n\n\n"
+Qwen3-14B,c_sushi,one-hop,2,0.051,,2385,"。\n | 。\n |  \n |  \n\n | .\n"
+Qwen3-14B,c_sushi,one-hop,3,0.077,,568," \n | 。\n |  \n | 。\n |  \n\n"
+Qwen3-14B,c_sushi,one-hop,4,0.103,,3982," `` | 呙 |  ...""\n | 헀 |  ``("
+Qwen3-14B,c_sushi,one-hop,5,0.128,,476," ...""\n |  ...... |  ， | 헀 |  ``"
+Qwen3-14B,c_sushi,one-hop,6,0.154,,403," ...""\n |  ...""\n\n | ...'\n | |`\n |  ...\n"
+Qwen3-14B,c_sushi,one-hop,7,0.179,,249," ...""\n |  ...""\n\n |  `` | NdEx | 헀"
+Qwen3-14B,c_sushi,one-hop,8,0.205,,163,"...'\n |  ...""\n | |`\n | 。',\n | ...')\n"
+Qwen3-14B,c_sushi,one-hop,9,0.231,,271,...'\n | 헀 |  danmark |  rotterdam | 中华人民
+Qwen3-14B,c_sushi,one-hop,10,0.256,,20,中华人民 | 헀 | اليابان | 之城 |  danmark
+Qwen3-14B,c_sushi,one-hop,11,0.282,,5,中华人民 |  cities |  city | 之城 |  Tokyo
+Qwen3-14B,c_sushi,one-hop,12,0.308,,4, city |  cities | 中华人民 |  Tokyo | 这座城市
+Qwen3-14B,c_sushi,one-hop,13,0.333,,4, city |  cities | .\n |  Tokyo |  City
+Qwen3-14B,c_sushi,one-hop,14,0.359,,4, city |  cities |  .\n |  Tokyo |  City
+Qwen3-14B,c_sushi,one-hop,15,0.385,,6, city |  cities |  .\n | .\n |  City
+Qwen3-14B,c_sushi,one-hop,16,0.41,,6, city |  cities |  City | .\n |  King
+Qwen3-14B,c_sushi,one-hop,17,0.436,,4, city |  cities |  City |  Tokyo |  King
+Qwen3-14B,c_sushi,one-hop,18,0.462,,16,".\n |  city |  \n | . | "".\n"
+Qwen3-14B,c_sushi,one-hop,19,0.487,,9," city | .\n | .""\n | "".\n |  cities"
+Qwen3-14B,c_sushi,one-hop,20,0.513,,9," city | .\n | ."" |  City | ,"
+Qwen3-14B,c_sushi,one-hop,21,0.538,,7," city | .\n |  City |  cities | .""\n"
+Qwen3-14B,c_sushi,one-hop,22,0.564,,22, city | ____ |  ____ |  ______ |  City
+Qwen3-14B,c_sushi,one-hop,23,0.59,,77,"."");\n | ."");\n |  city | -city | ."")\n"
+Qwen3-14B,c_sushi,one-hop,24,0.615,,24," city | -city | ."");\n |  cities | ."");\n"
+Qwen3-14B,c_sushi,one-hop,25,0.641,,1, Tokyo |  city |  Kyoto |  City | ____
+Qwen3-14B,c_sushi,one-hop,26,0.667,,1, Tokyo |  Japan |  Kyoto |  Jakarta | 东京
+Qwen3-14B,c_sushi,one-hop,27,0.692,,1, Tokyo | 东京 |  Kyoto |  city |  Jakarta
+Qwen3-14B,c_sushi,one-hop,28,0.718,,1, Tokyo |  city | 东京 |  Kyoto |  cities
+Qwen3-14B,c_sushi,one-hop,29,0.744,,1, Tokyo | 东京 |  Seoul |  Bangkok |  Jakarta
+Qwen3-14B,c_sushi,one-hop,30,0.769,,1, Tokyo | 东京 |  Seoul |  Jakarta |  Bangkok
+Qwen3-14B,c_sushi,one-hop,31,0.795,,1, Tokyo | 东京 |  Kyoto |  Osaka | 京都
+Qwen3-14B,c_sushi,one-hop,32,0.821,,1, Tokyo | 东京 |  Japan |  Kyoto |  Osaka
+Qwen3-14B,c_sushi,one-hop,33,0.846,,1, Tokyo | 东京 | 京都 |  Kyoto |  Osaka
+Qwen3-14B,c_sushi,one-hop,34,0.872,,1, Tokyo | 东京 | 京都 |  Kyoto |  Osaka
+Qwen3-14B,c_sushi,one-hop,35,0.897,,1, Tokyo | 东京 | 京都 |  Kyoto |  Beijing
+Qwen3-14B,c_sushi,one-hop,36,0.923,,1, Tokyo | 东京 | Tok |  Kyoto | 京都
+Qwen3-14B,c_sushi,one-hop,37,0.949,,1, Tokyo | 东京 |  Kyoto | Tok |  Beijing
+Qwen3-14B,c_sushi,one-hop,38,0.974,,1, Tokyo | 东京 |  Kyoto |  Beijing | Tok
+Qwen3-14B,c_rio,one-hop,0,0.0,,39045," \n |  \n\n |  \n\n\n |  \n | 。\n"
+Qwen3-14B,c_rio,one-hop,1,0.026,,42626,"。\n |  \n |  \n\n | 。\n | .\n"
+Qwen3-14B,c_rio,one-hop,2,0.051,,23189,"。\n | 。\n | .\n |  \n\n | |.\n"
+Qwen3-14B,c_rio,one-hop,3,0.077,,10833," \n | 。\n | 。\n |  \n | 。',\n"
+Qwen3-14B,c_rio,one-hop,4,0.103,,18408,"呙 | 。\n |  посколь |  :\n | индивид"
+Qwen3-14B,c_rio,one-hop,5,0.128,,8520,헀 |  посколь |  Erotische | индив |  кнопк
+Qwen3-14B,c_rio,one-hop,6,0.154,,20779,"PropertyParams |  principalColumn | 헀 | FilterWhere | .""\n"
+Qwen3-14B,c_rio,one-hop,7,0.179,,3596,NdEx | 헀 | PropertyParams |  Erotische | Cumhurbaşkan
+Qwen3-14B,c_rio,one-hop,8,0.205,,422,".""', | .',\n | .\n | ."",\n | 。\n"
+Qwen3-14B,c_rio,one-hop,9,0.231,,43,语言 | 菲律宾 | 헀 | .ApplyResources | 热带
+Qwen3-14B,c_rio,one-hop,10,0.256,,41,菲律宾 | 语言 | 热带 | 丛林 |  brazil
+Qwen3-14B,c_rio,one-hop,11,0.282,,30,热带 | 语言 | 菲律宾 |  brazil | 中华人民
+Qwen3-14B,c_rio,one-hop,12,0.308,,28,".\n |  \n |  whilst | .\n |  therefore"
+Qwen3-14B,c_rio,one-hop,13,0.333,,15,.\n |  language |  Latin |  ______ |  brazil
+Qwen3-14B,c_rio,one-hop,14,0.359,,5,语言 |  Brazil |  Latin |  language |  Portuguese
+Qwen3-14B,c_rio,one-hop,15,0.385,,4, Latin |  Brazil |  Brazilian |  Portuguese |  language
+Qwen3-14B,c_rio,one-hop,16,0.41,,2, Latin |  Portuguese |  Brazil |  English |  Brazilian
+Qwen3-14B,c_rio,one-hop,17,0.436,,8,． |  ______ |  Latin | ____ |  English
+Qwen3-14B,c_rio,one-hop,18,0.462,,27,． | ____ | .\n | ________ |  ______
+Qwen3-14B,c_rio,one-hop,19,0.487,,25,____ |  ______ | ________ | _____ |  ____
+Qwen3-14B,c_rio,one-hop,20,0.513,,22, ______ | ____ | ________ | _____ |  ____
+Qwen3-14B,c_rio,one-hop,21,0.538,,29, ______ | ____ | ________ |  ____ | _____
+Qwen3-14B,c_rio,one-hop,22,0.564,,40,____ |  ______ | ________ |  ____ | _____
+Qwen3-14B,c_rio,one-hop,23,0.59,,27,____ |  ______ |  ____ | ________ | _____
+Qwen3-14B,c_rio,one-hop,24,0.615,,19, ______ | ____ |  ____ | ________ | _____
+Qwen3-14B,c_rio,one-hop,25,0.641,,3, ______ | ____ |  Portuguese | ________ |  ____
+Qwen3-14B,c_rio,one-hop,26,0.667,,1, Portuguese | 语言 |  ______ | ____ | 普通话
+Qwen3-14B,c_rio,one-hop,27,0.692,,6,语言 | 的语言 | 普通话 |  Language |  ______
+Qwen3-14B,c_rio,one-hop,28,0.718,,5, ______ |  ____ | ________ | ____ |  Portuguese
+Qwen3-14B,c_rio,one-hop,29,0.744,,9, ______ |  ____ | ________ | ____ | _____
+Qwen3-14B,c_rio,one-hop,30,0.769,,11, ______ |  ____ | 普通话 | ________ | 的语言
+Qwen3-14B,c_rio,one-hop,31,0.795,,1, Portuguese | 普通话 |  Latin |  English |  Spanish
+Qwen3-14B,c_rio,one-hop,32,0.821,,1, Brazilian |  Portuguese | 巴西 |  Brazil | 葡萄牙
+Qwen3-14B,c_rio,one-hop,33,0.846,,1, Portuguese |  Brazilian | 葡萄牙 | 巴西 | Brazil
+Qwen3-14B,c_rio,one-hop,34,0.872,,1, Portuguese |  Brazilian | 葡萄牙 |  Portug | 巴西
+Qwen3-14B,c_rio,one-hop,35,0.897,,1, Portuguese |  Brazilian | 葡萄牙 | Brazil |  Portug
+Qwen3-14B,c_rio,one-hop,36,0.923,,1, Portuguese |  Brazilian | 葡萄牙 |  Portug | 葡
+Qwen3-14B,c_rio,one-hop,37,0.949,,1, Portuguese |  Brazilian | 葡萄牙 |  Portug |  port
+Qwen3-14B,c_rio,one-hop,38,0.974,,1, Portuguese |  Brazilian |  called |  Portug | 葡萄牙
+Qwen3-14B,c_alamo,one-hop,0,0.0,,22385," \n |  \n\n |  \n\n\n |  \n |  \n		\n"
+Qwen3-14B,c_alamo,one-hop,1,0.026,,16192, \n |  \n\n | 。\n |  \n\n\n | .\n
+Qwen3-14B,c_alamo,one-hop,2,0.051,,27532,。\n |  \n |  \n\n | ’. | .\n
+Qwen3-14B,c_alamo,one-hop,3,0.077,,9722," \n | 。\n |  \n |  \n\n | 。\n"
+Qwen3-14B,c_alamo,one-hop,4,0.103,,131351," `` | 呙 |  ...""\n |  посколь | индивид"
+Qwen3-14B,c_alamo,one-hop,5,0.128,,115975," ...""\n | 헀 |  посколь |  ...... |  рейт"
+Qwen3-14B,c_alamo,one-hop,6,0.154,,96590," ...""\n | |`\n | 헀 | ...'\n |  ...""\n\n"
+Qwen3-14B,c_alamo,one-hop,7,0.179,,114691,"NdEx |  ...""\n | 헀 |  `` | TRGL"
+Qwen3-14B,c_alamo,one-hop,8,0.205,,91004,"...'\n |  ...""\n | |`\n | 헀 | ...')\n"
+Qwen3-14B,c_alamo,one-hop,9,0.231,,71463,"...'\n | 헀 |  ...""\n | 中华人民 |  danmark"
+Qwen3-14B,c_alamo,one-hop,10,0.256,,41416,中华人民 | 之城 | ...'\n | 勋章 | TRGL
+Qwen3-14B,c_alamo,one-hop,11,0.282,,11375, city |  cities | 之城 | 中华人民 | 城市的
+Qwen3-14B,c_alamo,one-hop,12,0.308,,1110, city |  cities | 之城 |  Governor | 中华人民
+Qwen3-14B,c_alamo,one-hop,13,0.333,,295, city |  cities |  City |  downtown |  .\n
+Qwen3-14B,c_alamo,one-hop,14,0.359,,240, city |  cities |  City |  Texas |  Governor
+Qwen3-14B,c_alamo,one-hop,15,0.385,,95, city |  cities |  Texas |  City |  Governor
+Qwen3-14B,c_alamo,one-hop,16,0.41,,72, city |  cities |  Texas |  City |  Governor
+Qwen3-14B,c_alamo,one-hop,17,0.436,,52, city |  Texas |  cities |  City |  Governor
+Qwen3-14B,c_alamo,one-hop,18,0.462,,85,".\n |  city |  Texas | .""\n | "".\n"
+Qwen3-14B,c_alamo,one-hop,19,0.487,,49, city |  Texas |  City |  cities |  Governor
+Qwen3-14B,c_alamo,one-hop,20,0.513,,42, city |  City |  Texas | ?” |  cities
+Qwen3-14B,c_alamo,one-hop,21,0.538,,188, city |  City |  cities |  Texas |  Mississippi
+Qwen3-14B,c_alamo,one-hop,22,0.564,,270, city | -city |  City | 市区 |  ____
+Qwen3-14B,c_alamo,one-hop,23,0.59,,332,-city | 市区 |  city |  City | 市长
+Qwen3-14B,c_alamo,one-hop,24,0.615,,214,-city |  Alabama | 市区 |  Oklahoma |  city
+Qwen3-14B,c_alamo,one-hop,25,0.641,,73, Texas |  Oklahoma |  Alabama |  Houston |  Texans
+Qwen3-14B,c_alamo,one-hop,26,0.667,,30, Texas | Texas |  Texans |  Houston |  Dallas
+Qwen3-14B,c_alamo,one-hop,27,0.692,,50, Houston |  city | 市区 |  City |  Texas
+Qwen3-14B,c_alamo,one-hop,28,0.718,,59, city |  cities | 这座城市 |  Cities |  City
+Qwen3-14B,c_alamo,one-hop,29,0.744,,38, Houston |  city |  Dallas | Houston |  City
+Qwen3-14B,c_alamo,one-hop,30,0.769,,16, Houston |  Dallas | Houston | 济南 |  Texas
+Qwen3-14B,c_alamo,one-hop,31,0.795,,6, Houston |  Dallas | Houston |  Texas | 济南
+Qwen3-14B,c_alamo,one-hop,32,0.821,,7, Texas | Texas |  Houston |  Dallas | Houston
+Qwen3-14B,c_alamo,one-hop,33,0.846,,3, Texas |  Houston |  Austin |  Dallas | Texas
+Qwen3-14B,c_alamo,one-hop,34,0.872,,1, Austin | Austin |  Dallas |  Houston | Houston
+Qwen3-14B,c_alamo,one-hop,35,0.897,,1, Austin | Austin |  Dallas |  Houston | Dallas
+Qwen3-14B,c_alamo,one-hop,36,0.923,,1, Austin | Austin |  Dallas |  Houston |  Aust
+Qwen3-14B,c_alamo,one-hop,37,0.949,,1, Austin | Austin |  Dallas |  Houston |  Aust
+Qwen3-14B,c_alamo,one-hop,38,0.974,,1, Austin | Austin |  Dallas |  Houston |  not
+Qwen3-14B,c_magicflute,one-hop,0,0.0,,2475,____ | ？\n | _____ | ”\n\n | ”\n
+Qwen3-14B,c_magicflute,one-hop,1,0.026,,3113,？\n | ＂ | ？ | _____ | ，
+Qwen3-14B,c_magicflute,one-hop,2,0.051,,1069,？\n | _____ | ？ | 。\n | ，
+Qwen3-14B,c_magicflute,one-hop,3,0.077,,1399,_____ | ____ | ？\n |  _____ | ，
+Qwen3-14B,c_magicflute,one-hop,4,0.103,,1552,"_____ | ＂ |  !*** |  _____ | *****\n"
+Qwen3-14B,c_magicflute,one-hop,5,0.128,,1984, danmark |  путеш | ＂ |  limburg |  ，
+Qwen3-14B,c_magicflute,one-hop,6,0.154,,438," путеш | _____ |  _______, |  _____ |  principalColumn"
+Qwen3-14B,c_magicflute,one-hop,7,0.179,,1782, danmark |  путеш |  _____ | _____ |  limburg
+Qwen3-14B,c_magicflute,one-hop,8,0.205,,1359,"____ | _____ |  _____ |  _______, |  ______"
+Qwen3-14B,c_magicflute,one-hop,9,0.231,,4118,____ | _____ |  _____ |  ______ |  danmark
+Qwen3-14B,c_magicflute,one-hop,10,0.256,,665,____ | _____ |  danmark |  путеш |  _____
+Qwen3-14B,c_magicflute,one-hop,11,0.282,,231, danmark | ____ | _____ |  limburg |  milfs
+Qwen3-14B,c_magicflute,one-hop,12,0.308,,349, danmark |  путеш | _____ |  _____ | ____
+Qwen3-14B,c_magicflute,one-hop,13,0.333,,480,____ | _____ |  _____ |  ______ | ____________
+Qwen3-14B,c_magicflute,one-hop,14,0.359,,56,"____ | _____ |  _____ |  ______ |  _______,"
+Qwen3-14B,c_magicflute,one-hop,15,0.385,,34,____ | _____ |  danmark |  limburg | countries
+Qwen3-14B,c_magicflute,one-hop,16,0.41,,32, danmark |  Countries |  limburg |  germany | ＂
+Qwen3-14B,c_magicflute,one-hop,17,0.436,,39,____ | _____ |  ______ | ________ | ____________
+Qwen3-14B,c_magicflute,one-hop,18,0.462,,203,____ | ？\n | _____ | ________ | ＂
+Qwen3-14B,c_magicflute,one-hop,19,0.487,,122,____ | _____ | ________ |  ______ |  ____
+Qwen3-14B,c_magicflute,one-hop,20,0.513,,136,____ | _____ |  ______ | ________ |  ____
+Qwen3-14B,c_magicflute,one-hop,21,0.538,,81,____ | ________ | _____ | (___ |  ______
+Qwen3-14B,c_magicflute,one-hop,22,0.564,,187,____ | ________ | _____ |  ______ |  ____
+Qwen3-14B,c_magicflute,one-hop,23,0.59,,215,____ | _____ |  ____ | (___ | ________
+Qwen3-14B,c_magicflute,one-hop,24,0.615,,218,____ | ________ | _____ |  ______ |  ____
+Qwen3-14B,c_magicflute,one-hop,25,0.641,,51,____ | ________ | _____ |  ______ |  ____
+Qwen3-14B,c_magicflute,one-hop,26,0.667,,12,____ | ________ |  ____ | _____ |  ______
+Qwen3-14B,c_magicflute,one-hop,27,0.692,,11,____ | ________ |  ______ | _____ |  ____
+Qwen3-14B,c_magicflute,one-hop,28,0.718,,8,____ | ________ | _____ |  ____ |  ______
+Qwen3-14B,c_magicflute,one-hop,29,0.744,,3,_____ | ________ | 奥地利 |  ______ |  _____
+Qwen3-14B,c_magicflute,one-hop,30,0.769,,7, ______ | _____ | ________ | ____ |  ____
+Qwen3-14B,c_magicflute,one-hop,31,0.795,,1, Austria | 奥地利 |  Österreich | _____ | ________
+Qwen3-14B,c_magicflute,one-hop,32,0.821,,1, Austria | 奥地利 | _____ |  ____ | ____
+Qwen3-14B,c_magicflute,one-hop,33,0.846,,1, Austria | 奥地利 |  Austrian |  Österreich | _____
+Qwen3-14B,c_magicflute,one-hop,34,0.872,,1, Austria | 奥地利 | _____ |  Austrian |  Österreich
+Qwen3-14B,c_magicflute,one-hop,35,0.897,,1, Austria | 奥地利 |  Austrian |  Aust |  Österreich
+Qwen3-14B,c_magicflute,one-hop,36,0.923,,1, Austria | 奥地利 |  Aust |  Austrian | ustria
+Qwen3-14B,c_magicflute,one-hop,37,0.949,,1, Austria |  Aust | 奥地利 |  Austrian | ustria
+Qwen3-14B,c_magicflute,one-hop,38,0.974,,1, Austria | 奥地利 |  what |  Aust |  Germany
+Qwen3-14B,c_rust,one-hop,0,0.0,,105140," \n |  \n\n |  \n\n\n |  \n | 。\n"
+Qwen3-14B,c_rust,one-hop,1,0.026,,3443, \n |  \n\n | 。\n |  \n\n\n | .\n
+Qwen3-14B,c_rust,one-hop,2,0.051,,1389, \n | 。\n |  \n\n | .\n | ’.
+Qwen3-14B,c_rust,one-hop,3,0.077,,1187," \n | 。\n |  \n\n |  \n | .\n"
+Qwen3-14B,c_rust,one-hop,4,0.103,,37613, ： |  '' | 呙 |  ， |  !***
+Qwen3-14B,c_rust,one-hop,5,0.128,,90309, путеш | 헀 | 擅长 |  посколь | 人物
+Qwen3-14B,c_rust,one-hop,6,0.154,,81952," '\n | .'''\n |  '''\n |  ',\n | 特别声明"
+Qwen3-14B,c_rust,one-hop,7,0.179,,121972, '''\n |  ''\n |  '' |  '\n | 诞
+Qwen3-14B,c_rust,one-hop,8,0.205,,80449," \n | .'''\n | .'\n | ...'\n | .',\n"
+Qwen3-14B,c_rust,one-hop,9,0.231,,30818,"...\n |  ...\n | ...'\n | ',...\n | ...\n\n"
+Qwen3-14B,c_rust,one-hop,10,0.256,,122519, limburg |  utrecht |  ;;^ |  odense |  aalborg
+Qwen3-14B,c_rust,one-hop,11,0.282,,120485, limburg |  aalborg |  ;;^ |  odense |  nuru
+Qwen3-14B,c_rust,one-hop,12,0.308,,16823,.\n |  \n | uminium | Colour |  aluminium
+Qwen3-14B,c_rust,one-hop,13,0.333,,2643, \n | .\n | . |  colour | .\n\n
+Qwen3-14B,c_rust,one-hop,14,0.359,,1577, colour | Colour |  colours | colour | uminium
+Qwen3-14B,c_rust,one-hop,15,0.385,,5054, .\n |  . |  name | .\n |  colour
+Qwen3-14B,c_rust,one-hop,16,0.41,,2902, symbol |  colour |  . |  known |  name
+Qwen3-14B,c_rust,one-hop,17,0.436,,1351, symbol | . |  colour | .\n |  ‘
+Qwen3-14B,c_rust,one-hop,18,0.462,,3017,.\n | . |  \n | ’. | .\n\n\n
+Qwen3-14B,c_rust,one-hop,19,0.487,,5775,".\n | . |  ______ | ’. | ,"
+Qwen3-14B,c_rust,one-hop,20,0.513,,12310, ______ | .\n | ’. | . | ____
+Qwen3-14B,c_rust,one-hop,21,0.538,,19129, ______ | ____ | .\n | ’. |  ____
+Qwen3-14B,c_rust,one-hop,22,0.564,,30900, ______ | ____ | ________ | _____ |  ____
+Qwen3-14B,c_rust,one-hop,23,0.59,,98037,命名 |  ______ | 名称 | 这个名字 | ____
+Qwen3-14B,c_rust,one-hop,24,0.615,,64521, ______ | ____ |  ____ |  _____ | _____
+Qwen3-14B,c_rust,one-hop,25,0.641,,45222, ______ | ____ |  ____ | _____ | ________
+Qwen3-14B,c_rust,one-hop,26,0.667,,40537, ______ | ____ |  ____ | _____ |  _____
+Qwen3-14B,c_rust,one-hop,27,0.692,,29056, ______ | 符号 | ____ |  ____ | ？\n
+Qwen3-14B,c_rust,one-hop,28,0.718,,3138, ______ | 符号 | ____ |  ____ | 字母
+Qwen3-14B,c_rust,one-hop,29,0.744,,3859, ______ | ____ |  ____ | _____ |  _____
+Qwen3-14B,c_rust,one-hop,30,0.769,,454, ______ | 元素 |  atomic | 化学 | ____
+Qwen3-14B,c_rust,one-hop,31,0.795,,205, ______ |  atomic | 元素 | 化学 |  abbreviation
+Qwen3-14B,c_rust,one-hop,32,0.821,,71,符号 | 元素 |  symbol |  abbreviation |  символ
+Qwen3-14B,c_rust,one-hop,33,0.846,,10, iron |  abbreviation |  symbol | 铁 |  Iron
+Qwen3-14B,c_rust,one-hop,34,0.872,,1, Fe |  iron | 铁 |  Iron | Fe
+Qwen3-14B,c_rust,one-hop,35,0.897,,1, Fe | Fe |  iron | 铁 |  Iron
+Qwen3-14B,c_rust,one-hop,36,0.923,,1, Fe | Fe |  FE |  iron |  Iron
+Qwen3-14B,c_rust,one-hop,37,0.949,,1, Fe | Fe |  FE |  iron |  Iron
+Qwen3-14B,c_rust,one-hop,38,0.974,,1, Fe | Fe |  FE |  fe |  '
+Qwen3-14B,c_christmas,one-hop,0,0.0,,20450, \n\n |  \n |  \n\n\n | 。\n |  \n		\n
+Qwen3-14B,c_christmas,one-hop,1,0.026,,57758,。\n |  \n\n |  \n |  \n\n\n | профессионал
+Qwen3-14B,c_christmas,one-hop,2,0.051,,43823,"。\n |  \n\n | ？\n | 。\n\n | 。\n"
+Qwen3-14B,c_christmas,one-hop,3,0.077,,13384,。\n |  \n |  \n\n |  | |  \n\n\n
+Qwen3-14B,c_christmas,one-hop,4,0.103,,123898,индивид | индив |  посколь | 헀 | профессионал
+Qwen3-14B,c_christmas,one-hop,5,0.128,,114463,헀 |  посколь | индив | индивид |  salopes
+Qwen3-14B,c_christmas,one-hop,6,0.154,,117290,헀 | TRGL | индив | индивид |  посколь
+Qwen3-14B,c_christmas,one-hop,7,0.179,,109118,헀 | индив | индивид | NdEx | профессионал
+Qwen3-14B,c_christmas,one-hop,8,0.205,,99999,헀 | 什么意思 | профессионал |  рейт |  путеш
+Qwen3-14B,c_christmas,one-hop,9,0.231,,79674,"...'\n |  danmark | 헀 | ',...\n | ...\n"
+Qwen3-14B,c_christmas,one-hop,10,0.256,,133842,헀 |  рейт |  milfs | реги |  للغا
+Qwen3-14B,c_christmas,one-hop,11,0.282,,77409,叫做 | 헀 | 哪个 | 怎么样 | 蜃
+Qwen3-14B,c_christmas,one-hop,12,0.308,,26979,叫做 | 怎么样 | 哪个 |  kinda | 开头
+Qwen3-14B,c_christmas,one-hop,13,0.333,,2186, \n |  .\n |  . |  because |  ______
+Qwen3-14B,c_christmas,one-hop,14,0.359,,1444, \n |  ______ |  .\n |  _____ |  ____
+Qwen3-14B,c_christmas,one-hop,15,0.385,,834, ______ |  .\n |  \n |  _____ |  ____
+Qwen3-14B,c_christmas,one-hop,16,0.41,,784, \n |  ______ |  called |  city |  .
+Qwen3-14B,c_christmas,one-hop,17,0.436,,250, \n |  ______ | .\n |  ____ | ．
+Qwen3-14B,c_christmas,one-hop,18,0.462,,266, \n | .\n | 。\n | ． | ？\n
+Qwen3-14B,c_christmas,one-hop,19,0.487,,124,.\n |  ______ | ____ |  ____ | 。\n
+Qwen3-14B,c_christmas,one-hop,20,0.513,,239, ______ | .\n | ____ |  ____ | 。\n
+Qwen3-14B,c_christmas,one-hop,21,0.538,,159,____ |  ______ |  ____ | .\n | ?\n
+Qwen3-14B,c_christmas,one-hop,22,0.564,,427,____ |  ______ |  ____ | ？\n | ________
+Qwen3-14B,c_christmas,one-hop,23,0.59,,1972,____ | ？\n |  ____ |  ______ | _____
+Qwen3-14B,c_christmas,one-hop,24,0.615,,472,____ |  ______ |  ____ | ？\n | _____
+Qwen3-14B,c_christmas,one-hop,25,0.641,,215,____ |  ____ |  ______ | ？\n |  _____
+Qwen3-14B,c_christmas,one-hop,26,0.667,,60,____ |  ____ |  ______ | ？\n | _____
+Qwen3-14B,c_christmas,one-hop,27,0.692,,5, ______ |  ____ | ____ | ？\n |  January
+Qwen3-14B,c_christmas,one-hop,28,0.718,,1, January |  ______ |  ____ | ？\n | ____
+Qwen3-14B,c_christmas,one-hop,29,0.744,,1, January |  February | 月份 | 第一季度 | January
+Qwen3-14B,c_christmas,one-hop,30,0.769,,1, January |  February | January |  December |  March
+Qwen3-14B,c_christmas,one-hop,31,0.795,,1, January |  February | January |  December |  March
+Qwen3-14B,c_christmas,one-hop,32,0.821,,1, January |  February | January |  январ |  March
+Qwen3-14B,c_christmas,one-hop,33,0.846,,1, January |  February | January |  December |  March
+Qwen3-14B,c_christmas,one-hop,34,0.872,,1, January |  February | January |  March |  April
+Qwen3-14B,c_christmas,one-hop,35,0.897,,1, January | January |  February |  Jan |  March
+Qwen3-14B,c_christmas,one-hop,36,0.923,,1, January |  Jan | January |  jan |  February
+Qwen3-14B,c_christmas,one-hop,37,0.949,,1, January | January |  Jan |  jan |  February
+Qwen3-14B,c_christmas,one-hop,38,0.974,,1, January |  Jan |  jan | January |  February

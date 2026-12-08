@@ -1,0 +1,160 @@
+torch 2.9.1+rocm7.10.0 | transformers 5.26.0 | GPU: AMD Radeon RX 7800 XT
+
+== Qwen3-1.7B: 28 layers x 16 heads, cuda, load 15s
+  eiffel      says ' Paris'     ok
+  colosseum   says ' Rome'      ok
+  pyramid     says ' Cairo'     ok
+  kangaroo    says ' Canberra'  ok
+  mounties    says ' in'        MISS (dropped)
+  acropolis   says ' Athens'    ok
+  greatwall   says ' in'        MISS (dropped)
+  sushi       says ' in'        MISS (dropped)
+  brandenburg says ' Berlin'    ok
+  redsquare   says ' Moscow'    ok
+  cache check: max |logit diff| = 0.1875
+  attribution: 21 pairs (20s)
+  verified top 20 (41s)
+  groups done (50s)
+
+== Qwen3-4B: 36 layers x 32 heads, cuda, load 21s
+  eiffel      says ' Paris'     ok
+  colosseum   says ' Rome'      ok
+  pyramid     says ' Cairo'     ok
+  kangaroo    says ' Canberra'  ok
+  mounties    says ' located'   MISS (dropped)
+  acropolis   says ' Athens'    ok
+  greatwall   says ' Beijing'   ok
+  sushi       says ' Tokyo'     ok
+  brandenburg says ' Berlin'    ok
+  redsquare   says ' Moscow'    ok
+  cache check: max |logit diff| = 0.4375
+  attribution: 27 pairs (27s)
+  verified top 20 (61s)
+  groups done (77s)
+
+== Qwen3-8B: 36 layers x 32 heads, cpu, load 42s
+  eiffel      says ' Paris'     ok
+  colosseum   says ' Rome'      ok
+  pyramid     says ' Cairo'     ok
+  kangaroo    says ' Canberra'  ok
+  mounties    says ' Ottawa'    ok
+  acropolis   says ' Athens'    ok
+  greatwall   says ' Beijing'   ok
+  sushi       says ' Tokyo'     ok
+  brandenburg says ' Berlin'    ok
+  redsquare   says ' Moscow'    ok
+  cache check: max |logit diff| = 0.0000
+  attribution: 30 pairs (1456s)
+  verified top 20 (1741s)
+  groups done (1873s)
+
+== Qwen3-14B: 40 layers x 40 heads, cpu, load 79s
+  eiffel      says ' Paris'     ok
+  colosseum   says ' Rome'      ok
+  pyramid     says ' Cairo'     ok
+  kangaroo    says ' Canberra'  ok
+  mounties    says ' Ottawa'    ok
+  acropolis   says ' Athens'    ok
+  greatwall   says ' Beijing'   ok
+  sushi       says ' Tokyo'     ok
+  brandenburg says ' Berlin'    ok
+  redsquare   says ' Moscow'    ok
+  cache check: max |logit diff| = 0.0000
+  attribution: 30 pairs (1495s)
+  verified top 20 (1955s)
+  groups done (2182s)
+
+J-lens v5: attention heads at the hand-off (all edits at the last token)
+
+Qwen3-1.7B
+  top heads (single-head swap, all pairs)
+  head       depth    est   real  flip%  attn->lm  country rank
+  L20h13      0.74   0.28   0.64     62      0.80      2 (7/7 top10)
+  L26h0       0.96   0.11   0.11      0      0.07      1 (7/7 top10)
+  L18h13      0.67   0.04   0.06      0      0.53      1 (7/7 top10)
+  L21h2       0.78   0.03   0.04      0      0.23      7 (6/7 top10)
+  L20h12      0.74   0.03   0.04      0      0.28      6 (4/7 top10)
+  L27h15      1.00   0.03   0.04      0      0.03   3555 (1/7 top10)
+  L25h8       0.93   0.01   0.02      0      0.12  12062 (0/7 top10)
+  L22h9       0.81   0.01   0.02      0      0.22   3450 (0/7 top10)
+  L22h15      0.81   0.01   0.01      0      0.05   3087 (0/7 top10)
+  L21h4       0.78   0.01   0.01      0      0.29    206 (1/7 top10)
+  L17h12      0.63   0.01   0.02      0      0.17    492 (1/7 top10)
+  L20h4       0.74   0.01   0.01      0      0.05    617 (0/7 top10)
+  groups (ranked on half the prompts, tested on the other half)
+    k  top frac  top flip%  rand frac  rand flip%   zeroed: keeps answer
+    1      0.61         78      -0.00           0                   100%
+    3      0.77         78      -0.00           0                    67%
+    5      0.83         78      -0.01           0                     0%
+   10      0.99         89       0.03           0                     0%
+   20      1.01        100       0.02           0                     0%
+
+Qwen3-4B
+  top heads (single-head swap, all pairs)
+  head       depth    est   real  flip%  attn->lm  country rank
+  L31h3       0.89   0.12   0.16      0      0.10      2 (9/9 top10)
+  L24h26      0.69   0.09   0.50     56      0.91      1 (9/9 top10)
+  L35h25      1.00   0.05   0.06      0      0.04   1165 (0/9 top10)
+  L26h20      0.74   0.03   0.06      0      0.63      5 (5/9 top10)
+  L34h28      0.97   0.03   0.04      0      0.01  15271 (0/9 top10)
+  L29h24      0.83   0.02   0.03      0      0.20     91 (2/9 top10)
+  L23h10      0.66   0.02   0.03      0      0.52      5 (5/9 top10)
+  L31h2       0.89   0.02   0.02      0      0.03    146 (2/9 top10)
+  L35h22      1.00   0.01   0.01      0      0.07    662 (0/9 top10)
+  L26h23      0.74   0.01   0.02      0      0.44     92 (3/9 top10)
+  L27h29      0.77   0.01   0.01      0      0.12     11 (4/9 top10)
+  L23h8       0.66   0.01   0.01      0      0.30      4 (9/9 top10)
+  groups (ranked on half the prompts, tested on the other half)
+    k  top frac  top flip%  rand frac  rand flip%   zeroed: keeps answer
+    1      0.19          0       0.00           0                   100%
+    3      0.70         75      -0.00           0                    75%
+    5      0.88        100      -0.00           0                    50%
+   10      0.96        100       0.00           0                    50%
+   20      1.02        100       0.00           0                    25%
+
+Qwen3-8B
+  top heads (single-head swap, all pairs)
+  head       depth    est   real  flip%  attn->lm  country rank
+  L31h3       0.89   0.18   0.24      0      0.12    2.0 (10/10 top10)
+  L24h26      0.69   0.14   0.70     77      0.83    1.0 (10/10 top10)
+  L34h28      0.97   0.06   0.08      0      0.02 7568.5 (0/10 top10)
+  L35h25      1.00   0.04   0.05      0      0.03 2592.0 (0/10 top10)
+  L26h20      0.74   0.03   0.06      0      0.32    2.5 (9/10 top10)
+  L27h30      0.77   0.02   0.03      0      0.28   31.5 (1/10 top10)
+  L29h24      0.83   0.02   0.03      0      0.17   83.5 (2/10 top10)
+  L31h2       0.89   0.02   0.02      0      0.07   26.0 (0/10 top10)
+  L27h29      0.77   0.02   0.02      0      0.05    3.0 (10/10 top10)
+  L23h8       0.66   0.01   0.02      0      0.22    6.5 (6/10 top10)
+  L35h22      1.00   0.01   0.01      0      0.05 1446.5 (0/10 top10)
+  L23h10      0.66   0.01   0.02      0      0.27   12.5 (5/10 top10)
+  groups (ranked on half the prompts, tested on the other half)
+    k  top frac  top flip%  rand frac  rand flip%   zeroed: keeps answer
+    1      0.21          0       0.00           0                   100%
+    3      0.81        100       0.00           0                    80%
+    5      0.88        100       0.00           0                    60%
+   10      0.93        100       0.01           0                    40%
+   20      0.96        100       0.00           0                     0%
+
+Qwen3-14B
+  top heads (single-head swap, all pairs)
+  head       depth    est   real  flip%  attn->lm  country rank
+  L36h2       0.92   0.12   0.13      0      0.12    2.0 (10/10 top10)
+  L32h0       0.82   0.06   0.08      0      0.16    1.0 (10/10 top10)
+  L25h1       0.64   0.06   0.20      0      0.89    1.0 (10/10 top10)
+  L26h29      0.67   0.03   0.07      0      0.56    1.0 (10/10 top10)
+  L39h13      1.00   0.03   0.03      0      0.01 31079.5 (0/10 top10)
+  L38h23      0.97   0.03   0.02      0      0.01 9242.0 (0/10 top10)
+  L31h21      0.80   0.02   0.02      0      0.27    2.5 (9/10 top10)
+  L30h5       0.77   0.02   0.02      0      0.15    7.0 (6/10 top10)
+  L39h11      1.00   0.02   0.02      0      0.00 57863.0 (0/10 top10)
+  L38h24      0.97   0.01   0.02      0      0.05 5624.0 (0/10 top10)
+  L38h22      0.97   0.01   0.01      0      0.02 7643.0 (0/10 top10)
+  L29h15      0.74   0.01   0.01      0      0.10    1.0 (10/10 top10)
+  groups (ranked on half the prompts, tested on the other half)
+    k  top frac  top flip%  rand frac  rand flip%   zeroed: keeps answer
+    1      0.13          0      -0.00           0                   100%
+    3      0.61         80      -0.00           0                    80%
+    5      0.91         93      -0.00           0                    80%
+   10      0.96         93      -0.00           0                    60%
+   20      0.98        100       0.03           0                    40%
+

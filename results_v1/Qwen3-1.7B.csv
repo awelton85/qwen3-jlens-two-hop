@@ -1,0 +1,584 @@
+model,prompt,type,layer,rel_depth,intermediate_rank,answer_rank,lens_top5
+Qwen3-1.7B,boot,two-hop,0,0.0,16870,6401," . |  @ |  ,
+
+ |  .
+
+ |  ]"
+Qwen3-1.7B,boot,two-hop,1,0.037,15389,12414," . |  .
+ |  .
+
+ |  the |  _"
+Qwen3-1.7B,boot,two-hop,2,0.074,29444,13381,s |  . | ” | e | i
+Qwen3-1.7B,boot,two-hop,3,0.111,58710,1459,”. |  ’ |  “ | ’. |  ”
+Qwen3-1.7B,boot,two-hop,4,0.148,60056,33848,"’. | .’ | ,’ | ’) |  "
+Qwen3-1.7B,boot,two-hop,5,0.185,51570,10671,  |    | ”— | » | ».
+Qwen3-1.7B,boot,two-hop,6,0.222,50820,2616,"  |  
+ |    | » | 【"
+Qwen3-1.7B,boot,two-hop,7,0.259,59801,30631,"”— | » | ""— | ,' | »."
+Qwen3-1.7B,boot,two-hop,8,0.296,17498,5767,"""— | ”— | ». | » | —"
+Qwen3-1.7B,boot,two-hop,9,0.333,7133,818,"""— |  foreign | ”— | — | s"
+Qwen3-1.7B,boot,two-hop,10,0.37,1684,55, currency |  currencies | currency |  Currency | _currency
+Qwen3-1.7B,boot,two-hop,11,0.407,1457,68, currency |  government |  currencies |  foreign |  parliament
+Qwen3-1.7B,boot,two-hop,12,0.444,2819,69, currency |  government |  Commonwealth |  foreign |  national
+Qwen3-1.7B,boot,two-hop,13,0.481,1373,32, currency |  foreign |  government |  national |  dollar
+Qwen3-1.7B,boot,two-hop,14,0.519,3040,21, currency |  county |  denomination |  currencies |  foreign
+Qwen3-1.7B,boot,two-hop,15,0.556,25011,53, currency | currency | 美元 | 英镑 | county
+Qwen3-1.7B,boot,two-hop,16,0.593,16096,38, currency | 美元 | 人民币 | 货币 | 外汇
+Qwen3-1.7B,boot,two-hop,17,0.63,10443,51,人民币 |  currency | 外汇 |  currencies | 美元
+Qwen3-1.7B,boot,two-hop,18,0.667,3774,42,人民币 | 外汇 |  currency | 美元 | 金币
+Qwen3-1.7B,boot,two-hop,19,0.704,2819,13,人民币 | 美元 | 欧元 | 金币 |  currency
+Qwen3-1.7B,boot,two-hop,20,0.741,4197,21, currency | 人民币 |  currencies | 货币 |  dollar
+Qwen3-1.7B,boot,two-hop,21,0.778,3366,12, currency | 人民币 |  currencies |  dollar | 货币
+Qwen3-1.7B,boot,two-hop,22,0.815,4195,4, dollar |  currency | 人民币 |  euro | 欧元
+Qwen3-1.7B,boot,two-hop,23,0.852,7661,5, dollar | 人民币 |  currency | 美元 |  euro
+Qwen3-1.7B,boot,two-hop,24,0.889,8732,1, euro |  dollar |  Dollar |  currency |  Euro
+Qwen3-1.7B,boot,two-hop,25,0.926,4293,1, euro |  dollar |  Euro |  pound |  currency
+Qwen3-1.7B,boot,two-hop,26,0.963,28770,1, euro |  dollar |  pound |  Euro |  currency
+Qwen3-1.7B,eiffel,two-hop,0,0.0,53506,40753," ;
+
+
+ |  ;
+
+ |  :
+ |  ;
+ |  �"
+Qwen3-1.7B,eiffel,two-hop,1,0.037,26503,33309,"­ing | .
+ |  “ | ­ | .“"
+Qwen3-1.7B,eiffel,two-hop,2,0.074,13886,28907,".
+ | .
+ |  :
+ | ­ | .
+
+"
+Qwen3-1.7B,eiffel,two-hop,3,0.111,79895,79895," :
+ | .
+
+
+ | .
+ |  ;
+
+
+ |  ;
+"
+Qwen3-1.7B,eiffel,two-hop,4,0.148,10672,16450,".
+ | .
+ | ­ing | .
+
+
+ | —"""
+Qwen3-1.7B,eiffel,two-hop,5,0.185,10531,19991,"　 | ＂ | ("""");
+ |  """";
+ | 　　"
+Qwen3-1.7B,eiffel,two-hop,6,0.222,2394,2159,"　 | ． | ""-- | 　　 | ＂"
+Qwen3-1.7B,eiffel,two-hop,7,0.259,1508,497,"． | ...
+ | 　 |  ...
+ | ,...
+"
+Qwen3-1.7B,eiffel,two-hop,8,0.296,363,580," 
+ | ...
+ | ...
+ |  
+ |  ...
+"
+Qwen3-1.7B,eiffel,two-hop,9,0.333,107,99, city | 首都 | -city |  cities | 这座城市
+Qwen3-1.7B,eiffel,two-hop,10,0.37,248,143, city |  cities | 这座城市 | 城市 | -city
+Qwen3-1.7B,eiffel,two-hop,11,0.407,239,169, city |  cities | 这座城市 | -city |  town
+Qwen3-1.7B,eiffel,two-hop,12,0.444,354,155, city | 这座城市 |  cities |  town | -city
+Qwen3-1.7B,eiffel,two-hop,13,0.481,135,85, city |  cities | 这座城市 |  town |  City
+Qwen3-1.7B,eiffel,two-hop,14,0.519,264,216, city |  cities | 这座城市 |  town |  города
+Qwen3-1.7B,eiffel,two-hop,15,0.556,431,342,这座城市 | 城市 |  city |  cities | 城市的
+Qwen3-1.7B,eiffel,two-hop,16,0.593,346,246,这座城市 |  city | 城市 |  town | 城市的
+Qwen3-1.7B,eiffel,two-hop,17,0.63,932,152,这座城市 | 城市的 | 城市 |  city |  cities
+Qwen3-1.7B,eiffel,two-hop,18,0.667,110,53, city | 城市的 | 这座城市 | 城市 |  cities
+Qwen3-1.7B,eiffel,two-hop,19,0.704,119,48, located |  city | 这座城市 | 直辖市 | 城市的
+Qwen3-1.7B,eiffel,two-hop,20,0.741,6,1, Paris | 巴黎 |  city | 这座城市 | 城市的
+Qwen3-1.7B,eiffel,two-hop,21,0.778,3,1, Paris | 巴黎 |  France |  Berlin |  located
+Qwen3-1.7B,eiffel,two-hop,22,0.815,4,1, Paris | 巴黎 | Paris |  France |  Marseille
+Qwen3-1.7B,eiffel,two-hop,23,0.852,4,1, Paris | 巴黎 | Paris |  France |  French
+Qwen3-1.7B,eiffel,two-hop,24,0.889,4,1, Paris | 巴黎 | Paris |  France |  London
+Qwen3-1.7B,eiffel,two-hop,25,0.926,4,1, Paris | 巴黎 | Paris |  France |  French
+Qwen3-1.7B,eiffel,two-hop,26,0.963,5,1, Paris | 巴黎 | Paris |  located |  France
+Qwen3-1.7B,tokyo,two-hop,0,0.0,28695,56562," ;
+
+ |  ;
+
+
+ |  :
+ |  ;
+ |  .
+"
+Qwen3-1.7B,tokyo,two-hop,1,0.037,28196,57241," ­ |  .
+ | .
+ | ­ing | ­"
+Qwen3-1.7B,tokyo,two-hop,2,0.074,29425,57332," .
+ |  :
+ |  ­ |  ;
+
+ |  ;
+"
+Qwen3-1.7B,tokyo,two-hop,3,0.111,105876,124827," :
+ |  ;
+
+
+ |  ;
+
+ |  ;
+ |  .
+"
+Qwen3-1.7B,tokyo,two-hop,4,0.148,30587,96241,".
+ | �s | ­ing |  ­ | .
+
+"
+Qwen3-1.7B,tokyo,two-hop,5,0.185,20660,43099,"－ | ,
+ | .
+ | ­ing | ）
+"
+Qwen3-1.7B,tokyo,two-hop,6,0.222,1517,3034,"－ |  � | .
+ |  ...
+ | ,
+"
+Qwen3-1.7B,tokyo,two-hop,7,0.259,479,692," ...
+ | .
+ | .
+ |  ... | ,"
+Qwen3-1.7B,tokyo,two-hop,8,0.296,574,813,".[ |  ...
+ | ).[ | ."". | －"
+Qwen3-1.7B,tokyo,two-hop,9,0.333,17,32," Indonesia |  countries | － | .[ | ."",
+"
+Qwen3-1.7B,tokyo,two-hop,10,0.37,50,54, languages | 方言 |  language |  langue | 的语言
+Qwen3-1.7B,tokyo,two-hop,11,0.407,23,14, language |  languages |  country |  lingu |  ethnic
+Qwen3-1.7B,tokyo,two-hop,12,0.444,101,62, language |  languages |  country |  ethnic |  lingu
+Qwen3-1.7B,tokyo,two-hop,13,0.481,48,51," languages |  language |  ...
+ |  ...""
+ |  country"
+Qwen3-1.7B,tokyo,two-hop,14,0.519,18,49, languages |  language |  country |  national |  countries
+Qwen3-1.7B,tokyo,two-hop,15,0.556,18,109, countries |  languages |  country |  language |  nationalism
+Qwen3-1.7B,tokyo,two-hop,16,0.593,113,162, languages | 普通话 |  language |  ethnic |  nationalism
+Qwen3-1.7B,tokyo,two-hop,17,0.63,327,117,普通话 |  languages | 方言 |  language | 英语
+Qwen3-1.7B,tokyo,two-hop,18,0.667,149,77,普通话 |  languages | _language |  language |  bilingual
+Qwen3-1.7B,tokyo,two-hop,19,0.704,256,48,普通话 | 汉语 |  primarily | 英语 |  English
+Qwen3-1.7B,tokyo,two-hop,20,0.741,16,1, Japanese | 普通话 |  languages |  language | 汉语
+Qwen3-1.7B,tokyo,two-hop,21,0.778,7,1, Japanese |  called | 普通话 | Japanese |  English
+Qwen3-1.7B,tokyo,two-hop,22,0.815,29,1, Japanese |  language |  languages |  English |  Language
+Qwen3-1.7B,tokyo,two-hop,23,0.852,27,1, Japanese |  English | 普通话 |  languages | 汉语
+Qwen3-1.7B,tokyo,two-hop,24,0.889,14,1, Japanese |  English | Japanese |  Mandarin |  japanese
+Qwen3-1.7B,tokyo,two-hop,25,0.926,7,1, Japanese |  English | Japanese |  Mandarin |  japanese
+Qwen3-1.7B,tokyo,two-hop,26,0.963,8,1, Japanese |  called |  known |  English | Japanese
+Qwen3-1.7B,monkey,two-hop,0,0.0,14665,6115," ;
+
+ |  ;
+
+
+ |  ;
+ |  :
+ |  .
+"
+Qwen3-1.7B,monkey,two-hop,1,0.037,36926,8942,".
+ | .
+ |  “ | “. | ­ing"
+Qwen3-1.7B,monkey,two-hop,2,0.074,20979,3327," .
+ |  :
+ | .
+ |  .
+ |  ;
+"
+Qwen3-1.7B,monkey,two-hop,3,0.111,49362,1526," :
+ |  ;
+ | .
+ |  .
+ |  ;
+
+"
+Qwen3-1.7B,monkey,two-hop,4,0.148,37661,1654,".
+ | .
+ | 。
+ | .
+
+ | ).
+"
+Qwen3-1.7B,monkey,two-hop,5,0.185,48063,820,".
+ | 。
+ | .
+
+ | ,
+ | .
+"
+Qwen3-1.7B,monkey,two-hop,6,0.222,27219,756,".
+ | ;
+ |  :
+ | 。
+ |  .
+"
+Qwen3-1.7B,monkey,two-hop,7,0.259,2398,329,".
+ | .
+ | 。
+ | .
+
+ | ."
+Qwen3-1.7B,monkey,two-hop,8,0.296,1377,218," colour | .
+ |  colours | .
+ |  coloured"
+Qwen3-1.7B,monkey,two-hop,9,0.333,713,82, colour | 的颜色 |  colours | 颜色 | 鲜艳
+Qwen3-1.7B,monkey,two-hop,10,0.37,2302,147,的颜色 | 颜色 |  colour |  colours | 色彩
+Qwen3-1.7B,monkey,two-hop,11,0.407,891,74,的颜色 |  colour | 颜色 | 鲜艳 |  colours
+Qwen3-1.7B,monkey,two-hop,12,0.444,1085,162,的颜色 | 颜色 | 鲜艳 | 色素 |  colour
+Qwen3-1.7B,monkey,two-hop,13,0.481,845,74,的颜色 | 颜色 | 鲜艳 |  color |  painted
+Qwen3-1.7B,monkey,two-hop,14,0.519,798,77,的颜色 | 鲜艳 |  color |  colors | 颜色
+Qwen3-1.7B,monkey,two-hop,15,0.556,1003,176,颜色 | 的颜色 | 鲜艳 |  colors | 色彩
+Qwen3-1.7B,monkey,two-hop,16,0.593,436,26, color |  colors | 的颜色 |  colorful | 颜色
+Qwen3-1.7B,monkey,two-hop,17,0.63,795,37, color | 的颜色 |  colors |  colorful | 颜色
+Qwen3-1.7B,monkey,two-hop,18,0.667,633,53,的颜色 |  color | 鲜艳 |  colorful |  colors
+Qwen3-1.7B,monkey,two-hop,19,0.704,769,71, often |  typically |  usually |  color | 的颜色
+Qwen3-1.7B,monkey,two-hop,20,0.741,902,35, color | 的颜色 |  colorful |  colors |  colored
+Qwen3-1.7B,monkey,two-hop,21,0.778,483,21, often |  color |  colorful |  usually |  typically
+Qwen3-1.7B,monkey,two-hop,22,0.815,406,14, color |  colorful | 的颜色 | 色彩 |  colors
+Qwen3-1.7B,monkey,two-hop,23,0.852,235,1, yellow |  red |  purple |  orange | 红色
+Qwen3-1.7B,monkey,two-hop,24,0.889,86,2, orange |  yellow |  red |  purple |  green
+Qwen3-1.7B,monkey,two-hop,25,0.926,63,3, red |  orange |  yellow |  purple |  green
+Qwen3-1.7B,monkey,two-hop,26,0.963,124,4, red |  often |  usually |  yellow |  green
+Qwen3-1.7B,sun,two-hop,0,0.0,8400,4805," ;
+
+ |  :
+ |  ;
+ |  ;
+
+
+ |  .
+"
+Qwen3-1.7B,sun,two-hop,1,0.037,9908,6160,".
+ | .
+ |  “ | . |  –"
+Qwen3-1.7B,sun,two-hop,2,0.074,6922,6922," .
+ |  .
+ |  :
+ | .
+ |  ;
+"
+Qwen3-1.7B,sun,two-hop,3,0.111,23563,20925," .
+ |  “ |  :
+ |  − |  ;
+
+
+"
+Qwen3-1.7B,sun,two-hop,4,0.148,4438,3812,".
+ | .
+ | .
+
+
+ | 。
+ | .
+
+"
+Qwen3-1.7B,sun,two-hop,5,0.185,4334,5875,".
+ | 。
+ | ,
+ | － | .
+"
+Qwen3-1.7B,sun,two-hop,6,0.222,2503,2434,".
+ | 。
+ |  .
+ | .
+
+
+ | ,
+"
+Qwen3-1.7B,sun,two-hop,7,0.259,978,978,".
+ | .
+ | 。
+ | , |  
+"
+Qwen3-1.7B,sun,two-hop,8,0.296,1398,927,"－ | — | .
+ | ,
+ |  
+"
+Qwen3-1.7B,sun,two-hop,9,0.333,3093,250,行星 |  Antarctica | 南极 | － | 地球
+Qwen3-1.7B,sun,two-hop,10,0.37,2073,221, Antarctica |  planet |  Earth | 地球 | 行星
+Qwen3-1.7B,sun,two-hop,11,0.407,872,160, planet |  Earth |  Antarctica |  planets |  planetary
+Qwen3-1.7B,sun,two-hop,12,0.444,2270,278, planet |  Earth |  planets | — | 行星
+Qwen3-1.7B,sun,two-hop,13,0.481,1408,206, planet |  planets |  Antarctica |  Earth |  planetary
+Qwen3-1.7B,sun,two-hop,14,0.519,3010,314, planet |  planets |  Antarctica | 行星 |  NASA
+Qwen3-1.7B,sun,two-hop,15,0.556,7498,1051, Antarctica | 科学家 | 行星 | NASA | 地球
+Qwen3-1.7B,sun,two-hop,16,0.593,10954,920, Antarctica | 地球 | 行星 | 南极 | 北极
+Qwen3-1.7B,sun,two-hop,17,0.63,14915,161,NASA | 行星 |  NASA | 地球 | 航天
+Qwen3-1.7B,sun,two-hop,18,0.667,15034,168,NASA |  NASA | 行星 | 航天 | 地球
+Qwen3-1.7B,sun,two-hop,19,0.704,13496,230,NASA |  NASA | 地球 | 行星 |  astronaut
+Qwen3-1.7B,sun,two-hop,20,0.741,3065,52,行星 | 地球 |  planet |  Earth |  planets
+Qwen3-1.7B,sun,two-hop,21,0.778,1287,57, called |  planet | 行星 |  planets | 叫做
+Qwen3-1.7B,sun,two-hop,22,0.815,149,26, planet |  orbit | 行星 |  planets |  Planet
+Qwen3-1.7B,sun,two-hop,23,0.852,22,17,行星 |  planet |  Planet |  Jupiter |  Earth
+Qwen3-1.7B,sun,two-hop,24,0.889,37,8, Earth |  planet |  Planet |  Jupiter |  Mars
+Qwen3-1.7B,sun,two-hop,25,0.926,46,1, Mercury |  Mars |  Earth |  Venus |  planet
+Qwen3-1.7B,sun,two-hop,26,0.963,167,1, Mercury |  called |  mercury |  Mars |  Earth
+Qwen3-1.7B,spider,one-hop,0,0.0,,5121," $
+
+ |  ;
+
+
+ |  )
+
+
+ |  }
+
+
+ |  ,
+
+"
+Qwen3-1.7B,spider,one-hop,1,0.037,,8104," . |  maybe |  .
+ |  ...
+ |  
+"
+Qwen3-1.7B,spider,one-hop,2,0.074,,8915," . |  .
+ |  .. |  .
+
+ |  )
+
+
+"
+Qwen3-1.7B,spider,one-hop,3,0.111,,3960,"...
+
+
+ | ...
+ | ... | ...
+
+ | ...
+
+
+
+"
+Qwen3-1.7B,spider,one-hop,4,0.148,,11906,"-
+ | .
+ | ?
+ | ).
+ |  
+"
+Qwen3-1.7B,spider,one-hop,5,0.185,,7281," -
+ | -
+ |  ...
+ |  
+ |  ..
+"
+Qwen3-1.7B,spider,one-hop,6,0.222,,2427," -
+ |  
+
+
+ |  - |  
+ | ...
+
+
+"
+Qwen3-1.7B,spider,one-hop,7,0.259,,2172," 
+ | -
+ |  -
+ |  ... | .
+"
+Qwen3-1.7B,spider,one-hop,8,0.296,,1062,"!)
+ | ?)
+ |  
+ | ?
+ | -
+"
+Qwen3-1.7B,spider,one-hop,9,0.333,,60, kitten |  shark |  animal |  turtle |  deer
+Qwen3-1.7B,spider,one-hop,10,0.37,,300,"...
+
+
+ |  deer |  ...
+
+
+
+ | ...
+
+ |  kitten"
+Qwen3-1.7B,spider,one-hop,11,0.407,,6233,您的孩子 |  ребенка | 糟 |  furry |  disgusting
+Qwen3-1.7B,spider,one-hop,12,0.444,,21337,('_ | ['_ | ()[' | 危險 | 鸟类
+Qwen3-1.7B,spider,one-hop,13,0.481,,15994,叫做 |  nickname | 命名 | 名叫 | 鸟类
+Qwen3-1.7B,spider,one-hop,14,0.519,,67, furry |  scary | 恐龙 |  goofy |  whales
+Qwen3-1.7B,spider,one-hop,15,0.556,,121,"昆虫 | 恐龙 | )__ | ?)
+ | 物种"
+Qwen3-1.7B,spider,one-hop,16,0.593,,436,物种 | 怪物 | 昆虫 | 恐龙 | 动物
+Qwen3-1.7B,spider,one-hop,17,0.63,,45,"昆虫 | ____ | __)
+ | ？
+ | 猫咪"
+Qwen3-1.7B,spider,one-hop,18,0.667,,17,昆虫 | ____ |  spiders | 兔子 | 蜜蜂
+Qwen3-1.7B,spider,one-hop,19,0.704,,30,"____ | ________ | _____ | __)
+ |  ____"
+Qwen3-1.7B,spider,one-hop,20,0.741,,5,昆虫 | 蜘蛛 |  spiders | ____ |  spider
+Qwen3-1.7B,spider,one-hop,21,0.778,,3,蜘蛛 |  spiders |  spider | 昆虫 | ____
+Qwen3-1.7B,spider,one-hop,22,0.815,,3,蜘蛛 |  spiders |  spider | 昆虫 | 虫
+Qwen3-1.7B,spider,one-hop,23,0.852,,1, spider | 蜘蛛 |  spiders |  Spider | Spider
+Qwen3-1.7B,spider,one-hop,24,0.889,,2, web |  spider | 	web | (web |  webs
+Qwen3-1.7B,spider,one-hop,25,0.926,,1, spider | 丝 |  spiders | 蜘蛛 |  web
+Qwen3-1.7B,spider,one-hop,26,0.963,,1, spider |  tar |  Weaver |  spiders |  spinner
+Qwen3-1.7B,paris1,one-hop,0,0.0,,18958," ;
+
+ |  ;
+
+
+ |  ;
+ |  :
+ |  .
+"
+Qwen3-1.7B,paris1,one-hop,1,0.037,,13302,".
+ |  .
+ |  ...
+ | .
+ |  “"
+Qwen3-1.7B,paris1,one-hop,2,0.074,,12798," .
+ |  .
+ |  ...
+ |  :
+ | .
+"
+Qwen3-1.7B,paris1,one-hop,3,0.111,,14336,".
+ |  :
+ |  “ |  .
+ | .
+
+
+"
+Qwen3-1.7B,paris1,one-hop,4,0.148,,2338,".
+ | ,
+ | ).
+ | ...
+ |  
+"
+Qwen3-1.7B,paris1,one-hop,5,0.185,,1431,".
+ |  
+ |  .
+ | 。
+ |  """"
+"
+Qwen3-1.7B,paris1,one-hop,6,0.222,,116," .
+ | .
+ | 。
+ |  """";
+ |  """"
+"
+Qwen3-1.7B,paris1,one-hop,7,0.259,,59,".
+ | ． | .""
+ |  
+ |  city"
+Qwen3-1.7B,paris1,one-hop,8,0.296,,62,""".
+ | .""
+ |  parliament | .
+ | "":
+"
+Qwen3-1.7B,paris1,one-hop,9,0.333,,18," city | "".
+ |  cities | "". | ..."","
+Qwen3-1.7B,paris1,one-hop,10,0.37,,48, city |  cities |  City | 这座城市 |  metropolitan
+Qwen3-1.7B,paris1,one-hop,11,0.407,,35, city |  cities |  City |  town | 这座城市
+Qwen3-1.7B,paris1,one-hop,12,0.444,,45," city |  cities | "".
+ |  City | 这座城市"
+Qwen3-1.7B,paris1,one-hop,13,0.481,,28, city |  cities |  City | 这座城市 |  president
+Qwen3-1.7B,paris1,one-hop,14,0.519,,39, city |  cities | 这座城市 |  города |  Cities
+Qwen3-1.7B,paris1,one-hop,15,0.556,,85, city | 这座城市 |  cities |  города |  City
+Qwen3-1.7B,paris1,one-hop,16,0.593,,96, city | 这座城市 |  cities |  города | 城市的
+Qwen3-1.7B,paris1,one-hop,17,0.63,,40,这座城市 |  city |  cities | 城市的 |  City
+Qwen3-1.7B,paris1,one-hop,18,0.667,,10, city | 这座城市 | 城市的 |  cities |  City
+Qwen3-1.7B,paris1,one-hop,19,0.704,,3, located |  city | 这座城市 |  Paris | 直辖市
+Qwen3-1.7B,paris1,one-hop,20,0.741,,1, Paris | 巴黎 |  France |  Marseille |  city
+Qwen3-1.7B,paris1,one-hop,21,0.778,,1, Paris | 巴黎 |  France |  located |  Madrid
+Qwen3-1.7B,paris1,one-hop,22,0.815,,1, Paris | 巴黎 | Paris |  France |  Marseille
+Qwen3-1.7B,paris1,one-hop,23,0.852,,1, Paris | 巴黎 | Paris |  France |  Marseille
+Qwen3-1.7B,paris1,one-hop,24,0.889,,1, Paris | 巴黎 | Paris |  Marseille |  London
+Qwen3-1.7B,paris1,one-hop,25,0.926,,1, Paris | 巴黎 | Paris |  France |  Marseille
+Qwen3-1.7B,paris1,one-hop,26,0.963,,1, Paris | 巴黎 | Paris |  Lyon |  located
+Qwen3-1.7B,code,code,0,0.0,,539," $
+
+ |  ;
+
+
+ |     
+
+
+ |  {}
+
+
+ |  {
+
+
+"
+Qwen3-1.7B,code,code,1,0.037,,130," ;
+
+
+ |  - |  $
+
+ |  \
+
+ |  .."
+Qwen3-1.7B,code,code,2,0.074,,93," ,
+
+ |  - |  .. |  ..
+
+ |  ;
+
+
+"
+Qwen3-1.7B,code,code,3,0.111,,349,"...
+ | ...
+
+ | ...
+
+
+
+ | ...
+
+
+ | ..."
+Qwen3-1.7B,code,code,4,0.148,,130,",
+ | .
+
+
+ | -
+ | .
+ |  -
+"
+Qwen3-1.7B,code,code,5,0.185,,115,",
+ | ... | .. | -
+ |  @"
+Qwen3-1.7B,code,code,6,0.222,,51,"..
+
+
+
+ |  ...
+
+
+
+ |  ?
+
+ | 
+
+
+
+ | ...
+
+
+
+"
+Qwen3-1.7B,code,code,7,0.259,,78,... |  - | . | ? | .”
+Qwen3-1.7B,code,code,8,0.296,,168,". | ... | , | ? |  s"
+Qwen3-1.7B,code,code,9,0.333,,25,". | , |  = |  s |  ("
+Qwen3-1.7B,code,code,10,0.37,,49,"? | ?, | -> |  anarch | ?)"
+Qwen3-1.7B,code,code,11,0.407,,4,", | ? | ?, |  + | ),"
+Qwen3-1.7B,code,code,12,0.444,,2,", |  + | ? |  = | ."
+Qwen3-1.7B,code,code,13,0.481,,5,". | , | ? |  contradiction |  +"
+Qwen3-1.7B,code,code,14,0.519,,1, + |  contradiction |  = |  <-> |  freq
+Qwen3-1.7B,code,code,15,0.556,,7,"+ | +m | +b | ++;
+ | ?
+"
+Qwen3-1.7B,code,code,16,0.593,,1, + | + | +b | +self | +m
+Qwen3-1.7B,code,code,17,0.63,,1, + | + | +b | +m | +p
+Qwen3-1.7B,code,code,18,0.667,,1, + | + | +b | +m | +p
+Qwen3-1.7B,code,code,19,0.704,,1, + | + | +b | +v | +self
+Qwen3-1.7B,code,code,20,0.741,,1, + | +self | +x | + | +b
+Qwen3-1.7B,code,code,21,0.778,,1," + | + | +b | +self |  +
+
+"
+Qwen3-1.7B,code,code,22,0.815,,1," + | +b | + | +B |  +
+
+"
+Qwen3-1.7B,code,code,23,0.852,,1," + | +b | + |  +
+
+ | +a"
+Qwen3-1.7B,code,code,24,0.889,,2,+b |  + | + | +B | *b
+Qwen3-1.7B,code,code,25,0.926,,1, + | +b | + | [b | *b
+Qwen3-1.7B,code,code,26,0.963,,1, + | +b | + | [b | /b

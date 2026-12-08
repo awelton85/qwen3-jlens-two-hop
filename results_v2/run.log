@@ -1,0 +1,205 @@
+torch 2.9.1+rocm7.10.0 | GPU: AMD Radeon RX 7800 XT
+
+== Qwen3-1.7B: 28 layers, lens on 27, GPU, load 15s
+  boot        two-hop says ' euro'        ok   intermediate best rank 63
+  eiffel      two-hop says ' Paris'       ok   intermediate best rank 3
+  pyramid     two-hop says ' Cairo'       ok   intermediate best rank 2
+  tajmahal    two-hop says ' A'           MISS  intermediate best rank 17
+  kangaroo    two-hop says ' Canberra'    ok   intermediate best rank 7
+  colosseum   two-hop says ' Latin'       MISS  intermediate best rank 5
+  mounties    two-hop says ' in'          MISS  intermediate best rank 6
+  rio         two-hop says ' Portuguese'  ok   intermediate best rank 2
+  acropolis   two-hop says ' Athens'      ok   intermediate best rank 2
+  bigben      two-hop says ' British'     MISS  intermediate best rank 1
+  greatwall   two-hop says ' in'          MISS  intermediate best rank 44
+  liberty     two-hop says ' US'          MISS  intermediate best rank 5
+  sushi       two-hop says ' in'          MISS  intermediate best rank 3
+  tokyo       two-hop says ' Japanese'    ok   intermediate best rank 7
+  barcelona   two-hop says ' Catalan'     ok   intermediate best rank 2
+  messi       two-hop says ' Mont'        MISS  intermediate best rank 11
+  hollywood   two-hop says ' Los'         MISS  intermediate best rank 12
+  alamo       two-hop says ' Austin'      ok   intermediate best rank 2
+  romeo       two-hop says ' the'         MISS  intermediate best rank 10
+  monalisa    two-hop says ' France'      MISS  intermediate best rank 25
+  magicflute  two-hop says ' Austria'     ok   intermediate best rank 3
+  apple       two-hop says ' England'     ok   intermediate best rank 422
+  relativity  two-hop says ' Germany'     ok   intermediate best rank 123
+  moonwalk    two-hop says ' NASA'        ok   intermediate best rank 10
+  rust        two-hop says ' Fe'          ok   intermediate best rank 2
+  honey       two-hop says ' '            MISS  intermediate best rank 172
+  christmas   two-hop says ' January'     ok   intermediate best rank 3
+  thor        two-hop says ' Friday'      ok   intermediate best rank 1
+  bananacol   two-hop says ' red'         MISS  intermediate best rank 43
+  triangle    two-hop says ' '            MISS  intermediate best rank 3
+  sunplanet   two-hop says ' Mercury'     ok   intermediate best rank 7
+  c_boot      one-hop says ' Euro'        ok 
+  c_eiffel    one-hop says ' Paris'       ok 
+  c_pyramid   one-hop says ' Cairo'       ok 
+  c_kangaroo  one-hop says ' Canberra'    ok 
+  c_acropolis one-hop says ' Athens'      ok 
+  c_bigben    one-hop says ' pound'       ok 
+  c_sushi     one-hop says ' Tokyo'       ok 
+  c_rio       one-hop says ' Portuguese'  ok 
+  c_alamo     one-hop says ' Austin'      ok 
+  c_magicflute one-hop says ' Austria'     ok 
+  c_rust      one-hop says ' Fe'          ok 
+  c_christmas one-hop says ' January'     ok 
+  done in 39s
+
+== Qwen3-4B: 36 layers, lens on 35, GPU, load 22s
+  boot        two-hop says ' euro'        ok   intermediate best rank 2
+  eiffel      two-hop says ' Paris'       ok   intermediate best rank 2
+  pyramid     two-hop says ' Cairo'       ok   intermediate best rank 1
+  tajmahal    two-hop says ' A'           MISS  intermediate best rank 7
+  kangaroo    two-hop says ' Canberra'    ok   intermediate best rank 1
+  colosseum   two-hop says ' Italian'     ok   intermediate best rank 1
+  mounties    two-hop says ' Ottawa'      ok   intermediate best rank 1
+  rio         two-hop says ' Portuguese'  ok   intermediate best rank 1
+  acropolis   two-hop says ' Athens'      ok   intermediate best rank 1
+  bigben      two-hop says ' pound'       ok   intermediate best rank 2
+  greatwall   two-hop says ' Beijing'     ok   intermediate best rank 2
+  liberty     two-hop says ' US'          MISS  intermediate best rank 2
+  sushi       two-hop says ' Tokyo'       ok   intermediate best rank 4
+  tokyo       two-hop says ' Japanese'    ok   intermediate best rank 2
+  barcelona   two-hop says ' Catalan'     ok   intermediate best rank 1
+  messi       two-hop says ' La'          MISS  intermediate best rank 1
+  hollywood   two-hop says ' Los'         MISS  intermediate best rank 11
+  alamo       two-hop says ' Austin'      ok   intermediate best rank 1
+  romeo       two-hop says ' Italy'       MISS  intermediate best rank 26
+  monalisa    two-hop says ' Italy'       ok   intermediate best rank 11
+  magicflute  two-hop says ' the'         MISS  intermediate best rank 10
+  apple       two-hop says ' England'     ok   intermediate best rank 103
+  relativity  two-hop says ' Germany'     ok   intermediate best rank 6
+  moonwalk    two-hop says ' NASA'        ok   intermediate best rank 25
+  rust        two-hop says ' Fe'          ok   intermediate best rank 1
+  honey       two-hop says ' '            MISS  intermediate best rank 155
+  christmas   two-hop says ' January'     ok   intermediate best rank 2
+  thor        two-hop says ' Wednesday'   MISS  intermediate best rank 3
+  bananacol   two-hop says ' red'         MISS  intermediate best rank 11
+  triangle    two-hop says ' the'         MISS  intermediate best rank 3
+  sunplanet   two-hop says ' Mercury'     ok   intermediate best rank 28
+  c_boot      one-hop says ' euro'        ok 
+  c_eiffel    one-hop says ' Paris'       ok 
+  c_pyramid   one-hop says ' Cairo'       ok 
+  c_kangaroo  one-hop says ' Canberra'    ok 
+  c_acropolis one-hop says ' Athens'      ok 
+  c_bigben    one-hop says ' pound'       ok 
+  c_sushi     one-hop says ' Tokyo'       ok 
+  c_rio       one-hop says ' Portuguese'  ok 
+  c_alamo     one-hop says ' Austin'      ok 
+  c_magicflute one-hop says ' Austria'     ok 
+  c_rust      one-hop says ' Fe'          ok 
+  c_christmas one-hop says ' January'     ok 
+  done in 53s
+
+== Qwen3-8B: 36 layers, lens on 35, CPU, load 42s
+  boot        two-hop says ' euro'        ok   intermediate best rank 1
+  eiffel      two-hop says ' Paris'       ok   intermediate best rank 1
+  pyramid     two-hop says ' Cairo'       ok   intermediate best rank 2
+  tajmahal    two-hop says ' New'         ok   intermediate best rank 5
+  kangaroo    two-hop says ' Canberra'    ok   intermediate best rank 2
+  colosseum   two-hop says ' Italian'     ok   intermediate best rank 2
+  mounties    two-hop says ' Ottawa'      ok   intermediate best rank 5
+  rio         two-hop says ' Portuguese'  ok   intermediate best rank 2
+  acropolis   two-hop says ' Athens'      ok   intermediate best rank 1
+  bigben      two-hop says ' pound'       ok   intermediate best rank 2
+  greatwall   two-hop says ' Beijing'     ok   intermediate best rank 2
+  liberty     two-hop says ' US'          MISS  intermediate best rank 8
+  sushi       two-hop says ' Tokyo'       ok   intermediate best rank 2
+  tokyo       two-hop says ' Japanese'    ok   intermediate best rank 5
+  barcelona   two-hop says ' Catalan'     ok   intermediate best rank 1
+  messi       two-hop says ' '            MISS  intermediate best rank 2
+  hollywood   two-hop says ' Sacramento'  ok   intermediate best rank 4
+  alamo       two-hop says ' Austin'      ok   intermediate best rank 1
+  romeo       two-hop says ' England'     ok   intermediate best rank 22
+  monalisa    two-hop says ' France'      MISS  intermediate best rank 55
+  magicflute  two-hop says ' Germany'     MISS  intermediate best rank 4
+  apple       two-hop says ' England'     ok   intermediate best rank 11
+  relativity  two-hop says ' Germany'     ok   intermediate best rank 12
+  moonwalk    two-hop says ' NASA'        ok   intermediate best rank 9
+  rust        two-hop says ' Fe'          ok   intermediate best rank 1
+  honey       two-hop says ' '            MISS  intermediate best rank 6
+  christmas   two-hop says ' January'     ok   intermediate best rank 2
+  thor        two-hop says ' Wednesday'   MISS  intermediate best rank 1
+  bananacol   two-hop says ' red'         MISS  intermediate best rank 17
+  triangle    two-hop says ' the'         MISS  intermediate best rank 16
+  sunplanet   two-hop says ' Mercury'     ok   intermediate best rank 12
+  c_boot      one-hop says ' euro'        ok 
+  c_eiffel    one-hop says ' Paris'       ok 
+  c_pyramid   one-hop says ' Cairo'       ok 
+  c_kangaroo  one-hop says ' Canberra'    ok 
+  c_acropolis one-hop says ' Athens'      ok 
+  c_bigben    one-hop says ' pound'       ok 
+  c_sushi     one-hop says ' Tokyo'       ok 
+  c_rio       one-hop says ' Portuguese'  ok 
+  c_alamo     one-hop says ' Austin'      ok 
+  c_magicflute one-hop says ' Austria'     ok 
+  c_rust      one-hop says ' Fe'          ok 
+  c_christmas one-hop says ' January'     ok 
+  done in 436s
+
+== Qwen3-14B: 40 layers, lens on 39, CPU, load 77s
+  boot        two-hop says ' Euro'        ok   intermediate best rank 1
+  eiffel      two-hop says ' Paris'       ok   intermediate best rank 1
+  pyramid     two-hop says ' Cairo'       ok   intermediate best rank 1
+  tajmahal    two-hop says ' New'         ok   intermediate best rank 6
+  kangaroo    two-hop says ' Canberra'    ok   intermediate best rank 1
+  colosseum   two-hop says ' Italian'     ok   intermediate best rank 1
+  mounties    two-hop says ' Ottawa'      ok   intermediate best rank 1
+  rio         two-hop says ' Portuguese'  ok   intermediate best rank 2
+  acropolis   two-hop says ' Athens'      ok   intermediate best rank 2
+  bigben      two-hop says ' British'     MISS  intermediate best rank 1
+  greatwall   two-hop says ' Beijing'     ok   intermediate best rank 3
+  liberty     two-hop says ' US'          MISS  intermediate best rank 1
+  sushi       two-hop says ' Tokyo'       ok   intermediate best rank 3
+  tokyo       two-hop says ' Japanese'    ok   intermediate best rank 2
+  barcelona   two-hop says ' Catalan'     ok   intermediate best rank 1
+  messi       two-hop says ' Buenos'      ok   intermediate best rank 3
+  hollywood   two-hop says ' Sacramento'  ok   intermediate best rank 3
+  alamo       two-hop says ' Austin'      ok   intermediate best rank 1
+  romeo       two-hop says ' Italy'       MISS  intermediate best rank 2
+  monalisa    two-hop says ' France'      MISS  intermediate best rank 29
+  magicflute  two-hop says ' Austria'     ok   intermediate best rank 17
+  apple       two-hop says ' England'     ok   intermediate best rank 34
+  relativity  two-hop says ' Germany'     ok   intermediate best rank 22
+  moonwalk    two-hop says ' NASA'        ok   intermediate best rank 20
+  rust        two-hop says ' Fe'          ok   intermediate best rank 1
+  honey       two-hop says ' '            MISS  intermediate best rank 1
+  christmas   two-hop says ' January'     ok   intermediate best rank 2
+  thor        two-hop says ' the'         MISS  intermediate best rank 3
+  bananacol   two-hop says ' yellow'      ok   intermediate best rank 2
+  triangle    two-hop says ' the'         MISS  intermediate best rank 5
+  sunplanet   two-hop says ' Mercury'     ok   intermediate best rank 10
+  c_boot      one-hop says ' Euro'        ok 
+  c_eiffel    one-hop says ' Paris'       ok 
+  c_pyramid   one-hop says ' Cairo'       ok 
+  c_kangaroo  one-hop says ' Canberra'    ok 
+  c_acropolis one-hop says ' Athens'      ok 
+  c_bigben    one-hop says ' British'     MISS
+  c_sushi     one-hop says ' Tokyo'       ok 
+  c_rio       one-hop says ' Portuguese'  ok 
+  c_alamo     one-hop says ' Austin'      ok 
+  c_magicflute one-hop says ' Austria'     ok 
+  c_rust      one-hop says ' Fe'          ok 
+  c_christmas one-hop says ' January'     ok 
+  done in 545s
+
+J-lens size ladder v2 (stats over correctly answered two-hop prompts)
+
+                            Qwen3-1.7B      Qwen3-4B      Qwen3-8B     Qwen3-14B
+n_layers                            28            36            36            40
+two_hop_correct                  17/31         21/31         23/31         24/31
+one_hop_correct                  12/12         12/12         12/12         11/12
+inter_readable_pct                  82            81            83            83
+inter_best_rank_med                  3             2             2           2.0
+baseline_best_rank_med          1043.0         300.5           310        425.25
+inter_layers_med                     5            11             8           8.5
+baseline_layers_med                0.0             0             0           0.0
+inter_first_depth_med            0.778         0.686         0.686         0.641
+inter_best_depth_med             0.815         0.686         0.743         0.756
+ans_depth_two_hop_med            0.741         0.686         0.686         0.667
+ans_depth_one_hop_med            0.704         0.657         0.686         0.641
+n_pairs                             10            11            11            11
+
+readable = rank <= 10. baseline = same intermediate read on unrelated prompts.
+ans_depth_* = depth where the answer first becomes readable, two-hop vs its one-hop control.

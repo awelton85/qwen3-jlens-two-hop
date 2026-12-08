@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+models/
+lenses/
+jacobian-lens-main/
+jacobian-lens-main.zip
+*_console.log
+results/python.log

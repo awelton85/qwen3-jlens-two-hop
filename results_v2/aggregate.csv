@@ -1,0 +1,5 @@
+model,n_layers,two_hop_correct,one_hop_correct,inter_readable_pct,inter_best_rank_med,baseline_best_rank_med,inter_layers_med,baseline_layers_med,inter_first_depth_med,inter_best_depth_med,ans_depth_two_hop_med,ans_depth_one_hop_med,n_pairs
+Qwen3-1.7B,28,17/31,12/12,82,3,1043.0,5,0.0,0.778,0.815,0.741,0.704,10
+Qwen3-4B,36,21/31,12/12,81,2,300.5,11,0,0.686,0.686,0.686,0.657,11
+Qwen3-8B,36,23/31,12/12,83,2,310,8,0,0.686,0.743,0.686,0.686,11
+Qwen3-14B,40,24/31,11/12,83,2.0,425.25,8.5,0.0,0.641,0.756,0.667,0.641,11
